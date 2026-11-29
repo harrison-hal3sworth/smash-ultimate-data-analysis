@@ -201,9 +201,11 @@ class SmashModel:
 
     # ── deliverable 6: auto-seeding ──
     def seed(self, player_ids: list, names: list | None = None, use_chars: bool = True,
-             best_of: int = 3) -> pd.DataFrame:
+             best_of: int = 3, return_probs: bool = False):
         """Seed a field by each player's average chance of beating everyone else.
-        player_ids may contain None for players not in the data (rated 1500 / 350, no character)."""
+        player_ids may contain None for players not in the data (rated 1500 / 350, no character).
+        With return_probs, also returns the set-win matrix reordered by seed (row 0 = seed 1),
+        which bracket.py uses to predict every match."""
         import seeder
         names = names or [None] * len(player_ids)
         ratings = [self.rating(p) if p is not None else (R0, RD0) for p in player_ids]
@@ -224,8 +226,11 @@ class SmashModel:
                 "main": chars[i],
                 "avg_win_chance": share[i],
             })
-        out = pd.DataFrame(rows).iloc[seeder.seed_order(P)].reset_index(drop=True)
+        order = seeder.seed_order(P)
+        out = pd.DataFrame(rows).iloc[order].reset_index(drop=True)
         out.insert(0, "seed", range(1, len(out) + 1))
+        if return_probs:
+            return out, P[np.ix_(order, order)]
         return out
 
 

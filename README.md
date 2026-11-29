@@ -42,7 +42,10 @@ The app opens in your browser at `http://localhost:8501`. The first load takes a
 
 ### Auto-seeder tab
 
-Paste a tournament's entrants, one start.gg tag per line, to get a seeding. Each player is assumed to use their most-used character, and players are ordered by their average chance of beating everyone else in the field. Unknown tags are seeded as new players (rating 1500), and tags shared by several active players are flagged for you to check. The seeding downloads as a CSV.
+1. **Paste the entrants**, one start.gg tag per line.
+2. **Check the players.** Each tag is matched to a start.gg player automatically. Tags shared by several active players, near-misses and unknown tags are listed for review, each with a dropdown to pick the right player (or "new player", rated 1500), just like the 1v1 predictor. Tick "Show every entrant" to change anyone. Changes are kept while you edit the list.
+3. **Read the seeding.** Players are ordered by their average chance of beating everyone else in the field, each assumed to use their most-used character. The table also shows each player's predicted finish and their chance of winning the event or making top 8, from playing the bracket out 2,000 times. It downloads as a CSV.
+4. **See the predicted bracket.** A standard double-elimination bracket built from the seeding (the top seeds get any byes), with winners, losers and grand final tabs. Every match shows the more likely winner and their chance of winning that set. Switch to "Top 8" for the final stages, or highlight one player's path. The bracket downloads as an HTML page, and every predicted match as a CSV.
 
 **Rank (`#3`)** is the player's position among those with 10+ sets in the last 12 months and a settled Glicko-2 rating (rating deviation ≤ 100). Other players show as "unranked" but still have a rating that the predictions use. **State** is where the player has competed most often.
 
@@ -75,6 +78,7 @@ src/
   07_validate.py          validation and robustness report
   predict.py              search, character split, win probability and seeding (used by the app)
   seeder.py               auto-seeding + seeding evaluation metrics
+  bracket.py              predicted double-elimination bracket, event odds and bracket drawing
   08_pull_seeding.py      organizer seeds + final placements for test events
   09_validate_seeding.py  auto-seeder vs organizer seeding report
   update.py               one-command data refresh (see below)
@@ -150,11 +154,11 @@ The computer must be on and awake at that time. To run it now as a test: `schtas
 ## Tests
 
 ```bash
-pytest -m "not data"   # 93 unit tests on small made-up data; no data needed, a few seconds
+pytest -m "not data"   # 182 unit tests on small made-up data; no data needed, a few seconds
 pytest -m data         # 10 checks on the real pipeline outputs (needs data/processed and data/models)
 ```
 
-The unit tests cover the cleaning rules, the Glicko-2 implementation (checked against Glickman's published worked example), leakage, the matchup model, the auto-seeder, every dashboard case, the player-on-character term (no leakage from future games, player vs character effects kept apart) and the update workflow (which months to re-pull, catching up after a long gap, which events count as incomplete).
+The unit tests cover the cleaning rules, the Glicko-2 implementation (checked against Glickman's published worked example), leakage, the matchup model, the auto-seeder, every dashboard case, the bracket (layout, byes, placements, resets, odds), the player-on-character term (no leakage from future games, player vs character effects kept apart) and the update workflow (which months to re-pull, catching up after a long gap, which events count as incomplete).
 
 ---
 

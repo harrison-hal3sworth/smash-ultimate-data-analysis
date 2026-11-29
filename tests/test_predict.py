@@ -135,3 +135,9 @@ def test_outputs_are_valid_probabilities(m, best_of):
         r = m.predict(*args, best_of=best_of)
         assert 0 < r["p_game"] < 1 and 0 < r["p_set"] < 1
         assert (r["p_set"] - 0.5) * (r["p_game"] - 0.5) >= 0   # set and game agree on the favourite
+
+def test_seed_can_return_the_probability_matrix_in_seed_order(m):
+    table, P = m.seed([2, 1], return_probs=True)
+    assert P.shape == (2, 2) and abs(P[0, 1] + P[1, 0] - 1) < 1e-9
+    assert P[0, 1] >= 0.5                                      # row 0 is seed 1, the favourite
+    assert list(table.seed) == [1, 2]

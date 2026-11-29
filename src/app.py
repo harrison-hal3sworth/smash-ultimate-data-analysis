@@ -16,9 +16,11 @@ import sys
 
 import pandas as pd
 import streamlit as st
+import streamlit.components.v1 as components
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from predict import SmashModel  # noqa: E402
+import bracket as br  # noqa: E402
 
 NONE = "—"
 
@@ -175,6 +177,16 @@ def predictor_tab():
             st.warning(note)
 
 
+NEW_PLAYER = -1          # dropdown value for "not in the data: seed as a new player"
+
+
+@st.cache_data(show_spinner=False, max_entries=5000)
+def candidates(line: str) -> list:
+    """Player ids matching a tag, best match first (cached: searching is the slow part)."""
+    return [int(p) for p in m.search(line, limit=10).index]
+
+
+@st.cache_data(show_spinner=False, max_entries=5000)
 def resolve(line: str):
     """One tag -> (player_id or None, note). Exact tag matches win; ties go to the most active."""
     hits = m.search(line, limit=10)
@@ -184,10 +196,39 @@ def resolve(line: str):
     active = exact[exact.sets_last_12m >= 10]
     if len(active) > 1:      # only worth flagging when more than one ACTIVE player uses the tag
         others = ", ".join(m.label(p) for p in active.index[1:3])
-        return exact.index[0], f"{len(active)} active players use this tag: picked {m.label(exact.index[0])}; also {others}"
+        return int(exact.index[0]), f"{len(active)} active players use this tag: picked {m.label(exact.index[0])}; also {others}"
     if len(exact) >= 1:      # one exact match, or several but only one of them active
-        return exact.index[0], ""
-    return hits.index[0], f"no exact match: using closest, {m.label(hits.index[0])}"
+        return int(exact.index[0]), ""
+    return int(hits.index[0]), f"no exact match: using closest, {m.label(hits.index[0])}"
+
+
+def pick_player(line: str, guess, note: str, i: int):
+    """Dropdown to confirm or change who an entrant line refers to (like the 1v1 predictor).
+    Manual picks are kept per tag in session state, so they survive hiding the dropdown or
+    editing other lines of the entrant list."""
+    picks = st.session_state.setdefault("seed_picks", {})
+    options = candidates(line) + [NEW_PLAYER]
+    current = picks.get(line, NEW_PLAYER if guess is None else guess)
+    default = options.index(current) if current in options else len(options) - 1
+    label = line + (f"  ·  {note}" if note and line not in picks else "")
+    pid = st.selectbox(label, options, index=default, key=f"pick_{i}_{line}",
+                       format_func=lambda p: "New player (not in the data, rated 1500)" if p == NEW_PLAYER
+                       else m.label(p))
+    if pid != (NEW_PLAYER if guess is None else guess) or line in picks:
+        picks[line] = pid
+    return None if pid == NEW_PLAYER else pid
+
+
+@st.cache_data(show_spinner=False)
+def seeding_and_bracket(ids: tuple, names: tuple, use_chars: bool, best_of: int):
+    """Seeding table, predicted bracket and simulated odds (cached per field)."""
+    table, P = m.seed(list(ids), names=list(names), use_chars=use_chars, best_of=best_of, return_probs=True)
+    b = br.build(len(ids))
+    res, place = br.predict(b, P)
+    odds = br.simulate(b, P, n_sims=2000 if len(ids) <= 64 else 1000)
+    table = table.assign(player_id=table.player_id.astype("Int64"), rank=table["rank"].astype("Int64"),
+                         predicted_finish=place, win_event=odds["win"].round(4), top_8=odds["top8"].round(4))
+    return table, b, res
 
 
 def seeder_tab():
@@ -205,30 +246,89 @@ def seeder_tab():
     if len(lines) < 2:
         st.info("Enter at least two players.")
         return
-    resolved = [resolve(l) for l in lines]
-    ids = [pid for pid, _ in resolved]
+    if len(lines) > 256:
+        st.warning("The auto-seeder handles up to 256 entrants.")
+        return
+
+    # ── confirm or change who each entrant is ──
+    guesses = [resolve(l) for l in lines]
+    flagged = [i for i, (_, note) in enumerate(guesses) if note]
+    ids = [g for g, _ in guesses]
+    with st.expander(f"Check players ({len(flagged)} to review)" if flagged else "Check players",
+                     expanded=bool(flagged)):
+        st.caption("Each entrant is matched to a start.gg player automatically. Use the dropdowns to "
+                   "pick a different player when a tag is shared or the match is wrong.")
+        show_all = st.checkbox("Show every entrant", value=not flagged and len(lines) <= 30, key="seed_show_all")
+        n_manual = sum(l in st.session_state.get("seed_picks", {}) for l in lines)
+        if n_manual:
+            st.caption(f"{n_manual} entrant(s) changed by hand.")
+        for i, (line, (guess, note)) in enumerate(zip(lines, guesses)):
+            if show_all or i in flagged:
+                ids[i] = pick_player(line, guess, note, i)
+            elif line in st.session_state.get("seed_picks", {}):          # keep an earlier manual pick
+                v = st.session_state["seed_picks"][line]
+                ids[i] = None if v == NEW_PLAYER else v
+
     dupes = {p for p in ids if p is not None and ids.count(p) > 1}
     if dupes:
-        st.warning("These lines point to the same player: "
-                   + ", ".join(m.players.at[p, "tag"] for p in dupes) + ". Seeding each once.")
+        st.warning("These entrants point to the same player: "
+                   + ", ".join(m.players.at[p, "tag"] for p in dupes)
+                   + ". Change one of them under Check players; until then each is seeded once.")
         keep, seen = [], set()
         for i, p in enumerate(ids):
             if p is None or p not in seen:
                 keep.append(i)
                 seen.add(p)
-        lines, resolved, ids = [lines[i] for i in keep], [resolved[i] for i in keep], [ids[i] for i in keep]
-    notes = [(l, n) for l, (_, n) in zip(lines, resolved) if n]
-    if notes:
-        with st.expander(f"Check {len(notes)} name match(es)"):
-            for l, n in notes:
-                st.markdown(f"- **{l}**: {n}")
+        lines, ids = [lines[i] for i in keep], [ids[i] for i in keep]
 
-    table = m.seed(ids, names=lines, use_chars=use_chars, best_of=bo)
-    show = table.drop(columns="player_id").astype({"rank": "Int64"}).assign(
-        avg_win_chance=lambda d: (100 * d.avg_win_chance).round(1).astype(str) + "%")
+    with st.spinner("Seeding and simulating the bracket ..."):
+        table, b, res = seeding_and_bracket(tuple(None if p is None else int(p) for p in ids),
+                                            tuple(lines), use_chars, bo)
+
+    # ── seeding table ──
+    st.subheader("Seeding")
+    show = table.drop(columns="player_id").assign(
+        avg_win_chance=lambda d: (100 * d.avg_win_chance).round(1).astype(str) + "%",
+        win_event=lambda d: d.win_event.map(pct), top_8=lambda d: d.top_8.map(pct))
+    show = show.rename(columns={"avg_win_chance": "avg win chance", "predicted_finish": "predicted finish",
+                                "win_event": "wins event", "top_8": "top 8"})
     st.dataframe(show, hide_index=True, use_container_width=True)
+    st.caption("**Predicted finish**: placement if every match goes to the favourite. **Wins event / top 8**: "
+               "share of simulated brackets in which the player wins or finishes top 8.")
     st.download_button("Download seeding (CSV)", table.to_csv(index=False), file_name="auto_seeding.csv",
                        mime="text/csv")
+
+    # ── predicted bracket ──
+    st.subheader("Predicted bracket")
+    st.caption("Double elimination, seeded as above; the top seeds get any byes. Each match shows the "
+               "more likely winner (bold) and their chance of winning that set.")
+    names = table.player.astype(str).tolist()
+    v1, v2 = st.columns([1, 2])
+    with v1:
+        view = st.radio("Show", ["Full bracket", "Top 8"], horizontal=True, key="br_view")
+    with v2:
+        hl = st.selectbox("Highlight a player's path", [None] + list(range(len(names))), key="br_hl",
+                          format_func=lambda i: "—" if i is None else f"{i + 1}. {names[i]}")
+    top8 = view == "Top 8"
+    parts = [("Winners bracket", br.to_svg(b, res, names, "winners", hl, top8)),
+             ("Losers bracket", br.to_svg(b, res, names, "losers", hl, top8)),
+             ("Grand final", br.to_svg(b, res, names, "final", hl))]
+    tabs = st.tabs([h for h, s in parts if s])
+    for tab, (h, svg) in zip(tabs, [p for p in parts if p[1]]):
+        with tab:
+            w, ht = br.svg_size(svg)
+            components.html(f"<div style='background:#f6f7f9;border-radius:8px;padding:12px;"
+                            f"overflow:auto;max-height:{680}px'>{svg}</div>", height=min(ht + 40, 720),
+                            scrolling=False)
+    d1, d2 = st.columns(2)
+    full = [(h, br.to_svg(b, res, names, part, hl)) for h, part in
+            (("Winners bracket", "winners"), ("Losers bracket", "losers"), ("Grand final", "final"))]
+    with d1:
+        st.download_button("Download bracket (HTML)", br.page(full, "Predicted bracket"),
+                           file_name="predicted_bracket.html", mime="text/html")
+    with d2:
+        st.download_button("Download matches (CSV)", pd.DataFrame(br.match_table(b, res, names)).to_csv(index=False),
+                           file_name="predicted_matches.csv", mime="text/csv")
 
 
 with tab_predict:
@@ -246,5 +346,8 @@ with st.expander("How this works"):
         "- **Limits:** characters are reported for about 18% of sets, mostly 2024 to 2026; "
         "character choice adds only a little predictive power once skill is known.\n"
         "- **Auto-seeder:** for every pair of entrants, the chance each wins a set (ratings + each "
-        "player's most-used character); players are seeded by their average chance against the field."
+        "player's most-used character); players are seeded by their average chance against the field.\n"
+        "- **Predicted bracket:** a standard double-elimination bracket from that seeding. Each match "
+        "goes to the more likely winner; the event odds come from playing the whole bracket out "
+        "2,000 times with those set probabilities."
     )
