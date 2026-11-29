@@ -191,7 +191,7 @@ def resolve(line: str):
     """One tag -> (player_id or None, note). Exact tag matches win; ties go to the most active."""
     hits = m.search(line, limit=10)
     if hits.empty:
-        return None, "not found: seeded as a new player (rating 1500)"
+        return None, "not found: seeded as a new player"
     exact = hits[hits.tag.str.lower() == line.lower()]
     active = exact[exact.sets_last_12m >= 10]
     if len(active) > 1:      # only worth flagging when more than one ACTIVE player uses the tag
@@ -212,7 +212,7 @@ def pick_player(line: str, guess, note: str, i: int):
     default = options.index(current) if current in options else len(options) - 1
     label = line + (f"  ·  {note}" if note and line not in picks else "")
     pid = st.selectbox(label, options, index=default, key=f"pick_{i}_{line}",
-                       format_func=lambda p: "New player (not in the data, rated 1500)" if p == NEW_PLAYER
+                       format_func=lambda p: "New player (not in the data)" if p == NEW_PLAYER
                        else m.label(p))
     if pid != (NEW_PLAYER if guess is None else guess) or line in picks:
         picks[line] = pid

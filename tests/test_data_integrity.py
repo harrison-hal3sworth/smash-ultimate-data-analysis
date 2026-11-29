@@ -103,8 +103,18 @@ def test_model_file_covers_every_character_and_matchup():
 
 @need_rated
 def test_every_players_first_set_uses_starting_ratings():
-    """No leakage: before a player's first set they must be at 1500 / 350."""
-    s = pd.read_csv(MODELS / "sets_rated.csv.gz", usecols=["date", "p1_id", "p1_r", "p1_rd",
+    """No leakage: before a player's first set they hold the newcomer starting rating (which depends
+    only on things known beforehand), with the starting RD of 350."""
+    import json
+    s = pd.read_csv(MODELS / "sets_rated.csv.gz", usecols=["date", "event_id", "p1_id", "p1_r", "p1_rd",
                                                            "p1_prior_sets"], nrows=500_000)
     first = s[s.p1_prior_sets == 0]
-    assert np.allclose(first.p1_r, 1500) and np.allclose(first.p1_rd, 350)
+    assert np.allclose(first.p1_rd, 350)
+    prior = json.loads((MODELS / "matchup_model.json").read_text()).get("newcomer_prior")
+    if prior is None:                                   # older build: everyone started at 1500
+        assert np.allclose(first.p1_r, 1500)
+        return
+    lo, hi = prior["intercept"], prior["intercept"] + prior["per_doubling"] * 8 + max(prior["early"], 0)
+    assert first.p1_r.between(lo - 1e-6, hi + 1e-6).all()
+    # each newcomer has one starting rating, whichever of their first-week sets you look at
+    assert (first.groupby("p1_id").p1_r.nunique() == 1).all()

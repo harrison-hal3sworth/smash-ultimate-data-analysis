@@ -84,3 +84,54 @@ def test_expected_score_is_symmetric_and_discounted_by_uncertainty():
     assert p == pytest.approx(1 - B.expected(1500, 50, 1700, 50))
     assert 0.5 < B.expected(1700, 300, 1500, 300) < p          # high RD pulls toward 50%
     assert B.rating_gap(1700, 300, 1500, 300) < B.rating_gap(1700, 50, 1500, 50)
+
+
+
+# ── newcomer starting rating ──
+
+PRIOR = {"intercept": 1150.0, "per_doubling": 20.0, "early": 70.0}
+
+
+def test_newcomer_rating_grows_with_event_size_and_ignores_tiny_fields():
+    r = lambda n, e=0: float(B.newcomer_rating(PRIOR, n, e))
+    assert r(32) == 1150 and r(16) == 1150 and r(64) == 1170 and r(1024) == 1250
+    assert r(64, 1) == 1240
+
+
+def test_glicko2_starts_newcomers_at_the_prior_for_their_first_event():
+    s = _sets([("2025-01-01", 1, 2), ("2025-03-01", 1, 3)])
+    s["num_entrants"] = [64, 256]
+    rated, _ = B.glicko2(s, prior=PRIOR)
+    # data starts 2025-01-01, so players 1 and 2 are "early" (first 6 months); player 3 appears in March, also early
+    first = rated.iloc[0]
+    assert first.p1_r == pytest.approx(1150 + 20 * 1 + 70) and first.p1_rd == pytest.approx(350)
+    s2 = _sets([("2025-01-01", 1, 2), ("2025-09-01", 1, 3)])
+    s2["num_entrants"] = [64, 256]
+    rated2, _ = B.glicko2(s2, prior=PRIOR)
+    assert rated2.iloc[1].p2_r == pytest.approx(1150 + 20 * 3)        # player 3: Sept, 256 entrants, not early
+
+
+def test_glicko2_without_prior_is_unchanged():
+    s = _sets([("2025-01-01", 1, 2)])
+    rated, _ = B.glicko2(s)
+    assert rated.iloc[0].p1_r == pytest.approx(1500) and rated.iloc[0].p2_r == pytest.approx(1500)
+
+
+def test_fit_newcomer_prior_recovers_how_strong_newcomers_are():
+    rng = np.random.default_rng(0)
+    n = 20_000
+    size = rng.integers(0, 6, n)                                       # log2(entrants / 32)
+    true = 1200 + 25 * size                                            # newcomers' true strength
+    opp_r = rng.normal(1700, 150, n)
+    g = 1 / np.sqrt(1 + 3 * ((60 / B.SCALE) ** 2 + (350 / B.SCALE) ** 2) / np.pi ** 2)
+    p_new = 1 / (1 + np.exp(-g * (true - opp_r) / B.SCALE))
+    won = rng.random(n) < p_new
+    rated = pd.DataFrame({"date": pd.Timestamp("2024-06-01") + pd.to_timedelta(rng.integers(0, 300, n), "D"),
+                          "p1_id": np.arange(n) + 1000, "p2_id": rng.integers(1, 50, n),
+                          "p1_prior_sets": 0, "p2_prior_sets": 50, "p1_r": 1500.0, "p1_rd": 350.0,
+                          "p2_r": opp_r, "p2_rd": 60.0, "p1_won": won.astype(int)})
+    rated.loc[0, "date"] = pd.Timestamp("2023-01-01")                 # data start well before: nobody is "early"
+    first = pd.DataFrame({"date": rated.date.to_numpy(), "num_entrants": 32 * 2.0 ** size},
+                         index=pd.Index(rated.p1_id, name="player_id"))
+    pr = B.fit_newcomer_prior(rated, first, before="2030-01-01")
+    assert pr["intercept"] == pytest.approx(1200, abs=25) and pr["per_doubling"] == pytest.approx(25, abs=8)

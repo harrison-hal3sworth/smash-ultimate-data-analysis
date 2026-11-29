@@ -45,6 +45,8 @@ MIN_SETS_RANKED = 10      # sets in that window needed to get a rank
 MAX_RD_RANKED = 100       # ...and the rating must be settled (RD at most this) to get a rank
 
 TEST_FROM = "2026-01-01"  # model validation: train before, test on/after
+PRIOR_FIT_BEFORE = "2025-07-01"   # the newcomer starting rating is learned only from games before this
+PRIOR_EARLY_DAYS = 182            # players first seen in the data's first 6 months are veterans, not newcomers
 
 
 def log(msg):
@@ -138,8 +140,53 @@ def rate_period(mu, phi, sigma, a, b, sa, tau=TAU):
     return u, mu[u] + phi_new ** 2 * dsum, phi_new, sig_new
 
 
-def glicko2(sets: pd.DataFrame, tau: float = TAU) -> tuple[pd.DataFrame, pd.DataFrame]:
+def first_appearance(sets: pd.DataFrame) -> pd.DataFrame:
+    """Per player: date and entrant count of the first event they appear in."""
+    both = pd.concat([sets[["date", "p1_id", "num_entrants"]].set_axis(["date", "player_id", "num_entrants"], axis=1),
+                      sets[["date", "p2_id", "num_entrants"]].set_axis(["date", "player_id", "num_entrants"], axis=1)])
+    return (both.dropna().sort_values("date", kind="stable").drop_duplicates("player_id")
+            .astype({"player_id": "int64"}).set_index("player_id"))
+
+
+def newcomer_rating(prior: dict, num_entrants, early=0.0):
+    """Starting rating for a newcomer whose first event has num_entrants entrants (1500 scale).
+    early = 1 for players first seen in the data's first 6 months (they were already competing)."""
+    size = np.log2(np.maximum(np.asarray(num_entrants, float), 32)) - 5       # 0 at 32 entrants, 1 at 64, ...
+    return prior["intercept"] + prior["per_doubling"] * size + prior["early"] * np.asarray(early, float)
+
+
+def fit_newcomer_prior(rated: pd.DataFrame, first: pd.DataFrame, before: str = PRIOR_FIT_BEFORE) -> dict:
+    """How strong are newcomers, judged by their first-event results against established opponents?
+    Fitted on a baseline run where everyone starts at 1500, using games before `before` only.
+    Returns the newcomer starting rating as intercept + per_doubling * log2(entrants / 32) + early."""
+    start = rated.date.min()
+    rows = []
+    for side, other in (("p1", "p2"), ("p2", "p1")):
+        m = ((rated[f"{side}_prior_sets"] == 0) & (rated[f"{other}_prior_sets"] >= 20)
+             & (rated[f"{other}_rd"] <= 120) & (rated.date < pd.Timestamp(before)))
+        r = rated[m]
+        f = first.loc[r[f"{side}_id"].astype("int64")]
+        rows.append(pd.DataFrame({
+            "size": np.log2(np.maximum(f.num_entrants.to_numpy(float), 32)) - 5,
+            "early": ((f.date - start).dt.days < PRIOR_EARLY_DAYS).to_numpy(float),
+            "opp_mu": ((r[f"{other}_r"] - R0) / SCALE).to_numpy(), "opp_phi": (r[f"{other}_rd"] / SCALE).to_numpy(),
+            "y": (r.p1_won if side == "p1" else 1 - r.p1_won).to_numpy(float)}))
+    F = pd.concat(rows, ignore_index=True)
+    phi_new = RD0 / SCALE
+
+    def nll(w):
+        mu = w[0] + w[1] * F["size"].to_numpy() + w[2] * F.early.to_numpy()
+        g = 1 / np.sqrt(1 + 3 * (F.opp_phi.to_numpy() ** 2 + phi_new ** 2) / np.pi ** 2)
+        p = np.clip(1 / (1 + np.exp(-g * (mu - F.opp_mu.to_numpy()))), 1e-9, 1 - 1e-9)
+        return -np.mean(F.y * np.log(p) + (1 - F.y) * np.log(1 - p))
+    w = minimize(nll, np.zeros(3), method="Nelder-Mead", options={"xatol": 1e-5, "fatol": 1e-9}).x
+    return {"intercept": float(R0 + SCALE * w[0]), "per_doubling": float(SCALE * w[1]),
+            "early": float(SCALE * w[2]), "n_sets": int(len(F)), "fit_before": before}
+
+
+def glicko2(sets: pd.DataFrame, tau: float = TAU, prior: dict | None = None) -> tuple[pd.DataFrame, pd.DataFrame]:
     """Weekly Glicko-2 over completed sets in date order.
+    prior: newcomer starting-rating model from fit_newcomer_prior(); without it everyone starts at 1500.
     Returns (sets with pre-week ratings attached, current ratings per player)."""
     s = sets[["set_id", "event_id", "date", "p1_id", "p2_id", "winner_id"]].dropna().copy()
     s = s[s.p1_id != s.p2_id].sort_values("date").reset_index(drop=True)
@@ -153,6 +200,10 @@ def glicko2(sets: pd.DataFrame, tau: float = TAU) -> tuple[pd.DataFrame, pd.Data
     score_a = (s.winner_id.to_numpy("int64") == s.p1_id.to_numpy("int64")).astype(float)
 
     mu = np.zeros(n_players)
+    if prior is not None:
+        first = first_appearance(sets).reindex(ids)
+        early = ((first.date - start).dt.days < PRIOR_EARLY_DAYS).to_numpy(float)
+        mu = (newcomer_rating(prior, first.num_entrants.to_numpy(float), early) - R0) / SCALE
     phi = np.full(n_players, RD0 / SCALE)
     sigma = np.full(n_players, VOL0)
     last = np.full(n_players, -1)            # last rating period each player was updated
@@ -509,8 +560,23 @@ def main():
     players = build_players(sets_all)
 
     log("Glicko-2 ratings ...")
-    rated, cur = glicko2(sets_c)
+    base, _ = glicko2(sets_c)                       # everyone starts at 1500: used to learn the newcomer prior
+    prior = fit_newcomer_prior(base, first_appearance(sets_c))
+    rated, cur = glicko2(sets_c, prior=prior)
     rated.to_csv(OUT / "sets_rated.csv.gz", index=False)
+
+    def newcomer_scores(r):
+        t = r[r.date >= pd.Timestamp(TEST_FROM)]
+        t = t[(t.p1_prior_sets < 5) | (t.p2_prior_sets < 5)]
+        return scores(t.p1_won.to_numpy(), expected(t.p1_r, t.p1_rd, t.p2_r, t.p2_rd).to_numpy())
+    nb, nn = newcomer_scores(base), newcomer_scores(rated)
+    report += ["Newcomer starting rating (learned from first-event results before "
+               f"{prior['fit_before']}, {prior['n_sets']:,} sets):",
+               f"  {prior['intercept']:.0f} at a 32-entrant first event, +{prior['per_doubling']:.0f} per doubling "
+               f"of the field ({newcomer_rating(prior, 1024):.0f} at 1,024 entrants), "
+               f"+{prior['early']:.0f} if first seen in the data's first 6 months",
+               f"  2026 sets involving a newcomer (<5 prior sets): accuracy {nb['accuracy']:.3f} -> {nn['accuracy']:.3f}, "
+               f"log loss {nb['log_loss']:.4f} -> {nn['log_loss']:.4f} vs everyone starting at 1500", ""]
 
     # rating validation: sets on/after TEST_FROM, using ratings from before each week
     t = rated[rated.date >= pd.Timestamp(TEST_FROM)]
@@ -544,6 +610,7 @@ def main():
 
     log("matchup model (this is the slow part) ...")
     model, adj = fit_matchups(games, rated, report)
+    model["newcomer_prior"] = prior                  # the dashboard rates unknown entrants with this
     (OUT / "matchup_model.json").write_text(json.dumps(model, indent=1), encoding="utf-8")
 
     # per player and character: all-time games (familiarity) + fitted adjustment, for the dashboard

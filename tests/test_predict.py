@@ -141,3 +141,18 @@ def test_seed_can_return_the_probability_matrix_in_seed_order(m):
     assert P.shape == (2, 2) and abs(P[0, 1] + P[1, 0] - 1) < 1e-9
     assert P[0, 1] >= 0.5                                      # row 0 is seed 1, the favourite
     assert list(table.seed) == [1, 2]
+
+
+
+def test_unknown_entrants_get_the_newcomer_rating(tmp_path):
+    import json
+    root = make_model_dir(tmp_path)
+    f = root / "data" / "models" / "matchup_model.json"
+    model = json.loads(f.read_text())
+    assert SmashModel(root).newcomer_rating(100) == 1500               # older model folder: 1500
+    model["newcomer_prior"] = {"intercept": 1150.0, "per_doubling": 20.0, "early": 70.0}
+    f.write_text(json.dumps(model))
+    m2 = SmashModel(root)
+    assert m2.newcomer_rating(32) == 1150 and m2.newcomer_rating(128) == pytest.approx(1190)
+    table = m2.seed([1, None], names=["Alpha", "Mystery"])
+    assert table.set_index("player").at["Mystery", "rating"] == 1150   # 2-player field -> 32-entrant floor

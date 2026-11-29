@@ -111,11 +111,20 @@ class SmashModel:
         return None if u.empty else u.char.iat[0]
 
     # ── model pieces ──
+    def newcomer_rating(self, n_entrants: int = 32) -> float:
+        """Starting rating for a player with no history, entering an event of this size: learned in
+        step 05 from how newcomers actually do (older model folders fall back to 1500)."""
+        pr = self.model.get("newcomer_prior")
+        if not pr:
+            return R0
+        size = math.log2(max(n_entrants, 32)) - 5
+        return pr["intercept"] + pr["per_doubling"] * size
+
     def rating(self, pid: int) -> tuple[float, float]:
-        """(rating, RD); unknown or unrated players get the starting 1500 / 350."""
+        """(rating, RD); unknown or unrated players get the newcomer starting rating / 350."""
         if pid in self.players.index and pd.notna(self.players.at[pid, "rating"]):
             return float(self.players.at[pid, "rating"]), float(self.players.at[pid, "rd"])
-        return R0, RD0
+        return self.newcomer_rating(), RD0
 
     def rating_gap(self, a: int, b: int) -> float:
         """Same RD-discounted gap the model was trained on."""
@@ -203,12 +212,14 @@ class SmashModel:
     def seed(self, player_ids: list, names: list | None = None, use_chars: bool = True,
              best_of: int = 3, return_probs: bool = False):
         """Seed a field by each player's average chance of beating everyone else.
-        player_ids may contain None for players not in the data (rated 1500 / 350, no character).
+        player_ids may contain None for players not in the data (rated as a newcomer at an event
+        this size, RD 350, no character).
         With return_probs, also returns the set-win matrix reordered by seed (row 0 = seed 1),
         which bracket.py uses to predict every match."""
         import seeder
         names = names or [None] * len(player_ids)
-        ratings = [self.rating(p) if p is not None else (R0, RD0) for p in player_ids]
+        new = self.newcomer_rating(len(player_ids))
+        ratings = [self.rating(p) if p is not None else (new, RD0) for p in player_ids]
         chars = [self.main_char(p) if (p is not None and use_chars) else None for p in player_ids]
         offsets = [self.player_char_logit(p, c) for p, c in zip(player_ids, chars)] if use_chars else None
         P = seeder.pairwise_set_probs(self.model, [r for r, _ in ratings], [d for _, d in ratings],

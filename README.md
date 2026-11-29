@@ -43,7 +43,7 @@ The app opens in your browser at `http://localhost:8501`. The first load takes a
 ### Auto-seeder tab
 
 1. **Paste the entrants**, one start.gg tag per line.
-2. **Check the players.** Each tag is matched to a start.gg player automatically. Tags shared by several active players, near-misses and unknown tags are listed for review, each with a dropdown to pick the right player (or "new player", rated 1500), just like the 1v1 predictor. Tick "Show every entrant" to change anyone. Changes are kept while you edit the list.
+2. **Check the players.** Each tag is matched to a start.gg player automatically. Tags shared by several active players, near-misses and unknown tags are listed for review, each with a dropdown to pick the right player (or "new player", rated as a typical newcomer at an event that size), just like the 1v1 predictor. Tick "Show every entrant" to change anyone. Changes are kept while you edit the list.
 3. **Read the seeding.** Players are ordered by their average chance of beating everyone else in the field, each assumed to use their most-used character. The table also shows each player's predicted finish and their chance of winning the event or making top 8, from playing the bracket out 2,000 times. It downloads as a CSV.
 4. **See the predicted bracket.** A standard double-elimination bracket built from the seeding (the top seeds get any byes), with winners, losers and grand final tabs. Every match shows the more likely winner and their chance of winning that set. Switch to "Top 8" for the final stages, or highlight one player's path. The bracket downloads as an HTML page, and every predicted match as a CSV.
 
@@ -53,7 +53,7 @@ The app opens in your browser at `http://localhost:8501`. The first load takes a
 
 ## How it works
 
-- **Player ratings (Glicko-2):** every completed set, in date order, in weekly rating periods. Each prediction uses only ratings from before the match. Ratings pick the winner of **75.8%** of 2026 sets.
+- **Player ratings (Glicko-2):** every completed set, in date order, in weekly rating periods. Each prediction uses only ratings from before the match. New players don't start at the textbook 1500: their starting rating is learned from how newcomers actually do in their first event (about 1140 at a 32-entrant event, rising about 18 points each time the field doubles), fitted on games before July 2025. Ratings pick the winner of **76.2%** of 2026 sets (75.8% with a flat 1500 start; 62.8% vs 60.7% for sets involving a newcomer).
 - **Matchup model:** a logistic regression on 1.37M games. It combines the players' rating gap, each character's overall strength, and a matchup-specific adjustment. Rarely played matchups are pulled toward the two characters' overall strengths.
 - **Player-on-character term:** how familiar each player is with the character they picked (the share of their earlier games on it), plus how much better or worse they do on that character than on their other characters. Picking a character a player rarely uses lowers their chance, and the dashboard says so. A separate player-level adjustment is fitted alongside, so these terms only describe differences *between a player's characters*; the dashboard leaves the player-level part out, so player strength is still the rating behind the rank.
 - **Main finding so far:** skill explains most outcomes. On 2026 games, characters alone improve per-game accuracy from 69.4% to 69.7%; adding the player-on-character term raises it to 70.0% and cuts log loss by 4.6 times as much as the matchups alone did (0.0073 vs 0.0016). Both gains are statistically reliable.
@@ -154,11 +154,11 @@ The computer must be on and awake at that time. To run it now as a test: `schtas
 ## Tests
 
 ```bash
-pytest -m "not data"   # 182 unit tests on small made-up data; no data needed, a few seconds
+pytest -m "not data"   # 188 unit tests on small made-up data; no data needed, a few seconds
 pytest -m data         # 10 checks on the real pipeline outputs (needs data/processed and data/models)
 ```
 
-The unit tests cover the cleaning rules, the Glicko-2 implementation (checked against Glickman's published worked example), leakage, the matchup model, the auto-seeder, every dashboard case, the bracket (layout, byes, placements, resets, odds), the player-on-character term (no leakage from future games, player vs character effects kept apart) and the update workflow (which months to re-pull, catching up after a long gap, which events count as incomplete).
+The unit tests cover the cleaning rules, the Glicko-2 implementation (checked against Glickman's published worked example) and the newcomer starting rating, leakage, the matchup model, the auto-seeder, every dashboard case, the bracket (layout, byes, placements, resets, odds), the player-on-character term (no leakage from future games, player vs character effects kept apart) and the update workflow (which months to re-pull, catching up after a long gap, which events count as incomplete).
 
 ---
 
