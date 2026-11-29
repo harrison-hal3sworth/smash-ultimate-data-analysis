@@ -1,0 +1,83 @@
+character,expert_rank,expert_score,data_strength,strength_lo,strength_hi,data_rank,data_rank_lo,data_rank_hi,raw_win_rate,games,vs_expert_z,p,q_bh,expert_rank_outside_data_interval,verdict
+Steve,1,10.426,0.1589,0.1362,0.1799,3,1,3,0.5609,66213,10.06,0.0,0.0,False,data: stronger than experts rate
+Sonic,2,10.105,-0.047,-0.0818,-0.0191,59,44,69,0.5087,35061,-5.58,0.0,0.0,True,data: weaker than experts rate
+Snake,3,9.956,0.0809,0.066,0.0979,6,4,12,0.5627,75293,4.14,3e-05,0.00011,True,data: stronger than experts rate
+Mr. Game & Watch,4,9.883,0.003,-0.022,0.0311,36,22,49,0.5187,47883,-2.81,0.00496,0.01044,True,data: weaker than experts rate
+R.O.B.,5,9.809,0.048,0.0338,0.0636,15,11,23,0.56,80891,0.87,0.382,0.44749,True,consistent
+Min Min,6,9.677,0.1622,0.1414,0.1811,2,1,3,0.544,40653,10.76,0.0,0.0,True,data: stronger than experts rate
+Kazuya,7,9.451,0.1652,0.151,0.1845,1,1,3,0.5454,60761,12.52,0.0,0.0,True,data: stronger than experts rate
+Diddy Kong,8,8.997,0.0223,-0.0013,0.0474,25,16,38,0.5213,43131,-0.58,0.56258,0.60699,True,consistent
+Pyra/Mythra,9,8.899,-0.0971,-0.1178,-0.0694,74,66,78,0.4702,56666,-9.86,0.0,0.0,True,data: weaker than experts rate
+Luigi,10,8.786,0.0983,0.0764,0.1202,4,4,8,0.5194,48957,6.32,0.0,0.0,True,data: stronger than experts rate
+Peach/Daisy,11,8.415,0.0116,-0.0115,0.0402,34,19,43,0.5275,38208,-0.66,0.50754,0.56241,True,consistent
+Yoshi,12,8.39,0.0419,0.0204,0.0594,18,11,28,0.4936,58296,2.2,0.02775,0.04842,False,data: stronger than experts rate
+Fox,13,8.317,-0.0348,-0.0523,-0.0138,54,43,61,0.51,52324,-5.16,0.0,0.0,True,data: weaker than experts rate
+Joker,14,8.299,-0.0675,-0.0904,-0.0461,64,58,72,0.472,66430,-7.29,0.0,0.0,True,data: weaker than experts rate
+Samus/Dark Samus,15,8.094,-0.0293,-0.0543,-0.0027,50,39,61,0.4914,39590,-3.38,0.00072,0.00173,True,data: weaker than experts rate
+Palutena,16,8.032,0.036,0.0139,0.0577,22,12,33,0.5314,56675,1.82,0.06871,0.1063,False,consistent
+Pikachu,17,7.98,-0.0049,-0.0308,0.0199,38,29,51,0.4851,36709,-1.55,0.12036,0.17016,True,consistent
+Olimar,18,7.807,0.0608,0.0155,0.1192,11,4,30,0.5146,12800,1.76,0.07868,0.11948,False,consistent
+Wario,19,7.768,0.0135,-0.0167,0.0422,33,20,46,0.517,26663,0.12,0.90367,0.91166,True,consistent
+Roy,20,7.677,-0.0528,-0.0742,-0.0287,61,51,69,0.4889,63653,-5.49,0.0,0.0,True,data: weaker than experts rate
+Hero,21,7.654,-0.0006,-0.026,0.0221,37,27,50,0.5061,34737,-0.76,0.44451,0.51338,True,consistent
+Bayonetta,22,7.633,0.0152,-0.0111,0.0396,32,21,42,0.5433,41451,0.38,0.70038,0.73107,False,consistent
+Mario,23,7.589,-0.0067,-0.026,0.0119,39,31,50,0.5116,50900,-1.53,0.12533,0.17419,True,consistent
+Wolf,24,7.567,-0.0223,-0.0418,-0.0044,46,37,58,0.5056,64187,-2.99,0.00277,0.00615,True,data: weaker than experts rate
+Mii Brawler,25,7.486,-0.0957,-0.256,0.0028,73,36,82,0.4855,31059,-1.62,0.10567,0.15473,True,consistent
+Mega Man,26,7.4857,-0.0394,-0.074,-0.0101,56,41,69,0.5144,23063,-2.56,0.01056,0.02112,True,data: weaker than experts rate
+Sora,27,7.459,-0.025,-0.0551,0.0039,47,33,63,0.466,31852,-2.18,0.02922,0.04992,True,data: weaker than experts rate
+Cloud,28,7.362,-0.0713,-0.0908,-0.053,66,61,73,0.4888,65210,-7.34,0.0,0.0,True,data: weaker than experts rate
+Ryu,29,7.282,0.035,-0.0045,0.0681,23,10,38,0.5282,18477,1.51,0.13014,0.17495,False,consistent
+Corrin,30,7.144,-0.068,-0.1037,-0.0337,65,52,75,0.4627,27835,-4.05,5e-05,0.00015,True,data: weaker than experts rate
+Falco,31,7.13,0.0194,-0.0002,0.0391,26,20,38,0.4984,58389,1.57,0.11533,0.16591,False,consistent
+Shulk,32,6.882,0.0398,0.0048,0.0774,20,7,33,0.523,22162,2.13,0.0334,0.05478,False,consistent
+Captain Falcon,33,6.821,-0.0554,-0.0819,-0.0352,62,53,70,0.4831,52348,-4.39,1e-05,4e-05,True,data: weaker than experts rate
+Greninja,34,6.804,0.0555,0.0337,0.0808,13,7,22,0.5224,43219,4.42,1e-05,3e-05,True,data: stronger than experts rate
+Terry,35,6.503,0.0733,0.0546,0.0958,8,5,15,0.4764,40966,6.89,0.0,0.0,True,data: stronger than experts rate
+Pokémon Trainer,36,6.457,0.0186,-0.0054,0.0379,29,20,39,0.4996,53082,2.35,0.01889,0.03689,False,data: stronger than experts rate
+Lucina,37,6.443,-0.1179,-0.1487,-0.0915,78,72,80,0.4455,28167,-7.25,0.0,0.0,True,data: weaker than experts rate
+Ken,38,6.437,0.081,0.0493,0.1147,5,4,15,0.533,18006,4.95,0.0,0.0,True,data: stronger than experts rate
+Zero Suit Samus,39,6.42,0.0474,0.0254,0.0743,16,8,27,0.4964,35392,4.02,6e-05,0.00017,True,data: stronger than experts rate
+Pac-Man,40,6.408,0.0744,0.0437,0.1024,7,4,18,0.533,32983,5.93,0.0,0.0,True,data: stronger than experts rate
+Toon Link,41,6.29,-0.0113,-0.0449,0.0195,42,28,58,0.5152,26335,-0.11,0.91166,0.91166,False,consistent
+Young Link,42,6.207,-0.0741,-0.1046,-0.0481,69,57,75,0.4958,27728,-4.31,2e-05,5e-05,True,data: weaker than experts rate
+Pit/Dark Pit,43,6.092,-0.0828,-0.1142,-0.0601,71,62,77,0.4735,30430,-4.65,0.0,1e-05,True,data: weaker than experts rate
+Rosalina & Luma,44,6.08,-0.0379,-0.1158,0.024,55,26,76,0.4613,10834,-0.7,0.48493,0.54998,False,consistent
+Ice Climbers,45,6.027,0.0586,0.0109,0.0997,12,5,33,0.5081,15638,2.93,0.00343,0.00741,True,data: stronger than experts rate
+Donkey Kong,46,5.99,-0.0304,-0.0519,-0.0038,51,38,61,0.4916,36576,-1.28,0.19913,0.25513,False,consistent
+Pichu,47,5.722,-0.0719,-0.1059,-0.0199,67,46,75,0.4791,13627,-2.23,0.02546,0.04539,False,data: weaker than experts rate
+Inkling,48,5.609,0.0188,-0.012,0.0507,28,15,45,0.4842,28721,2.32,0.02048,0.03817,True,data: stronger than experts rate
+Ness,49,5.585,-0.0084,-0.0352,0.0085,41,32,52,0.513,52087,0.99,0.32255,0.38895,False,consistent
+Sheik,50,5.4,-0.1013,-0.1348,-0.0568,76,61,79,0.4899,18732,-3.81,0.00014,0.00037,True,data: weaker than experts rate
+Byleth,51,5.374,-0.0751,-0.1029,-0.0521,70,60,76,0.4397,26337,-3.41,0.00064,0.00159,True,data: weaker than experts rate
+Meta Knight,52,5.366,-0.0414,-0.0783,-0.0066,57,40,70,0.4857,17173,-0.92,0.35788,0.4253,False,consistent
+Sephiroth,53,5.298,-0.0076,-0.0372,0.0213,40,28,55,0.4814,32673,1.08,0.28234,0.34555,False,consistent
+Duck Hunt,54,5.148,0.053,0.0132,0.114,14,4,31,0.4806,11638,3.25,0.00117,0.00265,True,data: stronger than experts rate
+Isabelle,55,4.939,0.0177,-0.0277,0.0505,31,14,49,0.451,16796,2.32,0.0204,0.03817,True,data: stronger than experts rate
+Mii Gunner,56,4.9,0.0192,-0.046,0.0784,27,8,57,0.4887,7618,1.52,0.12783,0.1747,False,consistent
+Lucas,57,4.762,0.0439,0.0158,0.0716,17,8,30,0.5002,32128,5.12,0.0,0.0,True,data: stronger than experts rate
+Wii Fit Trainer,58,4.723,0.0694,0.045,0.0935,9,5,19,0.5223,30932,7.77,0.0,0.0,True,data: stronger than experts rate
+Robin,59,4.708,0.0067,-0.0289,0.043,35,17,50,0.4927,18627,1.94,0.05261,0.08296,True,consistent
+Ridley,60,4.628,-0.0472,-0.0958,-0.0179,60,45,73,0.4992,26347,-0.69,0.48961,0.54998,False,consistent
+Banjo & Kazooie,61,4.466,0.0329,-0.0025,0.0711,24,9,38,0.4868,18403,3.74,0.00019,0.00048,True,data: stronger than experts rate
+Bowser Jr.,62,4.404,0.0643,0.0346,0.1009,10,4,21,0.519,24635,6.42,0.0,0.0,True,data: stronger than experts rate
+Lucario,63,4.401,-0.1073,-0.179,-0.0548,77,61,80,0.4052,11082,-2.13,0.03329,0.05478,False,consistent
+Jigglypuff,64,4.355,-0.0253,-0.0649,0.0109,48,31,63,0.4446,21922,0.62,0.5339,0.58373,True,consistent
+Chrom,65,4.312,-0.0421,-0.0797,0.0037,58,37,70,0.498,16943,-0.2,0.8411,0.86213,False,consistent
+Link,66,4.238,-0.0592,-0.0896,-0.0287,63,48,72,0.4609,27483,-1.17,0.24393,0.30306,False,consistent
+Bowser,67,4.2,-0.0344,-0.062,-0.0099,52,41,65,0.4619,38916,0.38,0.70433,0.73107,True,consistent
+Incineroar,68,4.154,-0.014,-0.0401,0.0093,43,33,56,0.4536,36251,1.97,0.04927,0.07922,True,consistent
+Kirby,69,4.137,-0.174,-0.2167,-0.1325,81,78,81,0.4203,22304,-5.82,0.0,0.0,True,data: weaker than experts rate
+Piranha Plant,70,4.015,-0.0989,-0.135,-0.0594,75,61,79,0.447,16011,-2.74,0.00611,0.01253,False,data: weaker than experts rate
+Mii Swordfighter,71,3.77,-0.0347,-0.0985,0.0064,53,34,75,0.4655,10570,0.41,0.6808,0.72501,False,consistent
+Mewtwo,72,3.564,-0.0216,-0.0594,0.0093,45,33,63,0.4647,17312,1.45,0.14637,0.19359,True,consistent
+Zelda,73,3.474,0.0406,0.0131,0.0631,19,9,31,0.5052,28841,6.24,0.0,0.0,True,data: stronger than experts rate
+Marth,74,3.168,-0.2453,-0.2985,-0.2025,82,81,82,0.4285,14909,-7.31,0.0,0.0,True,data: weaker than experts rate
+Dr. Mario,75,3.115,-0.1297,-0.1673,-0.0802,79,71,80,0.4718,14458,-3.3,0.00098,0.0023,False,data: weaker than experts rate
+Ike,76,3.112,-0.0255,-0.0577,0.0016,49,36,65,0.4823,21235,1.71,0.08745,0.13037,True,consistent
+King K. Rool,77,3.069,-0.0741,-0.1004,-0.0415,68,56,75,0.4507,27203,-1.18,0.2385,0.30087,True,consistent
+King Dedede,78,2.901,0.0387,0.0154,0.0601,21,12,31,0.4863,29622,7.62,0.0,0.0,True,data: stronger than experts rate
+Villager,79,2.861,-0.0942,-0.1482,-0.05,72,58,79,0.4826,10715,-1.33,0.18282,0.23795,False,consistent
+Simon/Richter,80,2.565,-0.0149,-0.043,0.0317,44,22,57,0.5121,14992,2.31,0.02116,0.03857,True,data: stronger than experts rate
+Little Mac,81,2.288,0.0183,-0.0084,0.0441,30,18,40,0.4717,30777,5.79,0.0,0.0,True,data: stronger than experts rate
+Ganondorf,82,1.768,-0.1618,-0.2069,-0.1216,80,78,81,0.4387,17909,-4.01,6e-05,0.00017,True,data: weaker than experts rate

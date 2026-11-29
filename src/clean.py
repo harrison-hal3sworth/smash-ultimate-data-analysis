@@ -75,7 +75,20 @@ def clean_sets(sets: pd.DataFrame, log: list) -> tuple[pd.DataFrame, pd.DataFram
     return sets_all, done.copy()
 
 
-def clean_games(games: pd.DataFrame, sets_complete: pd.DataFrame, log: list) -> pd.DataFrame:
+def games_played(display_score: pd.Series) -> pd.Series:
+    """Games played in a set, from start.gg's score string "TagA 3 - TagB 2" (NaN if unparseable)."""
+    s = display_score.astype(str)
+    left = pd.to_numeric(s.str.extract(r" (\d+) - (?!.* \d+ - )", expand=False), errors="coerce")
+    right = pd.to_numeric(s.str.extract(r" (\d+)\s*$", expand=False), errors="coerce")
+    return left + right
+
+
+def clean_games(games: pd.DataFrame, sets_complete: pd.DataFrame, log: list,
+                bad_game_numbers: str = "drop_set", complete_sets_only: bool = False) -> pd.DataFrame:
+    """Judgment calls (defaults = the main analysis):
+    bad_game_numbers   "drop_set": a game numbered outside 1-9 voids its whole set (the report is
+                       untrustworthy); "drop_game": drop only the bad game rows.
+    complete_sets_only keep only sets where every game played has both characters reported."""
     def step(df, msg):
         log.append(("games", msg, len(df)))
         return df
@@ -85,12 +98,24 @@ def clean_games(games: pd.DataFrame, sets_complete: pd.DataFrame, log: list) -> 
     df = step(df.drop_duplicates(["set_id", "game_num"]), "drop duplicate (set_id, game_num)")
     # reporting errors: a real set is best-of-9 at most, numbered from 1 (the full data has
     # e.g. one 94-"game" set and one numbered 0, 2, 3) -> drop the whole set
-    bad_sets = df.loc[~df.game_num.between(1, 9), "set_id"].unique()
-    df = step(df[~df.set_id.isin(bad_sets)], "drop sets with game numbers outside 1-9 (reporting errors)")
+    if bad_game_numbers == "drop_set":
+        bad_sets = df.loc[~df.game_num.between(1, 9), "set_id"].unique()
+        df = step(df[~df.set_id.isin(bad_sets)], "drop sets with game numbers outside 1-9 (reporting errors)")
+    elif bad_game_numbers == "drop_game":
+        df = step(df[df.game_num.between(1, 9)], "drop games numbered outside 1-9 (keep the rest of the set)")
+    else:
+        raise ValueError("bad_game_numbers must be 'drop_set' or 'drop_game'")
     df = step(df[~df.p1_char.isin(EXCLUDE_CHARS) & ~df.p2_char.isin(EXCLUDE_CHARS)],
               f"drop {', '.join(sorted(EXCLUDE_CHARS))}")
     df = step(df[(df.winner_id == df.p1_id) | (df.winner_id == df.p2_id)],
               "keep games whose winner is one of the two players")
+    if complete_sets_only:
+        # games actually played = the two numbers in the score ("Goose 3 - Yozuli 2" -> 5); start.gg's
+        # total_games field is the maximum set length, not the games played
+        played = games_played(sets_complete.set_index("set_id").display_score)
+        n = df.groupby("set_id").size()
+        full = n.index[n.to_numpy() >= played.reindex(n.index).fillna(np.inf).to_numpy()]
+        df = step(df[df.set_id.isin(full)], "keep only sets with every game's characters reported")
 
     df = df.copy()
     df["date"] = pd.to_datetime(df["date"], errors="coerce")
@@ -121,14 +146,39 @@ def player_view(games: pd.DataFrame) -> pd.DataFrame:
     return pg
 
 
-def load_clean(root: Path | None = None) -> dict:
+JUDGMENT_CALLS = {
+    # name: (default, alternative) -- the alternatives are what the stability analysis switches to
+    "min_entrants": (32, 64),               # smallest events kept
+    "since": (None, "2021-12-02"),          # all years, or only after the final balance patch (13.0.1, Dec 1 2021)
+    "min_char_share": (0.0, 0.8),           # events kept by share of their sets that report characters
+    "complete_sets_only": (False, True),    # partial character reports kept, or only fully reported sets
+    "bad_game_numbers": ("drop_set", "drop_game"),
+}
+
+
+def load_clean(root: Path | None = None, min_entrants: int = 32, since: str | None = None,
+               min_char_share: float = 0.0, complete_sets_only: bool = False,
+               bad_game_numbers: str = "drop_set", data: tuple | None = None) -> dict:
     """Load step-04 output and apply every cleaning rule. Returns a dict:
-    sets_all, sets, games, pg (player view), log (DataFrame of row counts per step)."""
+    sets_all, sets, games, pg (player view), log (DataFrame of row counts per step).
+    The keyword arguments are the cleaning judgment calls (see JUDGMENT_CALLS); the defaults are
+    the main analysis. `data` = (sets_raw, games_raw) skips re-reading the CSVs."""
     root = root or find_root()
     log: list = []
-    sets_raw, games_raw = load_processed(root)
+    sets_raw, games_raw = data if data is not None else load_processed(root)
     sets_all, sets_c = clean_sets(sets_raw, log)
-    games_c = clean_games(games_raw, sets_c, log)
+    if min_entrants > 32:
+        sets_c = sets_c[sets_c.num_entrants >= min_entrants]
+        log.append(("sets", f"keep events with {min_entrants}+ entrants", len(sets_c)))
+    if since is not None:
+        sets_c = sets_c[sets_c.date >= pd.Timestamp(since)]
+        log.append(("sets", f"keep sets from {since} on", len(sets_c)))
+    if min_char_share > 0:
+        share = sets_c.groupby("event_id").has_chars.mean()
+        keep = share.index[share >= min_char_share]
+        sets_c = sets_c[sets_c.event_id.isin(keep)]
+        log.append(("sets", f"keep events where {min_char_share:.0%}+ of sets report characters", len(sets_c)))
+    games_c = clean_games(games_raw, sets_c, log, bad_game_numbers, complete_sets_only)
     pg = player_view(games_c)
     return {
         "sets_all": sets_all,

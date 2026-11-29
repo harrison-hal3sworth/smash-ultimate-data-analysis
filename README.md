@@ -57,6 +57,8 @@ The app opens in your browser at `http://localhost:8501`. The first load takes a
 - **Matchup model:** a logistic regression on 1.37M games. It combines the players' rating gap, each character's overall strength, and a matchup-specific adjustment. Rarely played matchups are pulled toward the two characters' overall strengths.
 - **Player-on-character term:** how familiar each player is with the character they picked (the share of their earlier games on it), plus how much better or worse they do on that character than on their other characters. Picking a character a player rarely uses lowers their chance, and the dashboard says so. A separate player-level adjustment is fitted alongside, so these terms only describe differences *between a player's characters*; the dashboard leaves the player-level part out, so player strength is still the rating behind the rank.
 - **Main finding so far:** skill explains most outcomes. On 2026 games, characters alone improve per-game accuracy from 69.4% to 69.7%; adding the player-on-character term raises it to 70.0% and cuts log loss by 4.6 times as much as the matchups alone did (0.0073 vs 0.0016). Both gains are statistically reliable.
+- **Experts vs data:** skill-adjusted character strength agrees only moderately with the UltRank tier list (rank correlation 0.33, 95% interval 0.26-0.39; shuffled tier lists reach 0.18). Raw win rates agree more (0.59) because stronger players pick the characters experts rate highly, and ratings absorb part of a character's strength, so the true agreement lies between the two. In matchups, the higher-tier character is favoured 55% of the time (66% of clearly lopsided matchups). Player ratings agree closely with the UltRank player ranking (0.78). Details: [`reports/expert_comparison.md`](reports/expert_comparison.md).
+- **PCS checks:** every cleaning judgment call is a function argument, and all 32 combinations, 11 alternative methods and 100 event bootstraps were re-run. The character ranking is stable (median 0.90 across cleaning choices); agreement with experts ranges 0.20-0.47. Details: [`reports/pcs_stability.md`](reports/pcs_stability.md) and [`docs/judgment_calls.md`](docs/judgment_calls.md).
 
 Full results: [`reports/validation.md`](reports/validation.md) and [`data/models/model_report.txt`](data/models/model_report.txt).
 
@@ -81,12 +83,17 @@ src/
   bracket.py              predicted double-elimination bracket, event odds and bracket drawing
   08_pull_seeding.py      organizer seeds + final placements for test events
   09_validate_seeding.py  auto-seeder vs organizer seeding report
+  pcs.py                  shared code for the expert comparison and PCS checks
+  10_expert_comparison.py experts vs data -> reports/expert_comparison.md
+  11_pcs_stability.py     judgment calls, methods, bootstrap, representativeness -> reports/pcs_stability.md
   update.py               one-command data refresh (see below)
   app.py                  Streamlit dashboard
 scripts/update_weekly.bat runs update.py from Windows Task Scheduler
 EDA/cleaning.ipynb        exploratory analysis (figures in outputs/figures/)
 tests/                    pytest suite
 data/models/              fitted models used by the app (committed)
+data/external/            expert data: UltRank tier lists and player ranking, with sources
+docs/                     data collection, codebook, judgment-call log (PCS documentation)
 reports/                  validation reports, update history, figures and tables
 logs/                     update logs (not committed)
 ```
@@ -109,6 +116,8 @@ python src/06_fetch_icons.py        # one API call
 python src/07_validate.py           # a few minutes
 python src/08_pull_seeding.py       # seeds + placements for 50 test events, ~5 minutes
 python src/09_validate_seeding.py   # auto-seeder validation -> reports/seeding_validation.md
+python src/10_expert_comparison.py  # experts vs data -> reports/expert_comparison.md (~15 min)
+python src/11_pcs_stability.py      # PCS stability checks -> reports/pcs_stability.md (~10 min)
 ```
 
 Steps 01 and 03 can be stopped and restarted at any time, and they pick up where they left off. start.gg rate-limits each token, so run only one pull at a time.
@@ -154,11 +163,11 @@ The computer must be on and awake at that time. To run it now as a test: `schtas
 ## Tests
 
 ```bash
-pytest -m "not data"   # 188 unit tests on small made-up data; no data needed, a few seconds
+pytest -m "not data"   # 201 unit tests on small made-up data; no data needed, a few seconds
 pytest -m data         # 10 checks on the real pipeline outputs (needs data/processed and data/models)
 ```
 
-The unit tests cover the cleaning rules, the Glicko-2 implementation (checked against Glickman's published worked example) and the newcomer starting rating, leakage, the matchup model, the auto-seeder, every dashboard case, the bracket (layout, byes, placements, resets, odds), the player-on-character term (no leakage from future games, player vs character effects kept apart) and the update workflow (which months to re-pull, catching up after a long gap, which events count as incomplete).
+The unit tests cover the cleaning rules, the Glicko-2 implementation (checked against Glickman's published worked example) and the newcomer starting rating, the cleaning judgment calls and the PCS helpers, leakage, the matchup model, the auto-seeder, every dashboard case, the bracket (layout, byes, placements, resets, odds), the player-on-character term (no leakage from future games, player vs character effects kept apart) and the update workflow (which months to re-pull, catching up after a long gap, which events count as incomplete).
 
 ---
 
