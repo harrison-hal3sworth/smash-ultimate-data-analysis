@@ -32,6 +32,7 @@ The app opens in your browser at `http://localhost:8501`. The first load takes a
 2. **See each player's character split**, e.g. Cloud 80%, Pyra & Mythra 10%, Other 9%, over the last 12 months.
 3. **Pick a character for each side** (optional). The player's main character is listed first.
 4. **Read the prediction**, shown as a set split (e.g. 57-43) with the per-game split underneath. Choose best-of-3 or best-of-5 at the top.
+5. **Compare with the experts.** When two characters are picked, a *Data vs experts* panel shows each character's UltRank tier and its rank in the skill-adjusted data (with a 95% interval), and for the matchup: games observed, the observed win rate with a 95% interval, the skill-adjusted estimate, what the tier list expects, and whether the data clearly agrees, disagrees or is too close to call.
 
 | You select | The prediction uses |
 | --- | --- |
@@ -86,6 +87,7 @@ src/
   pcs.py                  shared code for the expert comparison and PCS checks
   10_expert_comparison.py experts vs data -> reports/expert_comparison.md
   11_pcs_stability.py     judgment calls, methods, bootstrap, representativeness -> reports/pcs_stability.md
+  12_eda_figures.py       slide-sized EDA figures -> reports/figures/eda/, reports/eda_summary.md
   update.py               one-command data refresh (see below)
   app.py                  Streamlit dashboard
 scripts/update_weekly.bat runs update.py from Windows Task Scheduler
@@ -118,6 +120,7 @@ python src/08_pull_seeding.py       # seeds + placements for 50 test events, ~5 
 python src/09_validate_seeding.py   # auto-seeder validation -> reports/seeding_validation.md
 python src/10_expert_comparison.py  # experts vs data -> reports/expert_comparison.md (~15 min)
 python src/11_pcs_stability.py      # PCS stability checks -> reports/pcs_stability.md (~10 min)
+python src/12_eda_figures.py        # EDA figures for the slides (~1 min)
 ```
 
 Steps 01 and 03 can be stopped and restarted at any time, and they pick up where they left off. start.gg rate-limits each token, so run only one pull at a time.
@@ -146,6 +149,8 @@ Each run:
 
 Other options: `--skip-pull` rebuilds from data already on disk without calling the API, and `--validate` also re-runs the validation report. Only one update can run at a time; a crashed run's lock (`data/.update.lock`) is ignored after 12 hours.
 
+After an update, re-run `python src/10_expert_comparison.py` to refresh the *Data vs experts* panel (its data ranks come from that step).
+
 **To get the latest data on another computer**, run `git pull` and restart the dashboard.
 
 ### Run it weekly (Windows)
@@ -163,8 +168,8 @@ The computer must be on and awake at that time. To run it now as a test: `schtas
 ## Tests
 
 ```bash
-pytest -m "not data"   # 201 unit tests on small made-up data; no data needed, a few seconds
-pytest -m data         # 10 checks on the real pipeline outputs (needs data/processed and data/models)
+pytest -m "not data"   # 207 unit tests on small made-up data; no data needed, a few seconds
+pytest -m data         # 11 checks on the real pipeline outputs (needs data/processed and data/models)
 ```
 
 The unit tests cover the cleaning rules, the Glicko-2 implementation (checked against Glickman's published worked example) and the newcomer starting rating, the cleaning judgment calls and the PCS helpers, leakage, the matchup model, the auto-seeder, every dashboard case, the bracket (layout, byes, placements, resets, odds), the player-on-character term (no leakage from future games, player vs character effects kept apart) and the update workflow (which months to re-pull, catching up after a long gap, which events count as incomplete).
