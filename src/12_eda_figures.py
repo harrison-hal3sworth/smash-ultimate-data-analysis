@@ -88,7 +88,7 @@ def activity(sets_all, sets, out):
     fig.savefig(out / "eda_1_activity.png")
     plt.close(fig)
     return {
-        "first year shown": int(cov.index.min()), "last set date": f"{last:%Y-%m-%d}",
+        "first year shown": str(cov.index.min()), "last set date": f"{last:%Y-%m-%d}",
         "completed sets": int(len(sets)), "players": int(len(appear)),
         "median sets per player": float(appear.median()),
         f"% players with < {NEWCOMER_SETS} sets": round(newc, 1),
