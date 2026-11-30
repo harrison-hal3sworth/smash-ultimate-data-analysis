@@ -1,4 +1,4 @@
 comparison,spearman,top10_overlap
-random half A vs half B (by event),0.8915420538704656,6 / 10
-before 2025 vs 2025 onward,0.6968724939855654,5 / 10
-penalty 10/100 vs 100/1000,0.8970328789093824,7 / 10
+random half A vs half B (by event),0.8597103636964007,6 / 10
+before 2025 vs 2025 onward,0.7014576159252794,5 / 10
+penalty 10/100 vs 100/1000,0.9049389122128403,7 / 10
