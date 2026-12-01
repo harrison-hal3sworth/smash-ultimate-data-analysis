@@ -1,10 +1,12 @@
-python-dotenv
-pyyaml
-pandas
-numpy
-jupyter
-scipy
-requests
-matplotlib
-pytest
-streamlit
+# Built and tested with Python 3.12.4. Versions are pinned to the working setup so a fresh
+# install years from now gets the same packages. To upgrade deliberately: change a version,
+# reinstall, and run `pytest` and `pytest -m data` before committing.
+pandas==3.0.6
+numpy==2.5.4
+scipy==1.18.1
+matplotlib==3.11.2
+requests==2.34.2
+tqdm==4.70.1
+streamlit==1.66.1
+pytest==9.2.0
+ipykernel==7.4.0  # only needed to run EDA/cleaning.ipynb in VS Code or Jupyter

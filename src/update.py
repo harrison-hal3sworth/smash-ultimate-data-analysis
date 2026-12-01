@@ -1,3 +1,5 @@
+# Contains Claude generated code
+
 """
 update.py  —  refresh the data and models in one command (built to run weekly, unattended).
 
@@ -14,17 +16,22 @@ What one run does:
   6. Run the data checks (pytest -m data). If anything fails, the old models are restored,
      so the dashboard never ends up on a broken build.
   7. Log a before/after summary to logs/ and a row to reports/update_history.csv.
-     Optionally re-run the validation report (--validate) and commit + push the new models
-     (--commit) so anyone running the dashboard just needs `git pull`.
+     Optionally re-run the validation report (--validate), refresh the dashboard's
+     data-vs-experts ranks (--experts, step 10, about 15 min), and commit + push the new
+     models (--commit) so anyone running the dashboard just needs `git pull`.
 
 Run from the project root:
     python src/update.py --dry-run      # show what would be refreshed, change nothing
     python src/update.py                # full update (about 20-40 min for a week of new data)
     python src/update.py --commit       # ... and commit + push data/models
+    python src/update.py --experts --commit   # refresh the expert ranks too, push every run
+    python src/update.py --experts --commit --commit-interval 28   # what the weekly task runs:
+                                        # update weekly, but commit + push at most every 28 days
     python src/update.py --skip-pull    # rebuild tables + models from data already on disk
     python src/update.py --since 2026-06  # force a re-pull of tournaments from June 2026 on
 
-Schedule it weekly with scripts/update_weekly.bat (see README).
+Schedule it weekly with scripts/update_weekly.bat (Windows) or scripts/update_weekly.sh
+(macOS / Linux); see MAINTAINING.md.
 """
 
 from datetime import date, datetime, timedelta, timezone
@@ -252,16 +259,58 @@ def run_data_checks() -> bool:
     return r.returncode == 0
 
 
-def git_commit(summary: str) -> None:
-    log("── committing data/models")
+def refresh_experts() -> bool:
+    """Re-run step 10 so data/models/expert_characters.csv (the dashboard's data-vs-experts panel)
+    matches the new models. Not fatal: if it fails, the new models stay and the panel keeps its
+    previous ranks."""
+    try:
+        run_step("data vs experts", "10_expert_comparison.py")
+        return True
+    except RuntimeError as e:
+        log(f"   expert comparison failed, previous ranks kept: {e}")
+        return False
+
+
+COMMIT_PATHS = ["data/models", "data/interim", "reports"]   # what an update changes that the repo tracks
+
+
+def commit_due(interval_days: int, last_commit_ts: float | None, now_ts: float) -> bool:
+    """Whether to commit now. interval_days = 0 commits every successful run; otherwise only if the last
+    data-update commit is at least that many days old (or there is none). Fewer commits keep the
+    repository small: each one stores new copies of the player tables (tens of MB)."""
+    if interval_days <= 0 or last_commit_ts is None:
+        return True
+    return (now_ts - last_commit_ts) >= interval_days * 86400
+
+
+def last_data_commit_time() -> float | None:
+    """Unix time of the newest 'Data update' commit, or None if there isn't one."""
+    r = subprocess.run(["git", "log", "-1", "--format=%ct", "--grep=^Data update"], cwd=ROOT,
+                       capture_output=True, text=True)
+    out = (r.stdout or "").strip()
+    return float(out) if r.returncode == 0 and out else None
+
+
+def git_commit(summary: str, interval_days: int = 0) -> None:
+    if not commit_due(interval_days, last_data_commit_time(), time.time()):
+        log(f"── not committing: the last data-update commit is less than {interval_days} days old "
+            "(the changes are kept and go into the next commit)")
+        return
+    log("── committing models, event list and reports")
     def git(*a):
         return subprocess.run(["git", *a], cwd=ROOT, capture_output=True, text=True)
-    git("add", "data/models", "reports/update_history.csv")
+    git("add", *COMMIT_PATHS)
     if git("diff", "--cached", "--quiet").returncode == 0:
-        log("   nothing changed in data/models; no commit")
+        log("   nothing changed; no commit")
         return
     c = git("commit", "-m", f"Data update {date.today():%Y-%m-%d}: {summary}")
     log("   " + (c.stdout or c.stderr).strip().splitlines()[0])
+    # bring in anyone else's commits first, so the push isn't rejected
+    r = git("pull", "--rebase", "--autostash")
+    if r.returncode != 0:
+        git("rebase", "--abort")
+        log(f"   pull before push failed, not pushed (commit kept locally): {(r.stderr or '').strip()[:300]}")
+        return
     p = git("push")
     log("   pushed" if p.returncode == 0 else f"   push failed: {(p.stderr or '').strip()[:300]}")
 
@@ -336,6 +385,8 @@ def main(args) -> int:
             raise RuntimeError("data checks failed")
         if args.validate:
             run_step("validation report", "07_validate.py")
+        if args.experts:
+            refresh_experts()
     except Exception as e:                               # log, keep the old models, exit non-zero
         status = f"failed: {e}"
         log(f"UPDATE FAILED: {e}")
@@ -362,16 +413,23 @@ def main(args) -> int:
         "top10": "; ".join(after["top10"]),
     })
     if status == "ok" and args.commit:
-        git_commit(summary)
+        git_commit(summary, args.commit_interval)
     return 0 if status == "ok" else 1
 
 
-if __name__ == "__main__":
+def build_parser() -> argparse.ArgumentParser:
     p = argparse.ArgumentParser(description="Refresh start.gg data and rebuild the models.")
     p.add_argument("--dry-run", action="store_true", help="show what would be refreshed; change nothing")
     p.add_argument("--since", metavar="YYYY-MM", help="re-pull tournaments from this month on "
                    "(default: worked out from the last update or pull)")
     p.add_argument("--skip-pull", action="store_true", help="no API calls; rebuild tables + models from disk")
     p.add_argument("--validate", action="store_true", help="also re-run the validation report (07)")
-    p.add_argument("--commit", action="store_true", help="commit + push data/models when the update succeeds")
-    sys.exit(main(p.parse_args()))
+    p.add_argument("--experts", action="store_true", help="also refresh the data-vs-experts ranks (step 10, ~15 min)")
+    p.add_argument("--commit", action="store_true", help="commit + push models, event list and reports when the update succeeds")
+    p.add_argument("--commit-interval", type=int, default=0, metavar="DAYS",
+                   help="with --commit: only commit if the last data-update commit is at least DAYS old (default 0: every run)")
+    return p
+
+
+if __name__ == "__main__":
+    sys.exit(main(build_parser().parse_args()))

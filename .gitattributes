@@ -1,0 +1,23 @@
+# Consistent line endings no matter who commits from which OS.
+# Source and docs: LF in the repository and in checkouts.
+*.py              text eol=lf
+*.md              text eol=lf
+*.txt             text eol=lf
+*.ini             text eol=lf
+*.toml            text eol=lf
+*.sh              text eol=lf
+*.ipynb           text eol=lf
+.gitignore        text eol=lf
+.gitattributes    text eol=lf
+.python-version   text eol=lf
+
+# Windows scripts need CRLF to run reliably.
+*.bat             text eol=crlf
+*.ps1             text eol=crlf
+
+# Never touch these.
+*.png             binary
+*.jpg             binary
+*.pdf             binary
+*.gz              binary
+*.parquet         binary

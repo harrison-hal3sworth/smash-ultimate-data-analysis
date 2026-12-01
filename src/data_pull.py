@@ -3,7 +3,7 @@
 """
 Minimal start.gg GraphQL client for the Smash Ultimate project.
  
-Token: put it in secrets/startgg_token.txt (gitignored) or set STARTGG_TOKEN.
+Token: put it in secrets/key.txt (gitignored) or set STARTGG_TOKEN.
 Docs / explorer: https://developer.start.gg/docs/intro
 """
  

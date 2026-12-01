@@ -6,14 +6,18 @@ This project pulls tournament data from the [start.gg](https://start.gg) API, ra
 
 **Data:** US offline singles events with 32+ entrants, January 2019 to November 2026. That's 27,013 events, 2.81M completed sets and 1.44M games with both characters reported. The data is refreshed with `src/update.py` (see [Keeping the data up to date](#keeping-the-data-up-to-date)); each refresh is logged in `reports/update_history.csv`.
 
+**About:** a MATH 534 project at Binghamton University (Fall 2026) by Harrison Halesworth (data scientist) with Ari Jain (project manager). Slides from the final presentation: [`reports/presentation.pdf`](reports/presentation.pdf). The exact version presented is tagged [`v1.0`](https://github.com/harrison-hal3sworth/smash-ultimate-data-analysis/tree/v1.0); the main branch keeps updating with new tournaments. Maintainers: see [`MAINTAINING.md`](MAINTAINING.md).
+
+![The matchup predictor: two players and their characters, with the data-vs-experts check](reports/figures/app/app_3_with_characters.png)
+
 ---
 
 ## Run the dashboard
 
-You need **Python 3.10 or newer** and **Git**. No API key or raw data is needed: the fitted models are included in the repo.
+You need **Python 3.12** (the version it was built and tested with; package versions are pinned in `requirements.txt`) and **Git**. No API key or raw data is needed: the fitted models are included in the repo.
 
 ```bash
-git clone https://github.com/harrison-hal3sworth/smash-ultimate-data-analysis.git
+git clone --depth 1 https://github.com/harrison-hal3sworth/smash-ultimate-data-analysis.git
 cd smash-ultimate-data-analysis
 
 python -m venv .venv
@@ -24,7 +28,7 @@ pip install -r requirements.txt
 streamlit run src/app.py
 ```
 
-The app opens in your browser at `http://localhost:8501`. The first load takes a few seconds while it reads the player table. Character icons are loaded from start.gg, so they need an internet connection. The app works without them.
+`--depth 1` downloads only the latest version, not the full history of weekly data updates, which is much faster; leave it out if you plan to work on the code's history. The app opens in your browser at `http://localhost:8501`. The first load takes a few seconds while it reads the player table. Character icons are loaded from start.gg, so they need an internet connection. The app works without them.
 
 ### Using it
 
@@ -61,7 +65,7 @@ The app opens in your browser at `http://localhost:8501`. The first load takes a
 - **Experts vs data:** skill-adjusted character strength agrees only moderately with the UltRank tier list (rank correlation 0.33, 95% interval 0.26-0.37; shuffled tier lists reach 0.18). Raw win rates agree more (0.58) because stronger players pick the characters experts rate highly, and ratings absorb part of a character's strength, so the true agreement lies between the two. In matchups, the higher-tier character is favoured 56% of the time (66% of clearly lopsided matchups). Player ratings agree closely with the UltRank player ranking (0.78). Details: [`reports/expert_comparison.md`](reports/expert_comparison.md).
 - **PCS checks:** every cleaning judgment call is a function argument, and all 32 combinations, 11 alternative methods and 100 event bootstraps were re-run. The character ranking is stable (median 0.90 across cleaning choices); agreement with experts ranges 0.20-0.47. Details: [`reports/pcs_stability.md`](reports/pcs_stability.md) and [`docs/judgment_calls.md`](docs/judgment_calls.md).
 
-Full results: [`reports/validation.md`](reports/validation.md) and [`data/models/model_report.txt`](data/models/model_report.txt).
+Full results: [`reports/validation.md`](reports/validation.md) and [`data/models/model_report.txt`](data/models/model_report.txt). The numbers on this page are from the data through November 29, 2026 (the version presented in MATH 534). The weekly update regenerates the reports, so those files may have moved on since.
 
 ---
 
@@ -90,7 +94,8 @@ src/
   12_eda_figures.py       slide-sized EDA figures -> reports/figures/eda/, reports/eda_summary.md
   update.py               one-command data refresh (see below)
   app.py                  Streamlit dashboard
-scripts/update_weekly.bat runs update.py from Windows Task Scheduler
+scripts/                  weekly update job: update_weekly.bat + register_weekly_task.ps1 (Windows), update_weekly.sh (macOS / Linux)
+MAINTAINING.md            handover notes: setup, the weekly job, occasional jobs, troubleshooting
 EDA/cleaning.ipynb        exploratory analysis (figures in outputs/figures/)
 tests/                    pytest suite
 data/models/              fitted models used by the app (committed)
@@ -136,7 +141,8 @@ One command refreshes everything: it pulls tournaments and sets added since the 
 ```bash
 python src/update.py --dry-run   # show what would be refreshed; changes nothing
 python src/update.py             # full update, about 20-40 minutes for a week of new events
-python src/update.py --commit    # ... then commit + push data/models so others can `git pull`
+python src/update.py --commit    # ... then commit + push the models so others can `git pull`
+python src/update.py --experts --commit   # also refresh the Data vs experts ranks (what the weekly job runs)
 ```
 
 Each run:
@@ -149,40 +155,68 @@ Each run:
 
 Other options: `--skip-pull` rebuilds from data already on disk without calling the API, and `--validate` also re-runs the validation report. Only one update can run at a time; a crashed run's lock (`data/.update.lock`) is ignored after 12 hours.
 
-After an update, re-run `python src/10_expert_comparison.py` to refresh the *Data vs experts* panel (its data ranks come from that step).
+`--experts` also re-runs step 10 (about 15 minutes) so the *Data vs experts* panel's data ranks stay current; if it fails, the new models are kept and the panel keeps its previous ranks. `--commit` commits the models, event list and reports, pulls anyone else's commits, then pushes.
 
 **To get the latest data on another computer**, run `git pull` and restart the dashboard.
 
-### Run it weekly (Windows)
+### Run it weekly
 
-`scripts/update_weekly.bat` runs `update.py --commit` with the project's virtual environment. To schedule it for 3 a.m. every Monday, open a terminal in the project folder and run:
+The weekly job runs `update.py --experts --commit --commit-interval 28` with the project's virtual environment, every Monday at 3 a.m.: the data and models update every week, and the results are committed and pushed at most once every 28 days, which keeps the repository from growing by tens of MB a week. Set it up once on the computer that will do the updates (only one computer should, or the two will race each other):
 
-```bat
-schtasks /create /tn "Smash data update" /tr "\"%cd%\scripts\update_weekly.bat\"" /sc weekly /d MON /st 03:00
-```
+- **Windows:** in PowerShell, from the project folder: `powershell -ExecutionPolicy Bypass -File scripts\register_weekly_task.ps1`. It catches up after a missed run and wakes the computer if it can. Test it now with `schtasks /run /tn "Smash data update"`.
+- **macOS / Linux:** `chmod +x scripts/update_weekly.sh`, then add `0 3 * * 1 /path/to/smash-ultimate-data-analysis/scripts/update_weekly.sh` with `crontab -e`.
 
-The computer must be on and awake at that time. To run it now as a test: `schtasks /run /tn "Smash data update"`. Output goes to `logs/scheduler.log`. For `--commit` to push, Git on that computer must already be signed in to GitHub.
+Output goes to `logs/scheduler.log` and `logs/update_<date>.log`. For the push to work, Git on that computer must already be signed in to GitHub. Full handover notes, including the API key and what to do when something breaks: [`MAINTAINING.md`](MAINTAINING.md).
 
 ---
 
 ## Tests
 
+The suite has two layers that protect against different things:
+
+- **Unit tests** (`pytest -m "not data"`, a few seconds) check that the code does what the methods say, on small hand-made or simulated data where the right answer is known in advance. They need no data and no API key, so run them after **any code change**.
+- **Data checks** (`pytest -m data`) check that the **real pipeline outputs** in `data/processed` and `data/models` are sane. They run automatically inside every `update.py` run: if one fails, the update is rolled back and the previous models are restored. They are skipped if the data isn't there.
+
 ```bash
-pytest -m "not data"   # 207 unit tests on small made-up data; no data needed, a few seconds
-pytest -m data         # 11 checks on the real pipeline outputs (needs data/processed and data/models)
+pytest -m "not data"   # 116 unit tests (some run on several inputs); no data needed
+pytest -m data         # 11 checks on the real outputs
+pytest                 # both
 ```
 
-The unit tests cover the cleaning rules, the Glicko-2 implementation (checked against Glickman's published worked example) and the newcomer starting rating, the cleaning judgment calls and the PCS helpers, leakage, the matchup model, the auto-seeder, every dashboard case, the bracket (layout, byes, placements, resets, odds), the player-on-character term (no leakage from future games, player vs character effects kept apart) and the update workflow (which months to re-pull, catching up after a long gap, which events count as incomplete).
+### How the unit tests check correctness
+
+- **Known answers:** the Glicko-2 code reproduces Glickman's published worked example to the decimal; the Benjamini-Hochberg code matches the textbook procedure; set probabilities match hand-computed values.
+- **Parameter recovery:** data is simulated from known rating effects, character strengths or familiarity effects, and the fitted models must recover them. This is how the matchup model, the strength model and the newcomer starting rating are tested.
+- **No leakage:** a player's rating going into a set, and their familiarity with a character, must use only earlier results. Changing a future result must not change any earlier prediction.
+- **Symmetry:** swapping who is "player A" and "player B" must flip every prediction exactly (P becomes 1 - P), mirror matches must come out even, and random side assignment must remove any first-slot advantage. This is what justifies having no intercept.
+- **Edge cases:** unknown players and characters, missing characters, mirrors, rare matchups, tiny fields, byes and bracket resets, empty or in-progress events, crashed updates.
+
+### What each file covers
+
+| File | What it protects |
+|---|---|
+| `test_clean.py` | Cleaning rules: only completed sets with two players, duplicates and "Random Character" removed, impossible game numbers caught, mirrors flagged, Wilson intervals stay in 0-1 |
+| `test_pcs.py` | The cleaning judgment calls behave as documented (defaults reproduce the main analysis, each alternative does what it says), echo-fighter pooling, the strength fit, the event bootstrap and Benjamini-Hochberg |
+| `test_ratings.py` | Glicko-2: Glickman's example, no leakage from future results, sets in the same week rated together, RD shrinking with play and growing when idle, the newcomer starting rating |
+| `test_matchup_model.py` | The matchup model's symmetry (swapping sides negates the prediction), recovery of known effects, ridge shrinkage of rare matchups, random side assignment |
+| `test_player_char.py` | Familiarity uses only earlier games and is computed the same way in training and in the app; the player-on-character term is recovered, kept separate from player skill, and handled by the dashboard and seeder |
+| `test_predict.py` | Every dashboard case: player search and shared tags, character splits, win and set probabilities, unrated players, uncertainty, mirrors, rare-matchup warnings, and the *Data vs experts* verdicts (agree, disagree, too close to call) |
+| `test_seeder.py` | Auto-seeder probabilities are complementary and match the dashboard, characters break ties, unknown entrants get the newcomer rating, and the evaluation metrics (Spearman, top 8, set accuracy) are computed correctly |
+| `test_bracket.py` | Double elimination: standard seeding order, byes, valid placements, grand-final resets, simulated odds that add up, and the drawn bracket |
+| `test_update.py` | The weekly update's logic: which months to re-pull (including year boundaries and long gaps), which events count as incomplete, the lock file, and where the last pull is read from |
+| `test_data_integrity.py` (data checks) | On the real data: unique sets, winners who actually played, dates inside Ultimate's lifetime, sane game numbers, consistent players and ranks, usage shares that sum to 1, an antisymmetric matchup matrix, a model covering every character and matchup, first sets rated from the starting rating, and expert tables covering every character |
 
 ---
 
 ## Limitations
 
-- Characters are reported for about 18% of sets, mostly from 2024 to 2026 and mid-size events, so results describe events that report characters.
-- Predictions for players with fewer than 5 prior sets are much weaker (about 61% accuracy).
+- Characters are reported for about 18% of sets, mostly from 2024 to 2026 and from smaller events (22% of sets at 32-63 entrants, 11-15% at larger events), so results describe events that report characters.
+- Predictions for players with fewer than 5 prior sets are much weaker (about 63% accuracy in 2026, against 76% overall).
 - Covers events held in the US, so players from other countries appear only through US events.
 - start.gg records Pokémon Trainer and Pyra & Mythra as single picks.
 
 ## Credits
 
 Tournament data from the [start.gg API](https://developer.start.gg). Character icons are hosted by start.gg. Super Smash Bros. characters and artwork are property of Nintendo. This is a non-commercial student project.
+
+Parts of the code and documentation were written with the help of Claude (Anthropic). Files that contain Claude-generated code start with the line `# Contains Claude generated code`.

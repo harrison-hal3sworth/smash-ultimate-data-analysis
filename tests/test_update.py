@@ -1,3 +1,5 @@
+# Contains Claude generated code
+
 """Unit tests for the pure helpers in src/update.py (no data or API needed)."""
 
 from datetime import date
@@ -105,3 +107,76 @@ def test_last_pull_falls_back_to_pull_log():
 
 def test_last_pull_unknown():
     assert update.last_pull_from([], []) is None
+
+
+# ── weekly-job options: --experts, --commit, --commit-interval ──────────
+
+class _Run:
+    """Stand-in for subprocess.run that records git calls and returns chosen exit codes."""
+    def __init__(self, codes=None):
+        self.calls, self.codes = [], codes or {}
+
+    def __call__(self, cmd, **kw):
+        self.calls.append(cmd[1:])
+        rc = self.codes.get(cmd[1], 0)
+        return type("R", (), {"returncode": rc, "stdout": "[main abc123] Data update", "stderr": ""})()
+
+
+def _patch_git(monkeypatch, codes):
+    run = _Run(codes)
+    monkeypatch.setattr(update.subprocess, "run", run)
+    monkeypatch.setattr(update, "last_data_commit_time", lambda: None)
+    monkeypatch.setattr(update, "log", lambda *a, **k: None)
+    return run
+
+
+def test_commit_pulls_before_pushing(monkeypatch):
+    run = _patch_git(monkeypatch, {"diff": 1})          # diff --quiet exit 1 = something to commit
+    update.git_commit("+1 events")
+    order = [c[0] for c in run.calls]
+    assert order == ["add", "diff", "commit", "pull", "push"]
+    assert run.calls[0][1:] == update.COMMIT_PATHS
+    assert run.calls[3] == ["pull", "--rebase", "--autostash"]
+
+
+def test_failed_pull_aborts_and_does_not_push(monkeypatch):
+    run = _patch_git(monkeypatch, {"diff": 1, "pull": 1})
+    update.git_commit("+1 events")
+    order = [c[0] for c in run.calls]
+    assert "push" not in order and ["rebase", "--abort"] in run.calls
+
+
+def test_nothing_to_commit_stops_early(monkeypatch):
+    run = _patch_git(monkeypatch, {"diff": 0})
+    update.git_commit("+0 events")
+    assert [c[0] for c in run.calls] == ["add", "diff"]
+
+
+def test_commit_interval():
+    day = 86400
+    assert update.commit_due(0, time.time(), time.time())             # 0 = every run
+    assert update.commit_due(28, None, time.time())                    # no earlier data commit
+    assert not update.commit_due(28, 1000 * day, 1000 * day + 7 * day)  # last one a week ago
+    assert update.commit_due(28, 1000 * day, 1000 * day + 28 * day)     # exactly 28 days
+
+
+def test_commit_skipped_inside_the_interval(monkeypatch):
+    run = _patch_git(monkeypatch, {"diff": 1})
+    monkeypatch.setattr(update, "last_data_commit_time", lambda: time.time() - 3 * 86400)
+    update.git_commit("+1 events", interval_days=28)
+    assert run.calls == []
+
+
+def test_expert_refresh_failure_is_not_fatal(monkeypatch):
+    def boom(*a, **k):
+        raise RuntimeError("step 10 failed")
+    monkeypatch.setattr(update, "run_step", boom)
+    monkeypatch.setattr(update, "log", lambda *a, **k: None)
+    assert update.refresh_experts() is False
+
+
+def test_weekly_job_options_parse():
+    a = update.build_parser().parse_args(["--experts", "--commit", "--commit-interval", "28"])
+    assert a.experts and a.commit and a.commit_interval == 28
+    d = update.build_parser().parse_args([])
+    assert not d.experts and not d.commit and d.commit_interval == 0
