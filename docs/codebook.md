@@ -47,6 +47,8 @@ Derived by `clean.py`: `year`, `size_bucket` (32-63, 64-127, ... entrants), `is_
 | player_char.csv | player x character | games (all time), adj (player-on-character adjustment, log-odds) |
 | char_strength.csv | character | strength_logit, win_pct_vs_average, rank (main matchup model) |
 | matchup_matrix.csv | character x character | Win % of the row character against the column character between equal players |
+| matchup_raw.csv | matchup (unordered pair) | char_lo, char_hi (alphabetical), games (non-mirror games observed), wins_lo (games won by char_lo); unadjusted, for the dashboard |
+| expert_characters.csv | character | tier_entry (tier-list entry; echo fighters share one), tier_2026, expert_rank, data_rank with its 95% bootstrap interval (data_rank_lo, data_rank_hi), verdict (is the expert rank inside that interval?) — written by step 10 |
 | matchup_model.json | model | beta (rating-gap coefficient), scale, experience_coef (familiarity), penalty, validation scores, characters, strength, interaction (matchup terms), games per matchup, newcomer_prior |
 
 ## data/external/ — expert data (see its README)

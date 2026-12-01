@@ -1,0 +1,3656 @@
+char_lo,char_hi,games,wins_lo
+Banjo-Kazooie,Bayonetta,323,150
+Banjo-Kazooie,Bowser,260,135
+Banjo-Kazooie,Bowser Jr.,223,107
+Banjo-Kazooie,Byleth,185,104
+Banjo-Kazooie,Captain Falcon,345,186
+Banjo-Kazooie,Chrom,98,50
+Banjo-Kazooie,Cloud,544,252
+Banjo-Kazooie,Corrin,150,92
+Banjo-Kazooie,Daisy,70,43
+Banjo-Kazooie,Dark Pit,90,47
+Banjo-Kazooie,Dark Samus,70,34
+Banjo-Kazooie,Diddy Kong,354,158
+Banjo-Kazooie,Donkey Kong,274,142
+Banjo-Kazooie,Dr. Mario,122,56
+Banjo-Kazooie,Duck Hunt,101,52
+Banjo-Kazooie,Falco,492,217
+Banjo-Kazooie,Fox,320,147
+Banjo-Kazooie,Ganondorf,129,61
+Banjo-Kazooie,Greninja,283,132
+Banjo-Kazooie,Hero,309,151
+Banjo-Kazooie,Ice Climbers,127,81
+Banjo-Kazooie,Ike,152,69
+Banjo-Kazooie,Incineroar,271,159
+Banjo-Kazooie,Inkling,193,98
+Banjo-Kazooie,Isabelle,141,84
+Banjo-Kazooie,Jigglypuff,129,77
+Banjo-Kazooie,Joker,420,233
+Banjo-Kazooie,Kazuya,420,176
+Banjo-Kazooie,Ken,92,24
+Banjo-Kazooie,King Dedede,251,123
+Banjo-Kazooie,King K. Rool,257,141
+Banjo-Kazooie,Kirby,197,122
+Banjo-Kazooie,Link,241,128
+Banjo-Kazooie,Little Mac,213,106
+Banjo-Kazooie,Lucario,78,48
+Banjo-Kazooie,Lucas,183,92
+Banjo-Kazooie,Lucina,205,121
+Banjo-Kazooie,Luigi,394,196
+Banjo-Kazooie,Mario,303,129
+Banjo-Kazooie,Marth,95,50
+Banjo-Kazooie,Mega Man,115,45
+Banjo-Kazooie,Meta Knight,151,85
+Banjo-Kazooie,Mewtwo,98,47
+Banjo-Kazooie,Mii Brawler,213,116
+Banjo-Kazooie,Mii Gunner,57,32
+Banjo-Kazooie,Mii Swordfighter,81,49
+Banjo-Kazooie,Min Min,330,131
+Banjo-Kazooie,Mr. Game & Watch,324,166
+Banjo-Kazooie,Ness,369,170
+Banjo-Kazooie,Olimar,74,33
+Banjo-Kazooie,Pac-Man,279,113
+Banjo-Kazooie,Palutena,391,163
+Banjo-Kazooie,Peach,124,56
+Banjo-Kazooie,Pichu,92,47
+Banjo-Kazooie,Pikachu,314,176
+Banjo-Kazooie,Piranha Plant,139,80
+Banjo-Kazooie,Pit,124,64
+Banjo-Kazooie,Pokemon Trainer,378,187
+Banjo-Kazooie,Pyra & Mythra,388,193
+Banjo-Kazooie,R.O.B.,585,235
+Banjo-Kazooie,Richter,41,18
+Banjo-Kazooie,Ridley,167,98
+Banjo-Kazooie,Robin,148,78
+Banjo-Kazooie,Rosalina,61,35
+Banjo-Kazooie,Roy,447,208
+Banjo-Kazooie,Ryu,116,71
+Banjo-Kazooie,Samus,215,117
+Banjo-Kazooie,Sephiroth,257,114
+Banjo-Kazooie,Sheik,101,48
+Banjo-Kazooie,Shulk,156,70
+Banjo-Kazooie,Simon Belmont,41,15
+Banjo-Kazooie,Snake,505,210
+Banjo-Kazooie,Sonic,221,119
+Banjo-Kazooie,Sora,216,93
+Banjo-Kazooie,Steve,416,164
+Banjo-Kazooie,Terry,317,158
+Banjo-Kazooie,Toon Link,159,85
+Banjo-Kazooie,Villager,58,31
+Banjo-Kazooie,Wario,157,64
+Banjo-Kazooie,Wii Fit Trainer,262,106
+Banjo-Kazooie,Wolf,420,229
+Banjo-Kazooie,Yoshi,369,177
+Banjo-Kazooie,Young Link,248,115
+Banjo-Kazooie,Zelda,169,72
+Banjo-Kazooie,Zero Suit Samus,227,120
+Bayonetta,Bowser,666,374
+Bayonetta,Bowser Jr.,390,229
+Bayonetta,Byleth,384,221
+Bayonetta,Captain Falcon,851,449
+Bayonetta,Chrom,231,148
+Bayonetta,Cloud,982,559
+Bayonetta,Corrin,353,199
+Bayonetta,Daisy,124,64
+Bayonetta,Dark Pit,302,178
+Bayonetta,Dark Samus,163,102
+Bayonetta,Diddy Kong,906,417
+Bayonetta,Donkey Kong,573,335
+Bayonetta,Dr. Mario,187,96
+Bayonetta,Duck Hunt,206,110
+Bayonetta,Falco,1031,582
+Bayonetta,Fox,711,376
+Bayonetta,Ganondorf,265,142
+Bayonetta,Greninja,847,442
+Bayonetta,Hero,485,238
+Bayonetta,Ice Climbers,253,127
+Bayonetta,Ike,256,139
+Bayonetta,Incineroar,465,261
+Bayonetta,Inkling,385,211
+Bayonetta,Isabelle,245,141
+Bayonetta,Jigglypuff,329,218
+Bayonetta,Joker,1076,618
+Bayonetta,Kazuya,1077,485
+Bayonetta,Ken,172,100
+Bayonetta,King Dedede,394,255
+Bayonetta,King K. Rool,335,211
+Bayonetta,Kirby,387,258
+Bayonetta,Link,465,284
+Bayonetta,Little Mac,451,231
+Bayonetta,Lucario,176,101
+Bayonetta,Lucas,469,273
+Bayonetta,Lucina,386,226
+Bayonetta,Luigi,843,458
+Bayonetta,Mario,679,396
+Bayonetta,Marth,242,129
+Bayonetta,Mega Man,396,216
+Bayonetta,Meta Knight,285,165
+Bayonetta,Mewtwo,258,147
+Bayonetta,Mii Brawler,616,366
+Bayonetta,Mii Gunner,107,60
+Bayonetta,Mii Swordfighter,137,83
+Bayonetta,Min Min,830,475
+Bayonetta,Mr. Game & Watch,667,349
+Bayonetta,Ness,856,437
+Bayonetta,Olimar,202,109
+Bayonetta,Pac-Man,552,260
+Bayonetta,Palutena,787,408
+Bayonetta,Peach,428,224
+Bayonetta,Pichu,230,115
+Bayonetta,Pikachu,450,271
+Bayonetta,Piranha Plant,207,90
+Bayonetta,Pit,152,93
+Bayonetta,Pokemon Trainer,816,445
+Bayonetta,Pyra & Mythra,935,535
+Bayonetta,R.O.B.,1288,694
+Bayonetta,Richter,137,78
+Bayonetta,Ridley,342,192
+Bayonetta,Robin,324,173
+Bayonetta,Rosalina,138,78
+Bayonetta,Roy,1088,601
+Bayonetta,Ryu,284,146
+Bayonetta,Samus,555,327
+Bayonetta,Sephiroth,599,324
+Bayonetta,Sheik,300,164
+Bayonetta,Shulk,370,167
+Bayonetta,Simon Belmont,44,22
+Bayonetta,Snake,1193,513
+Bayonetta,Sonic,646,352
+Bayonetta,Sora,512,312
+Bayonetta,Steve,1357,719
+Bayonetta,Terry,667,382
+Bayonetta,Toon Link,520,267
+Bayonetta,Villager,145,83
+Bayonetta,Wario,427,206
+Bayonetta,Wii Fit Trainer,488,250
+Bayonetta,Wolf,1041,524
+Bayonetta,Yoshi,1086,614
+Bayonetta,Young Link,430,216
+Bayonetta,Zelda,448,226
+Bayonetta,Zero Suit Samus,527,312
+Bowser,Bowser Jr.,398,144
+Bowser,Byleth,491,245
+Bowser,Captain Falcon,897,411
+Bowser,Chrom,268,122
+Bowser,Cloud,815,450
+Bowser,Corrin,432,245
+Bowser,Daisy,145,67
+Bowser,Dark Pit,215,98
+Bowser,Dark Samus,113,49
+Bowser,Diddy Kong,675,280
+Bowser,Donkey Kong,687,347
+Bowser,Dr. Mario,194,84
+Bowser,Duck Hunt,172,76
+Bowser,Falco,1050,496
+Bowser,Fox,691,329
+Bowser,Ganondorf,388,197
+Bowser,Greninja,659,291
+Bowser,Hero,485,239
+Bowser,Ice Climbers,204,86
+Bowser,Ike,339,156
+Bowser,Incineroar,692,343
+Bowser,Inkling,453,202
+Bowser,Isabelle,266,160
+Bowser,Jigglypuff,366,183
+Bowser,Joker,1003,483
+Bowser,Kazuya,864,326
+Bowser,Ken,331,134
+Bowser,King Dedede,431,196
+Bowser,King K. Rool,479,249
+Bowser,Kirby,380,212
+Bowser,Link,421,198
+Bowser,Little Mac,498,231
+Bowser,Lucario,146,85
+Bowser,Lucas,467,230
+Bowser,Lucina,329,177
+Bowser,Luigi,708,275
+Bowser,Mario,660,298
+Bowser,Marth,217,125
+Bowser,Mega Man,286,101
+Bowser,Meta Knight,264,118
+Bowser,Mewtwo,323,166
+Bowser,Mii Brawler,495,253
+Bowser,Mii Gunner,90,42
+Bowser,Mii Swordfighter,131,76
+Bowser,Min Min,535,210
+Bowser,Mr. Game & Watch,611,304
+Bowser,Ness,777,385
+Bowser,Olimar,157,74
+Bowser,Pac-Man,470,182
+Bowser,Palutena,791,333
+Bowser,Peach,397,183
+Bowser,Pichu,174,67
+Bowser,Pikachu,542,275
+Bowser,Piranha Plant,298,146
+Bowser,Pit,213,89
+Bowser,Pokemon Trainer,961,448
+Bowser,Pyra & Mythra,805,421
+Bowser,R.O.B.,1147,447
+Bowser,Richter,177,67
+Bowser,Ridley,413,183
+Bowser,Robin,339,140
+Bowser,Rosalina,152,78
+Bowser,Roy,901,410
+Bowser,Ryu,225,98
+Bowser,Samus,480,226
+Bowser,Sephiroth,446,209
+Bowser,Sheik,235,106
+Bowser,Shulk,247,105
+Bowser,Simon Belmont,69,30
+Bowser,Snake,1089,450
+Bowser,Sonic,440,208
+Bowser,Sora,521,252
+Bowser,Steve,888,290
+Bowser,Terry,666,354
+Bowser,Toon Link,407,213
+Bowser,Villager,204,97
+Bowser,Wario,315,111
+Bowser,Wii Fit Trainer,413,172
+Bowser,Wolf,921,450
+Bowser,Yoshi,929,455
+Bowser,Young Link,332,143
+Bowser,Zelda,435,187
+Bowser,Zero Suit Samus,447,217
+Bowser Jr.,Byleth,288,180
+Bowser Jr.,Captain Falcon,428,238
+Bowser Jr.,Chrom,155,76
+Bowser Jr.,Cloud,531,290
+Bowser Jr.,Corrin,229,132
+Bowser Jr.,Daisy,53,32
+Bowser Jr.,Dark Pit,183,110
+Bowser Jr.,Dark Samus,97,50
+Bowser Jr.,Diddy Kong,438,223
+Bowser Jr.,Donkey Kong,313,179
+Bowser Jr.,Dr. Mario,91,54
+Bowser Jr.,Duck Hunt,99,57
+Bowser Jr.,Falco,565,300
+Bowser Jr.,Fox,533,243
+Bowser Jr.,Ganondorf,160,104
+Bowser Jr.,Greninja,417,242
+Bowser Jr.,Hero,318,186
+Bowser Jr.,Ice Climbers,298,164
+Bowser Jr.,Ike,205,108
+Bowser Jr.,Incineroar,433,236
+Bowser Jr.,Inkling,181,102
+Bowser Jr.,Isabelle,182,93
+Bowser Jr.,Jigglypuff,204,106
+Bowser Jr.,Joker,559,298
+Bowser Jr.,Kazuya,584,317
+Bowser Jr.,Ken,151,70
+Bowser Jr.,King Dedede,316,189
+Bowser Jr.,King K. Rool,275,163
+Bowser Jr.,Kirby,198,114
+Bowser Jr.,Link,258,148
+Bowser Jr.,Little Mac,358,230
+Bowser Jr.,Lucario,81,47
+Bowser Jr.,Lucas,402,199
+Bowser Jr.,Lucina,221,126
+Bowser Jr.,Luigi,501,249
+Bowser Jr.,Mario,479,217
+Bowser Jr.,Marth,83,47
+Bowser Jr.,Mega Man,296,129
+Bowser Jr.,Meta Knight,260,127
+Bowser Jr.,Mewtwo,165,82
+Bowser Jr.,Mii Brawler,410,199
+Bowser Jr.,Mii Gunner,57,38
+Bowser Jr.,Mii Swordfighter,101,60
+Bowser Jr.,Min Min,344,178
+Bowser Jr.,Mr. Game & Watch,365,194
+Bowser Jr.,Ness,457,237
+Bowser Jr.,Olimar,69,32
+Bowser Jr.,Pac-Man,296,149
+Bowser Jr.,Palutena,570,213
+Bowser Jr.,Peach,394,176
+Bowser Jr.,Pichu,115,66
+Bowser Jr.,Pikachu,309,173
+Bowser Jr.,Piranha Plant,150,82
+Bowser Jr.,Pit,96,55
+Bowser Jr.,Pokemon Trainer,553,293
+Bowser Jr.,Pyra & Mythra,450,242
+Bowser Jr.,R.O.B.,872,387
+Bowser Jr.,Richter,86,39
+Bowser Jr.,Ridley,209,125
+Bowser Jr.,Robin,142,71
+Bowser Jr.,Rosalina,87,49
+Bowser Jr.,Roy,610,295
+Bowser Jr.,Ryu,179,86
+Bowser Jr.,Samus,350,193
+Bowser Jr.,Sephiroth,252,138
+Bowser Jr.,Sheik,132,73
+Bowser Jr.,Shulk,239,132
+Bowser Jr.,Simon Belmont,36,22
+Bowser Jr.,Snake,653,296
+Bowser Jr.,Sonic,271,139
+Bowser Jr.,Sora,325,181
+Bowser Jr.,Steve,605,220
+Bowser Jr.,Terry,369,236
+Bowser Jr.,Toon Link,266,120
+Bowser Jr.,Villager,90,38
+Bowser Jr.,Wario,145,73
+Bowser Jr.,Wii Fit Trainer,312,142
+Bowser Jr.,Wolf,615,325
+Bowser Jr.,Yoshi,625,294
+Bowser Jr.,Young Link,160,102
+Bowser Jr.,Zelda,342,162
+Bowser Jr.,Zero Suit Samus,290,154
+Byleth,Captain Falcon,596,290
+Byleth,Chrom,164,70
+Byleth,Cloud,639,302
+Byleth,Corrin,355,162
+Byleth,Daisy,86,41
+Byleth,Dark Pit,146,60
+Byleth,Dark Samus,79,32
+Byleth,Diddy Kong,431,169
+Byleth,Donkey Kong,434,180
+Byleth,Dr. Mario,117,66
+Byleth,Duck Hunt,92,42
+Byleth,Falco,468,222
+Byleth,Fox,566,239
+Byleth,Ganondorf,193,105
+Byleth,Greninja,445,185
+Byleth,Hero,389,183
+Byleth,Ice Climbers,172,72
+Byleth,Ike,205,99
+Byleth,Incineroar,440,180
+Byleth,Inkling,316,141
+Byleth,Isabelle,212,103
+Byleth,Jigglypuff,238,112
+Byleth,Joker,704,345
+Byleth,Kazuya,576,203
+Byleth,Ken,174,71
+Byleth,King Dedede,343,144
+Byleth,King K. Rool,325,178
+Byleth,Kirby,248,127
+Byleth,Link,312,151
+Byleth,Little Mac,355,144
+Byleth,Lucario,112,60
+Byleth,Lucas,327,130
+Byleth,Lucina,288,136
+Byleth,Luigi,441,180
+Byleth,Mario,515,215
+Byleth,Marth,176,91
+Byleth,Mega Man,240,108
+Byleth,Meta Knight,179,69
+Byleth,Mewtwo,215,97
+Byleth,Mii Brawler,277,133
+Byleth,Mii Gunner,63,26
+Byleth,Mii Swordfighter,133,58
+Byleth,Min Min,329,129
+Byleth,Mr. Game & Watch,409,166
+Byleth,Ness,489,229
+Byleth,Olimar,146,60
+Byleth,Pac-Man,374,159
+Byleth,Palutena,453,184
+Byleth,Peach,226,82
+Byleth,Pichu,177,77
+Byleth,Pikachu,328,140
+Byleth,Piranha Plant,148,72
+Byleth,Pit,168,72
+Byleth,Pokemon Trainer,487,226
+Byleth,Pyra & Mythra,638,304
+Byleth,R.O.B.,718,266
+Byleth,Richter,80,40
+Byleth,Ridley,262,83
+Byleth,Robin,189,79
+Byleth,Rosalina,141,74
+Byleth,Roy,714,335
+Byleth,Ryu,194,95
+Byleth,Samus,313,139
+Byleth,Sephiroth,325,146
+Byleth,Sheik,194,81
+Byleth,Shulk,244,109
+Byleth,Simon Belmont,39,19
+Byleth,Snake,638,223
+Byleth,Sonic,261,124
+Byleth,Sora,384,198
+Byleth,Steve,551,197
+Byleth,Terry,544,265
+Byleth,Toon Link,227,87
+Byleth,Villager,75,31
+Byleth,Wario,224,106
+Byleth,Wii Fit Trainer,324,135
+Byleth,Wolf,550,228
+Byleth,Yoshi,567,244
+Byleth,Young Link,261,112
+Byleth,Zelda,282,140
+Byleth,Zero Suit Samus,364,155
+Captain Falcon,Chrom,255,111
+Captain Falcon,Cloud,1157,613
+Captain Falcon,Corrin,524,263
+Captain Falcon,Daisy,211,95
+Captain Falcon,Dark Pit,227,133
+Captain Falcon,Dark Samus,164,74
+Captain Falcon,Diddy Kong,894,452
+Captain Falcon,Donkey Kong,716,350
+Captain Falcon,Dr. Mario,294,150
+Captain Falcon,Duck Hunt,211,121
+Captain Falcon,Falco,1255,613
+Captain Falcon,Fox,1070,528
+Captain Falcon,Ganondorf,442,208
+Captain Falcon,Greninja,1179,575
+Captain Falcon,Hero,603,271
+Captain Falcon,Ice Climbers,246,118
+Captain Falcon,Ike,491,242
+Captain Falcon,Incineroar,842,475
+Captain Falcon,Inkling,630,287
+Captain Falcon,Isabelle,298,133
+Captain Falcon,Jigglypuff,471,236
+Captain Falcon,Joker,1703,932
+Captain Falcon,Kazuya,1387,622
+Captain Falcon,Ken,369,159
+Captain Falcon,King Dedede,641,298
+Captain Falcon,King K. Rool,572,318
+Captain Falcon,Kirby,456,238
+Captain Falcon,Link,592,331
+Captain Falcon,Little Mac,589,303
+Captain Falcon,Lucario,186,114
+Captain Falcon,Lucas,621,279
+Captain Falcon,Lucina,647,347
+Captain Falcon,Luigi,1040,441
+Captain Falcon,Mario,931,428
+Captain Falcon,Marth,353,199
+Captain Falcon,Mega Man,373,167
+Captain Falcon,Meta Knight,300,145
+Captain Falcon,Mewtwo,387,219
+Captain Falcon,Mii Brawler,570,251
+Captain Falcon,Mii Gunner,162,73
+Captain Falcon,Mii Swordfighter,214,108
+Captain Falcon,Min Min,817,333
+Captain Falcon,Mr. Game & Watch,907,403
+Captain Falcon,Ness,1302,572
+Captain Falcon,Olimar,206,92
+Captain Falcon,Pac-Man,536,218
+Captain Falcon,Palutena,855,394
+Captain Falcon,Peach,441,178
+Captain Falcon,Pichu,286,128
+Captain Falcon,Pikachu,693,339
+Captain Falcon,Piranha Plant,338,160
+Captain Falcon,Pit,375,182
+Captain Falcon,Pokemon Trainer,1012,470
+Captain Falcon,Pyra & Mythra,981,517
+Captain Falcon,R.O.B.,1737,779
+Captain Falcon,Richter,172,71
+Captain Falcon,Ridley,573,278
+Captain Falcon,Robin,379,175
+Captain Falcon,Rosalina,199,107
+Captain Falcon,Roy,1412,703
+Captain Falcon,Ryu,298,139
+Captain Falcon,Samus,610,314
+Captain Falcon,Sephiroth,762,420
+Captain Falcon,Sheik,392,196
+Captain Falcon,Shulk,441,219
+Captain Falcon,Simon Belmont,111,48
+Captain Falcon,Snake,1399,544
+Captain Falcon,Sonic,614,301
+Captain Falcon,Sora,639,350
+Captain Falcon,Steve,1424,650
+Captain Falcon,Terry,750,379
+Captain Falcon,Toon Link,606,321
+Captain Falcon,Villager,285,121
+Captain Falcon,Wario,557,251
+Captain Falcon,Wii Fit Trainer,634,299
+Captain Falcon,Wolf,1045,489
+Captain Falcon,Yoshi,1088,513
+Captain Falcon,Young Link,534,238
+Captain Falcon,Zelda,670,339
+Captain Falcon,Zero Suit Samus,681,343
+Chrom,Cloud,438,237
+Chrom,Corrin,140,83
+Chrom,Daisy,35,22
+Chrom,Dark Pit,90,50
+Chrom,Dark Samus,73,45
+Chrom,Diddy Kong,237,100
+Chrom,Donkey Kong,200,105
+Chrom,Dr. Mario,84,46
+Chrom,Duck Hunt,99,56
+Chrom,Falco,312,154
+Chrom,Fox,401,213
+Chrom,Ganondorf,141,78
+Chrom,Greninja,228,97
+Chrom,Hero,193,90
+Chrom,Ice Climbers,115,59
+Chrom,Ike,115,60
+Chrom,Incineroar,251,138
+Chrom,Inkling,227,122
+Chrom,Isabelle,110,46
+Chrom,Jigglypuff,82,49
+Chrom,Joker,352,184
+Chrom,Kazuya,414,207
+Chrom,Ken,115,59
+Chrom,King Dedede,188,99
+Chrom,King K. Rool,165,84
+Chrom,Kirby,124,70
+Chrom,Link,241,131
+Chrom,Little Mac,252,132
+Chrom,Lucario,60,42
+Chrom,Lucas,191,94
+Chrom,Lucina,179,102
+Chrom,Luigi,280,137
+Chrom,Mario,268,135
+Chrom,Marth,103,58
+Chrom,Mega Man,134,81
+Chrom,Meta Knight,130,61
+Chrom,Mewtwo,165,93
+Chrom,Mii Brawler,301,155
+Chrom,Mii Gunner,48,20
+Chrom,Mii Swordfighter,72,34
+Chrom,Min Min,183,82
+Chrom,Mr. Game & Watch,397,209
+Chrom,Ness,392,196
+Chrom,Olimar,80,34
+Chrom,Pac-Man,202,89
+Chrom,Palutena,277,119
+Chrom,Peach,97,36
+Chrom,Pichu,147,77
+Chrom,Pikachu,261,127
+Chrom,Piranha Plant,92,40
+Chrom,Pit,92,47
+Chrom,Pokemon Trainer,341,153
+Chrom,Pyra & Mythra,372,177
+Chrom,R.O.B.,571,270
+Chrom,Richter,62,30
+Chrom,Ridley,151,96
+Chrom,Robin,86,41
+Chrom,Rosalina,58,25
+Chrom,Roy,399,209
+Chrom,Ryu,126,69
+Chrom,Samus,196,102
+Chrom,Sephiroth,207,104
+Chrom,Sheik,107,54
+Chrom,Shulk,132,54
+Chrom,Simon Belmont,29,11
+Chrom,Snake,584,244
+Chrom,Sonic,194,70
+Chrom,Sora,174,85
+Chrom,Steve,426,163
+Chrom,Terry,295,164
+Chrom,Toon Link,176,90
+Chrom,Villager,90,53
+Chrom,Wario,192,85
+Chrom,Wii Fit Trainer,193,81
+Chrom,Wolf,420,196
+Chrom,Yoshi,445,237
+Chrom,Young Link,206,118
+Chrom,Zelda,167,93
+Chrom,Zero Suit Samus,225,109
+Cloud,Corrin,744,362
+Cloud,Daisy,272,122
+Cloud,Dark Pit,342,180
+Cloud,Dark Samus,235,123
+Cloud,Diddy Kong,1097,517
+Cloud,Donkey Kong,919,411
+Cloud,Dr. Mario,343,184
+Cloud,Duck Hunt,317,172
+Cloud,Falco,1621,823
+Cloud,Fox,1406,752
+Cloud,Ganondorf,444,233
+Cloud,Greninja,956,443
+Cloud,Hero,950,494
+Cloud,Ice Climbers,417,243
+Cloud,Ike,383,170
+Cloud,Incineroar,833,390
+Cloud,Inkling,786,356
+Cloud,Isabelle,387,214
+Cloud,Jigglypuff,549,303
+Cloud,Joker,1547,760
+Cloud,Kazuya,1641,721
+Cloud,Ken,385,139
+Cloud,King Dedede,755,340
+Cloud,King K. Rool,756,392
+Cloud,Kirby,650,361
+Cloud,Link,783,424
+Cloud,Little Mac,769,381
+Cloud,Lucario,296,156
+Cloud,Lucas,897,432
+Cloud,Lucina,610,325
+Cloud,Luigi,1349,650
+Cloud,Mario,1247,637
+Cloud,Marth,350,184
+Cloud,Mega Man,541,276
+Cloud,Meta Knight,450,236
+Cloud,Mewtwo,499,280
+Cloud,Mii Brawler,785,378
+Cloud,Mii Gunner,164,96
+Cloud,Mii Swordfighter,233,123
+Cloud,Min Min,981,393
+Cloud,Mr. Game & Watch,1287,616
+Cloud,Ness,1359,711
+Cloud,Olimar,292,152
+Cloud,Pac-Man,830,415
+Cloud,Palutena,1350,644
+Cloud,Peach,623,316
+Cloud,Pichu,287,127
+Cloud,Pikachu,905,448
+Cloud,Piranha Plant,394,205
+Cloud,Pit,432,211
+Cloud,Pokemon Trainer,1225,585
+Cloud,Pyra & Mythra,1488,748
+Cloud,R.O.B.,1782,787
+Cloud,Richter,278,125
+Cloud,Ridley,665,330
+Cloud,Robin,451,250
+Cloud,Rosalina,272,147
+Cloud,Roy,1723,828
+Cloud,Ryu,476,220
+Cloud,Samus,831,402
+Cloud,Sephiroth,813,423
+Cloud,Sheik,432,207
+Cloud,Shulk,441,183
+Cloud,Simon Belmont,146,72
+Cloud,Snake,2137,869
+Cloud,Sonic,796,367
+Cloud,Sora,757,432
+Cloud,Steve,1893,855
+Cloud,Terry,1113,557
+Cloud,Toon Link,650,337
+Cloud,Villager,208,116
+Cloud,Wario,759,409
+Cloud,Wii Fit Trainer,911,481
+Cloud,Wolf,1554,723
+Cloud,Yoshi,1576,786
+Cloud,Young Link,728,374
+Cloud,Zelda,656,338
+Cloud,Zero Suit Samus,888,432
+Corrin,Daisy,128,62
+Corrin,Dark Pit,182,88
+Corrin,Dark Samus,73,40
+Corrin,Diddy Kong,493,213
+Corrin,Donkey Kong,400,184
+Corrin,Dr. Mario,133,52
+Corrin,Duck Hunt,112,58
+Corrin,Falco,539,230
+Corrin,Fox,495,228
+Corrin,Ganondorf,186,97
+Corrin,Greninja,482,208
+Corrin,Hero,488,215
+Corrin,Ice Climbers,167,80
+Corrin,Ike,187,92
+Corrin,Incineroar,471,261
+Corrin,Inkling,262,127
+Corrin,Isabelle,195,101
+Corrin,Jigglypuff,227,124
+Corrin,Joker,621,311
+Corrin,Kazuya,760,314
+Corrin,Ken,272,118
+Corrin,King Dedede,324,130
+Corrin,King K. Rool,245,133
+Corrin,Kirby,337,189
+Corrin,Link,341,172
+Corrin,Little Mac,475,230
+Corrin,Lucario,111,62
+Corrin,Lucas,374,179
+Corrin,Lucina,223,132
+Corrin,Luigi,508,236
+Corrin,Mario,519,248
+Corrin,Marth,191,113
+Corrin,Mega Man,220,95
+Corrin,Meta Knight,201,92
+Corrin,Mewtwo,201,95
+Corrin,Mii Brawler,316,127
+Corrin,Mii Gunner,79,40
+Corrin,Mii Swordfighter,81,36
+Corrin,Min Min,486,230
+Corrin,Mr. Game & Watch,554,253
+Corrin,Ness,483,230
+Corrin,Olimar,90,36
+Corrin,Pac-Man,331,134
+Corrin,Palutena,552,236
+Corrin,Peach,266,131
+Corrin,Pichu,127,69
+Corrin,Pikachu,403,190
+Corrin,Piranha Plant,197,92
+Corrin,Pit,168,76
+Corrin,Pokemon Trainer,535,246
+Corrin,Pyra & Mythra,597,292
+Corrin,R.O.B.,1089,451
+Corrin,Richter,152,60
+Corrin,Ridley,310,134
+Corrin,Robin,177,79
+Corrin,Rosalina,158,72
+Corrin,Roy,640,304
+Corrin,Ryu,167,81
+Corrin,Samus,290,143
+Corrin,Sephiroth,288,135
+Corrin,Sheik,174,83
+Corrin,Shulk,241,99
+Corrin,Simon Belmont,59,37
+Corrin,Snake,625,238
+Corrin,Sonic,432,217
+Corrin,Sora,309,143
+Corrin,Steve,741,274
+Corrin,Terry,489,216
+Corrin,Toon Link,306,139
+Corrin,Villager,127,70
+Corrin,Wario,256,129
+Corrin,Wii Fit Trainer,283,130
+Corrin,Wolf,683,310
+Corrin,Yoshi,635,293
+Corrin,Young Link,299,143
+Corrin,Zelda,281,124
+Corrin,Zero Suit Samus,326,155
+Daisy,Dark Pit,41,32
+Daisy,Dark Samus,23,14
+Daisy,Diddy Kong,197,104
+Daisy,Donkey Kong,96,39
+Daisy,Dr. Mario,71,50
+Daisy,Duck Hunt,59,27
+Daisy,Falco,169,87
+Daisy,Fox,274,116
+Daisy,Ganondorf,67,49
+Daisy,Greninja,136,60
+Daisy,Hero,170,77
+Daisy,Ice Climbers,41,16
+Daisy,Ike,85,53
+Daisy,Incineroar,160,96
+Daisy,Inkling,109,49
+Daisy,Isabelle,38,23
+Daisy,Jigglypuff,59,40
+Daisy,Joker,297,173
+Daisy,Kazuya,209,87
+Daisy,Ken,100,62
+Daisy,King Dedede,95,56
+Daisy,King K. Rool,94,45
+Daisy,Kirby,75,42
+Daisy,Link,100,56
+Daisy,Little Mac,130,85
+Daisy,Lucario,39,21
+Daisy,Lucas,79,39
+Daisy,Lucina,133,80
+Daisy,Luigi,181,94
+Daisy,Mario,228,106
+Daisy,Marth,81,43
+Daisy,Mega Man,108,55
+Daisy,Meta Knight,88,48
+Daisy,Mewtwo,47,24
+Daisy,Mii Brawler,138,80
+Daisy,Mii Gunner,16,9
+Daisy,Mii Swordfighter,32,14
+Daisy,Min Min,178,91
+Daisy,Mr. Game & Watch,160,65
+Daisy,Ness,198,91
+Daisy,Olimar,73,37
+Daisy,Pac-Man,148,72
+Daisy,Palutena,253,125
+Daisy,Peach,187,86
+Daisy,Pichu,54,29
+Daisy,Pikachu,205,112
+Daisy,Piranha Plant,51,29
+Daisy,Pit,72,44
+Daisy,Pokemon Trainer,214,111
+Daisy,Pyra & Mythra,233,139
+Daisy,R.O.B.,351,197
+Daisy,Richter,47,35
+Daisy,Ridley,102,54
+Daisy,Robin,79,36
+Daisy,Rosalina,26,19
+Daisy,Roy,294,166
+Daisy,Ryu,85,47
+Daisy,Samus,123,55
+Daisy,Sephiroth,181,79
+Daisy,Sheik,98,49
+Daisy,Shulk,90,27
+Daisy,Simon Belmont,3,3
+Daisy,Snake,305,130
+Daisy,Sonic,124,59
+Daisy,Sora,101,39
+Daisy,Steve,417,176
+Daisy,Terry,132,70
+Daisy,Toon Link,127,56
+Daisy,Villager,48,28
+Daisy,Wario,176,96
+Daisy,Wii Fit Trainer,146,69
+Daisy,Wolf,185,95
+Daisy,Yoshi,191,94
+Daisy,Young Link,175,99
+Daisy,Zelda,94,44
+Daisy,Zero Suit Samus,179,83
+Dark Pit,Dark Samus,53,27
+Dark Pit,Diddy Kong,157,51
+Dark Pit,Donkey Kong,189,91
+Dark Pit,Dr. Mario,82,39
+Dark Pit,Duck Hunt,66,30
+Dark Pit,Falco,279,126
+Dark Pit,Fox,231,93
+Dark Pit,Ganondorf,104,48
+Dark Pit,Greninja,253,133
+Dark Pit,Hero,130,59
+Dark Pit,Ice Climbers,107,46
+Dark Pit,Ike,64,26
+Dark Pit,Incineroar,268,123
+Dark Pit,Inkling,174,97
+Dark Pit,Isabelle,97,52
+Dark Pit,Jigglypuff,141,75
+Dark Pit,Joker,351,173
+Dark Pit,Kazuya,442,175
+Dark Pit,Ken,139,52
+Dark Pit,King Dedede,157,47
+Dark Pit,King K. Rool,153,76
+Dark Pit,Kirby,136,79
+Dark Pit,Link,165,89
+Dark Pit,Little Mac,233,128
+Dark Pit,Lucario,63,37
+Dark Pit,Lucas,176,77
+Dark Pit,Lucina,133,69
+Dark Pit,Luigi,172,71
+Dark Pit,Mario,196,81
+Dark Pit,Marth,90,46
+Dark Pit,Mega Man,113,60
+Dark Pit,Meta Knight,87,44
+Dark Pit,Mewtwo,73,35
+Dark Pit,Mii Brawler,116,34
+Dark Pit,Mii Gunner,54,17
+Dark Pit,Mii Swordfighter,62,26
+Dark Pit,Min Min,219,95
+Dark Pit,Mr. Game & Watch,298,148
+Dark Pit,Ness,157,75
+Dark Pit,Olimar,39,8
+Dark Pit,Pac-Man,162,67
+Dark Pit,Palutena,291,131
+Dark Pit,Peach,89,39
+Dark Pit,Pichu,106,45
+Dark Pit,Pikachu,198,105
+Dark Pit,Piranha Plant,112,67
+Dark Pit,Pit,100,41
+Dark Pit,Pokemon Trainer,214,103
+Dark Pit,Pyra & Mythra,297,168
+Dark Pit,R.O.B.,289,99
+Dark Pit,Richter,43,15
+Dark Pit,Ridley,161,77
+Dark Pit,Robin,114,54
+Dark Pit,Rosalina,78,43
+Dark Pit,Roy,346,151
+Dark Pit,Ryu,126,55
+Dark Pit,Samus,160,81
+Dark Pit,Sephiroth,189,91
+Dark Pit,Sheik,102,58
+Dark Pit,Shulk,85,33
+Dark Pit,Simon Belmont,34,20
+Dark Pit,Snake,773,374
+Dark Pit,Sonic,237,106
+Dark Pit,Sora,180,75
+Dark Pit,Steve,321,122
+Dark Pit,Terry,256,107
+Dark Pit,Toon Link,182,79
+Dark Pit,Villager,34,12
+Dark Pit,Wario,142,67
+Dark Pit,Wii Fit Trainer,131,65
+Dark Pit,Wolf,285,123
+Dark Pit,Yoshi,409,184
+Dark Pit,Young Link,135,56
+Dark Pit,Zelda,191,104
+Dark Pit,Zero Suit Samus,208,107
+Dark Samus,Diddy Kong,113,58
+Dark Samus,Donkey Kong,95,49
+Dark Samus,Dr. Mario,59,23
+Dark Samus,Duck Hunt,32,7
+Dark Samus,Falco,236,103
+Dark Samus,Fox,178,88
+Dark Samus,Ganondorf,49,29
+Dark Samus,Greninja,136,84
+Dark Samus,Hero,100,50
+Dark Samus,Ice Climbers,56,26
+Dark Samus,Ike,73,43
+Dark Samus,Incineroar,128,71
+Dark Samus,Inkling,93,48
+Dark Samus,Isabelle,73,44
+Dark Samus,Jigglypuff,67,38
+Dark Samus,Joker,246,133
+Dark Samus,Kazuya,192,91
+Dark Samus,Ken,56,36
+Dark Samus,King Dedede,77,31
+Dark Samus,King K. Rool,95,45
+Dark Samus,Kirby,79,50
+Dark Samus,Link,100,64
+Dark Samus,Little Mac,99,38
+Dark Samus,Lucario,25,11
+Dark Samus,Lucas,144,70
+Dark Samus,Lucina,91,43
+Dark Samus,Luigi,158,91
+Dark Samus,Mario,183,86
+Dark Samus,Marth,43,18
+Dark Samus,Mega Man,79,35
+Dark Samus,Meta Knight,48,20
+Dark Samus,Mewtwo,34,17
+Dark Samus,Mii Brawler,83,51
+Dark Samus,Mii Gunner,14,6
+Dark Samus,Mii Swordfighter,47,21
+Dark Samus,Min Min,137,49
+Dark Samus,Mr. Game & Watch,131,62
+Dark Samus,Ness,169,94
+Dark Samus,Olimar,65,29
+Dark Samus,Pac-Man,100,53
+Dark Samus,Palutena,201,94
+Dark Samus,Peach,71,34
+Dark Samus,Pichu,62,30
+Dark Samus,Pikachu,170,86
+Dark Samus,Piranha Plant,58,38
+Dark Samus,Pit,54,25
+Dark Samus,Pokemon Trainer,181,96
+Dark Samus,Pyra & Mythra,188,97
+Dark Samus,R.O.B.,253,88
+Dark Samus,Richter,24,13
+Dark Samus,Ridley,69,28
+Dark Samus,Robin,51,25
+Dark Samus,Rosalina,28,11
+Dark Samus,Roy,240,120
+Dark Samus,Ryu,62,28
+Dark Samus,Samus,101,59
+Dark Samus,Sephiroth,124,52
+Dark Samus,Sheik,58,34
+Dark Samus,Shulk,114,47
+Dark Samus,Simon Belmont,22,7
+Dark Samus,Snake,287,149
+Dark Samus,Sonic,112,59
+Dark Samus,Sora,106,63
+Dark Samus,Steve,264,116
+Dark Samus,Terry,154,77
+Dark Samus,Toon Link,62,41
+Dark Samus,Villager,20,13
+Dark Samus,Wario,103,41
+Dark Samus,Wii Fit Trainer,95,57
+Dark Samus,Wolf,260,144
+Dark Samus,Yoshi,206,127
+Dark Samus,Young Link,114,70
+Dark Samus,Zelda,84,38
+Dark Samus,Zero Suit Samus,114,62
+Diddy Kong,Donkey Kong,552,297
+Diddy Kong,Dr. Mario,226,102
+Diddy Kong,Duck Hunt,183,121
+Diddy Kong,Falco,948,507
+Diddy Kong,Fox,897,479
+Diddy Kong,Ganondorf,263,144
+Diddy Kong,Greninja,769,412
+Diddy Kong,Hero,569,264
+Diddy Kong,Ice Climbers,221,106
+Diddy Kong,Ike,433,232
+Diddy Kong,Incineroar,509,290
+Diddy Kong,Inkling,477,250
+Diddy Kong,Isabelle,205,98
+Diddy Kong,Jigglypuff,335,205
+Diddy Kong,Joker,880,485
+Diddy Kong,Kazuya,1157,537
+Diddy Kong,Ken,196,107
+Diddy Kong,King Dedede,389,237
+Diddy Kong,King K. Rool,415,232
+Diddy Kong,Kirby,345,230
+Diddy Kong,Link,445,237
+Diddy Kong,Little Mac,520,287
+Diddy Kong,Lucario,198,128
+Diddy Kong,Lucas,427,234
+Diddy Kong,Lucina,447,269
+Diddy Kong,Luigi,838,404
+Diddy Kong,Mario,902,424
+Diddy Kong,Marth,209,131
+Diddy Kong,Mega Man,327,176
+Diddy Kong,Meta Knight,235,143
+Diddy Kong,Mewtwo,227,150
+Diddy Kong,Mii Brawler,628,331
+Diddy Kong,Mii Gunner,80,44
+Diddy Kong,Mii Swordfighter,149,86
+Diddy Kong,Min Min,768,369
+Diddy Kong,Mr. Game & Watch,832,446
+Diddy Kong,Ness,839,426
+Diddy Kong,Olimar,194,89
+Diddy Kong,Pac-Man,530,201
+Diddy Kong,Palutena,1103,605
+Diddy Kong,Peach,365,177
+Diddy Kong,Pichu,185,83
+Diddy Kong,Pikachu,687,346
+Diddy Kong,Piranha Plant,211,132
+Diddy Kong,Pit,224,108
+Diddy Kong,Pokemon Trainer,735,380
+Diddy Kong,Pyra & Mythra,1086,581
+Diddy Kong,R.O.B.,1494,707
+Diddy Kong,Richter,203,119
+Diddy Kong,Ridley,379,190
+Diddy Kong,Robin,305,158
+Diddy Kong,Rosalina,227,130
+Diddy Kong,Roy,1076,589
+Diddy Kong,Ryu,405,173
+Diddy Kong,Samus,515,271
+Diddy Kong,Sephiroth,506,308
+Diddy Kong,Sheik,316,185
+Diddy Kong,Shulk,375,192
+Diddy Kong,Simon Belmont,76,41
+Diddy Kong,Snake,1056,470
+Diddy Kong,Sonic,617,310
+Diddy Kong,Sora,566,304
+Diddy Kong,Steve,1109,449
+Diddy Kong,Terry,660,382
+Diddy Kong,Toon Link,431,193
+Diddy Kong,Villager,196,111
+Diddy Kong,Wario,591,280
+Diddy Kong,Wii Fit Trainer,482,217
+Diddy Kong,Wolf,1138,567
+Diddy Kong,Yoshi,1048,573
+Diddy Kong,Young Link,499,241
+Diddy Kong,Zelda,425,214
+Diddy Kong,Zero Suit Samus,604,332
+Donkey Kong,Dr. Mario,235,120
+Donkey Kong,Duck Hunt,177,66
+Donkey Kong,Falco,746,287
+Donkey Kong,Fox,706,328
+Donkey Kong,Ganondorf,395,231
+Donkey Kong,Greninja,559,265
+Donkey Kong,Hero,491,233
+Donkey Kong,Ice Climbers,213,98
+Donkey Kong,Ike,316,160
+Donkey Kong,Incineroar,697,389
+Donkey Kong,Inkling,394,191
+Donkey Kong,Isabelle,235,158
+Donkey Kong,Jigglypuff,334,179
+Donkey Kong,Joker,966,526
+Donkey Kong,Kazuya,961,429
+Donkey Kong,Ken,231,100
+Donkey Kong,King Dedede,579,277
+Donkey Kong,King K. Rool,545,296
+Donkey Kong,Kirby,418,234
+Donkey Kong,Link,362,198
+Donkey Kong,Little Mac,678,372
+Donkey Kong,Lucario,170,120
+Donkey Kong,Lucas,485,247
+Donkey Kong,Lucina,310,176
+Donkey Kong,Luigi,603,232
+Donkey Kong,Mario,676,322
+Donkey Kong,Marth,239,140
+Donkey Kong,Mega Man,297,130
+Donkey Kong,Meta Knight,257,136
+Donkey Kong,Mewtwo,308,137
+Donkey Kong,Mii Brawler,391,191
+Donkey Kong,Mii Gunner,125,65
+Donkey Kong,Mii Swordfighter,157,77
+Donkey Kong,Min Min,524,243
+Donkey Kong,Mr. Game & Watch,512,236
+Donkey Kong,Ness,692,328
+Donkey Kong,Olimar,156,94
+Donkey Kong,Pac-Man,496,254
+Donkey Kong,Palutena,709,304
+Donkey Kong,Peach,345,147
+Donkey Kong,Pichu,164,84
+Donkey Kong,Pikachu,417,186
+Donkey Kong,Piranha Plant,210,119
+Donkey Kong,Pit,249,118
+Donkey Kong,Pokemon Trainer,719,324
+Donkey Kong,Pyra & Mythra,652,365
+Donkey Kong,R.O.B.,986,402
+Donkey Kong,Richter,103,54
+Donkey Kong,Ridley,555,309
+Donkey Kong,Robin,207,90
+Donkey Kong,Rosalina,208,119
+Donkey Kong,Roy,903,460
+Donkey Kong,Ryu,203,87
+Donkey Kong,Samus,475,244
+Donkey Kong,Sephiroth,456,224
+Donkey Kong,Sheik,241,119
+Donkey Kong,Shulk,338,151
+Donkey Kong,Simon Belmont,34,16
+Donkey Kong,Snake,988,470
+Donkey Kong,Sonic,439,208
+Donkey Kong,Sora,430,221
+Donkey Kong,Steve,915,375
+Donkey Kong,Terry,648,350
+Donkey Kong,Toon Link,328,156
+Donkey Kong,Villager,90,52
+Donkey Kong,Wario,299,132
+Donkey Kong,Wii Fit Trainer,468,222
+Donkey Kong,Wolf,857,422
+Donkey Kong,Yoshi,828,440
+Donkey Kong,Young Link,334,155
+Donkey Kong,Zelda,368,202
+Donkey Kong,Zero Suit Samus,460,243
+Dr. Mario,Duck Hunt,63,32
+Dr. Mario,Falco,298,143
+Dr. Mario,Fox,328,169
+Dr. Mario,Ganondorf,158,68
+Dr. Mario,Greninja,241,103
+Dr. Mario,Hero,222,95
+Dr. Mario,Ice Climbers,44,14
+Dr. Mario,Ike,105,43
+Dr. Mario,Incineroar,210,113
+Dr. Mario,Inkling,183,91
+Dr. Mario,Isabelle,92,49
+Dr. Mario,Jigglypuff,110,66
+Dr. Mario,Joker,346,168
+Dr. Mario,Kazuya,309,101
+Dr. Mario,Ken,99,49
+Dr. Mario,King Dedede,174,77
+Dr. Mario,King K. Rool,153,84
+Dr. Mario,Kirby,155,96
+Dr. Mario,Link,162,95
+Dr. Mario,Little Mac,187,95
+Dr. Mario,Lucario,115,70
+Dr. Mario,Lucas,151,56
+Dr. Mario,Lucina,194,87
+Dr. Mario,Luigi,365,137
+Dr. Mario,Mario,315,148
+Dr. Mario,Marth,97,52
+Dr. Mario,Mega Man,135,70
+Dr. Mario,Meta Knight,90,43
+Dr. Mario,Mewtwo,71,38
+Dr. Mario,Mii Brawler,153,62
+Dr. Mario,Mii Gunner,57,22
+Dr. Mario,Mii Swordfighter,47,33
+Dr. Mario,Min Min,159,65
+Dr. Mario,Mr. Game & Watch,178,73
+Dr. Mario,Ness,344,172
+Dr. Mario,Olimar,69,27
+Dr. Mario,Pac-Man,200,89
+Dr. Mario,Palutena,270,122
+Dr. Mario,Peach,93,37
+Dr. Mario,Pichu,86,47
+Dr. Mario,Pikachu,246,142
+Dr. Mario,Piranha Plant,113,58
+Dr. Mario,Pit,83,39
+Dr. Mario,Pokemon Trainer,353,164
+Dr. Mario,Pyra & Mythra,282,152
+Dr. Mario,R.O.B.,334,120
+Dr. Mario,Richter,67,16
+Dr. Mario,Ridley,176,76
+Dr. Mario,Robin,130,63
+Dr. Mario,Rosalina,18,12
+Dr. Mario,Roy,356,163
+Dr. Mario,Ryu,50,18
+Dr. Mario,Samus,149,73
+Dr. Mario,Sephiroth,151,74
+Dr. Mario,Sheik,95,44
+Dr. Mario,Shulk,90,39
+Dr. Mario,Simon Belmont,26,11
+Dr. Mario,Snake,359,152
+Dr. Mario,Sonic,143,64
+Dr. Mario,Sora,157,79
+Dr. Mario,Steve,375,177
+Dr. Mario,Terry,219,109
+Dr. Mario,Toon Link,108,48
+Dr. Mario,Villager,90,64
+Dr. Mario,Wario,152,71
+Dr. Mario,Wii Fit Trainer,153,70
+Dr. Mario,Wolf,337,149
+Dr. Mario,Yoshi,340,147
+Dr. Mario,Young Link,242,105
+Dr. Mario,Zelda,92,39
+Dr. Mario,Zero Suit Samus,164,88
+Duck Hunt,Falco,311,151
+Duck Hunt,Fox,246,149
+Duck Hunt,Ganondorf,44,30
+Duck Hunt,Greninja,147,64
+Duck Hunt,Hero,199,89
+Duck Hunt,Ice Climbers,50,30
+Duck Hunt,Ike,95,47
+Duck Hunt,Incineroar,137,86
+Duck Hunt,Inkling,121,72
+Duck Hunt,Isabelle,78,42
+Duck Hunt,Jigglypuff,130,66
+Duck Hunt,Joker,261,127
+Duck Hunt,Kazuya,261,109
+Duck Hunt,Ken,57,34
+Duck Hunt,King Dedede,130,71
+Duck Hunt,King K. Rool,136,62
+Duck Hunt,Kirby,94,54
+Duck Hunt,Link,115,55
+Duck Hunt,Little Mac,129,66
+Duck Hunt,Lucario,43,25
+Duck Hunt,Lucas,139,60
+Duck Hunt,Lucina,146,83
+Duck Hunt,Luigi,212,103
+Duck Hunt,Mario,212,102
+Duck Hunt,Marth,56,38
+Duck Hunt,Mega Man,111,55
+Duck Hunt,Meta Knight,63,34
+Duck Hunt,Mewtwo,68,38
+Duck Hunt,Mii Brawler,106,67
+Duck Hunt,Mii Gunner,38,22
+Duck Hunt,Mii Swordfighter,75,29
+Duck Hunt,Min Min,152,62
+Duck Hunt,Mr. Game & Watch,229,109
+Duck Hunt,Ness,186,96
+Duck Hunt,Olimar,62,36
+Duck Hunt,Pac-Man,202,97
+Duck Hunt,Palutena,253,101
+Duck Hunt,Peach,114,68
+Duck Hunt,Pichu,70,32
+Duck Hunt,Pikachu,167,66
+Duck Hunt,Piranha Plant,82,49
+Duck Hunt,Pit,101,38
+Duck Hunt,Pokemon Trainer,232,114
+Duck Hunt,Pyra & Mythra,208,103
+Duck Hunt,R.O.B.,400,147
+Duck Hunt,Richter,34,18
+Duck Hunt,Ridley,100,48
+Duck Hunt,Robin,76,28
+Duck Hunt,Rosalina,37,26
+Duck Hunt,Roy,218,97
+Duck Hunt,Ryu,84,41
+Duck Hunt,Samus,118,70
+Duck Hunt,Sephiroth,172,79
+Duck Hunt,Sheik,104,36
+Duck Hunt,Shulk,82,33
+Duck Hunt,Simon Belmont,22,11
+Duck Hunt,Snake,399,152
+Duck Hunt,Sonic,171,81
+Duck Hunt,Sora,158,87
+Duck Hunt,Steve,354,149
+Duck Hunt,Terry,166,83
+Duck Hunt,Toon Link,153,76
+Duck Hunt,Villager,56,28
+Duck Hunt,Wario,73,31
+Duck Hunt,Wii Fit Trainer,128,53
+Duck Hunt,Wolf,291,134
+Duck Hunt,Yoshi,223,126
+Duck Hunt,Young Link,88,38
+Duck Hunt,Zelda,159,84
+Duck Hunt,Zero Suit Samus,158,80
+Falco,Fox,1050,551
+Falco,Ganondorf,403,228
+Falco,Greninja,889,410
+Falco,Hero,704,375
+Falco,Ice Climbers,334,125
+Falco,Ike,471,242
+Falco,Incineroar,855,449
+Falco,Inkling,639,324
+Falco,Isabelle,396,198
+Falco,Jigglypuff,564,277
+Falco,Joker,1400,738
+Falco,Kazuya,1534,634
+Falco,Ken,460,191
+Falco,King Dedede,731,415
+Falco,King K. Rool,635,398
+Falco,Kirby,554,280
+Falco,Link,663,345
+Falco,Little Mac,551,260
+Falco,Lucario,268,172
+Falco,Lucas,713,315
+Falco,Lucina,591,335
+Falco,Luigi,1041,483
+Falco,Mario,1150,577
+Falco,Marth,305,170
+Falco,Mega Man,588,261
+Falco,Meta Knight,394,168
+Falco,Mewtwo,400,219
+Falco,Mii Brawler,663,370
+Falco,Mii Gunner,169,93
+Falco,Mii Swordfighter,254,142
+Falco,Min Min,999,482
+Falco,Mr. Game & Watch,986,487
+Falco,Ness,1175,473
+Falco,Olimar,231,89
+Falco,Pac-Man,759,389
+Falco,Palutena,1321,644
+Falco,Peach,541,246
+Falco,Pichu,273,123
+Falco,Pikachu,848,408
+Falco,Piranha Plant,336,191
+Falco,Pit,353,163
+Falco,Pokemon Trainer,1249,597
+Falco,Pyra & Mythra,1241,697
+Falco,R.O.B.,2030,973
+Falco,Richter,225,109
+Falco,Ridley,496,261
+Falco,Robin,353,182
+Falco,Rosalina,215,106
+Falco,Roy,1313,681
+Falco,Ryu,395,199
+Falco,Samus,788,403
+Falco,Sephiroth,802,437
+Falco,Sheik,389,208
+Falco,Shulk,447,192
+Falco,Simon Belmont,95,50
+Falco,Snake,1786,811
+Falco,Sonic,705,366
+Falco,Sora,779,453
+Falco,Steve,1602,714
+Falco,Terry,988,511
+Falco,Toon Link,646,324
+Falco,Villager,301,132
+Falco,Wario,536,268
+Falco,Wii Fit Trainer,738,380
+Falco,Wolf,1540,726
+Falco,Yoshi,1313,654
+Falco,Young Link,648,321
+Falco,Zelda,664,327
+Falco,Zero Suit Samus,633,317
+Fox,Ganondorf,280,161
+Fox,Greninja,910,477
+Fox,Hero,744,375
+Fox,Ice Climbers,289,136
+Fox,Ike,399,234
+Fox,Incineroar,736,397
+Fox,Inkling,585,326
+Fox,Isabelle,278,166
+Fox,Jigglypuff,425,240
+Fox,Joker,1499,844
+Fox,Kazuya,1073,440
+Fox,Ken,425,205
+Fox,King Dedede,571,337
+Fox,King K. Rool,430,263
+Fox,Kirby,381,211
+Fox,Link,589,279
+Fox,Little Mac,531,297
+Fox,Lucario,206,129
+Fox,Lucas,717,378
+Fox,Lucina,620,350
+Fox,Luigi,719,317
+Fox,Mario,1060,534
+Fox,Marth,363,199
+Fox,Mega Man,529,274
+Fox,Meta Knight,367,235
+Fox,Mewtwo,293,170
+Fox,Mii Brawler,654,346
+Fox,Mii Gunner,137,80
+Fox,Mii Swordfighter,211,136
+Fox,Min Min,737,369
+Fox,Mr. Game & Watch,881,404
+Fox,Ness,1069,487
+Fox,Olimar,316,155
+Fox,Pac-Man,714,346
+Fox,Palutena,1209,592
+Fox,Peach,830,441
+Fox,Pichu,368,172
+Fox,Pikachu,797,404
+Fox,Piranha Plant,304,174
+Fox,Pit,311,181
+Fox,Pokemon Trainer,1083,507
+Fox,Pyra & Mythra,1276,716
+Fox,R.O.B.,1409,671
+Fox,Richter,252,122
+Fox,Ridley,524,260
+Fox,Robin,303,163
+Fox,Rosalina,192,109
+Fox,Roy,1350,656
+Fox,Ryu,270,129
+Fox,Samus,638,307
+Fox,Sephiroth,507,255
+Fox,Sheik,324,165
+Fox,Shulk,359,180
+Fox,Simon Belmont,124,59
+Fox,Snake,1699,784
+Fox,Sonic,773,373
+Fox,Sora,556,313
+Fox,Steve,1258,575
+Fox,Terry,790,404
+Fox,Toon Link,429,192
+Fox,Villager,202,89
+Fox,Wario,570,270
+Fox,Wii Fit Trainer,590,311
+Fox,Wolf,1393,758
+Fox,Yoshi,1036,542
+Fox,Young Link,627,314
+Fox,Zelda,568,297
+Fox,Zero Suit Samus,890,481
+Ganondorf,Greninja,235,95
+Ganondorf,Hero,235,86
+Ganondorf,Ice Climbers,97,47
+Ganondorf,Ike,165,84
+Ganondorf,Incineroar,320,173
+Ganondorf,Inkling,192,92
+Ganondorf,Isabelle,136,80
+Ganondorf,Jigglypuff,174,85
+Ganondorf,Joker,406,176
+Ganondorf,Kazuya,397,183
+Ganondorf,Ken,101,33
+Ganondorf,King Dedede,293,114
+Ganondorf,King K. Rool,218,113
+Ganondorf,Kirby,245,132
+Ganondorf,Link,217,109
+Ganondorf,Little Mac,271,125
+Ganondorf,Lucario,85,57
+Ganondorf,Lucas,188,74
+Ganondorf,Lucina,186,89
+Ganondorf,Luigi,347,142
+Ganondorf,Mario,319,122
+Ganondorf,Marth,98,58
+Ganondorf,Mega Man,123,43
+Ganondorf,Meta Knight,126,40
+Ganondorf,Mewtwo,135,50
+Ganondorf,Mii Brawler,197,104
+Ganondorf,Mii Gunner,44,19
+Ganondorf,Mii Swordfighter,100,43
+Ganondorf,Min Min,205,67
+Ganondorf,Mr. Game & Watch,276,115
+Ganondorf,Ness,431,205
+Ganondorf,Olimar,89,33
+Ganondorf,Pac-Man,191,76
+Ganondorf,Palutena,350,129
+Ganondorf,Peach,138,47
+Ganondorf,Pichu,53,20
+Ganondorf,Pikachu,185,66
+Ganondorf,Piranha Plant,129,59
+Ganondorf,Pit,134,50
+Ganondorf,Pokemon Trainer,336,151
+Ganondorf,Pyra & Mythra,381,182
+Ganondorf,R.O.B.,376,128
+Ganondorf,Richter,62,27
+Ganondorf,Ridley,243,93
+Ganondorf,Robin,128,51
+Ganondorf,Rosalina,56,26
+Ganondorf,Roy,479,195
+Ganondorf,Ryu,123,55
+Ganondorf,Samus,237,122
+Ganondorf,Sephiroth,187,77
+Ganondorf,Sheik,137,61
+Ganondorf,Shulk,147,74
+Ganondorf,Simon Belmont,34,12
+Ganondorf,Snake,413,131
+Ganondorf,Sonic,183,65
+Ganondorf,Sora,229,100
+Ganondorf,Steve,324,124
+Ganondorf,Terry,316,162
+Ganondorf,Toon Link,183,81
+Ganondorf,Villager,66,28
+Ganondorf,Wario,212,93
+Ganondorf,Wii Fit Trainer,209,93
+Ganondorf,Wolf,437,195
+Ganondorf,Yoshi,329,160
+Ganondorf,Young Link,210,88
+Ganondorf,Zelda,211,75
+Ganondorf,Zero Suit Samus,242,95
+Greninja,Hero,563,307
+Greninja,Ice Climbers,268,165
+Greninja,Ike,376,188
+Greninja,Incineroar,667,392
+Greninja,Inkling,582,318
+Greninja,Isabelle,283,145
+Greninja,Jigglypuff,311,183
+Greninja,Joker,1285,684
+Greninja,Kazuya,1006,501
+Greninja,Ken,276,147
+Greninja,King Dedede,405,236
+Greninja,King K. Rool,425,213
+Greninja,Kirby,319,214
+Greninja,Link,372,200
+Greninja,Little Mac,534,300
+Greninja,Lucario,216,132
+Greninja,Lucas,523,301
+Greninja,Lucina,403,263
+Greninja,Luigi,822,368
+Greninja,Mario,1008,497
+Greninja,Marth,238,164
+Greninja,Mega Man,360,185
+Greninja,Meta Knight,274,156
+Greninja,Mewtwo,242,142
+Greninja,Mii Brawler,425,240
+Greninja,Mii Gunner,99,55
+Greninja,Mii Swordfighter,137,86
+Greninja,Min Min,652,352
+Greninja,Mr. Game & Watch,808,376
+Greninja,Ness,947,481
+Greninja,Olimar,236,138
+Greninja,Pac-Man,553,262
+Greninja,Palutena,900,470
+Greninja,Peach,391,187
+Greninja,Pichu,270,147
+Greninja,Pikachu,763,426
+Greninja,Piranha Plant,278,174
+Greninja,Pit,196,100
+Greninja,Pokemon Trainer,921,457
+Greninja,Pyra & Mythra,985,519
+Greninja,R.O.B.,1128,512
+Greninja,Richter,154,80
+Greninja,Ridley,476,243
+Greninja,Robin,334,179
+Greninja,Rosalina,191,120
+Greninja,Roy,1088,638
+Greninja,Ryu,331,145
+Greninja,Samus,503,254
+Greninja,Sephiroth,507,279
+Greninja,Sheik,431,242
+Greninja,Shulk,398,182
+Greninja,Simon Belmont,46,28
+Greninja,Snake,1221,563
+Greninja,Sonic,545,254
+Greninja,Sora,402,219
+Greninja,Steve,1251,538
+Greninja,Terry,657,381
+Greninja,Toon Link,510,259
+Greninja,Villager,209,120
+Greninja,Wario,384,169
+Greninja,Wii Fit Trainer,495,255
+Greninja,Wolf,975,505
+Greninja,Yoshi,952,523
+Greninja,Young Link,527,230
+Greninja,Zelda,413,228
+Greninja,Zero Suit Samus,460,252
+Hero,Ice Climbers,150,77
+Hero,Ike,210,98
+Hero,Incineroar,470,251
+Hero,Inkling,404,207
+Hero,Isabelle,253,150
+Hero,Jigglypuff,274,162
+Hero,Joker,701,360
+Hero,Kazuya,867,419
+Hero,Ken,275,108
+Hero,King Dedede,317,153
+Hero,King K. Rool,353,206
+Hero,Kirby,298,196
+Hero,Link,363,212
+Hero,Little Mac,438,245
+Hero,Lucario,186,106
+Hero,Lucas,527,266
+Hero,Lucina,334,170
+Hero,Luigi,585,293
+Hero,Mario,704,317
+Hero,Marth,186,105
+Hero,Mega Man,272,125
+Hero,Meta Knight,225,105
+Hero,Mewtwo,254,141
+Hero,Mii Brawler,541,279
+Hero,Mii Gunner,89,58
+Hero,Mii Swordfighter,153,87
+Hero,Min Min,543,230
+Hero,Mr. Game & Watch,711,375
+Hero,Ness,792,430
+Hero,Olimar,155,87
+Hero,Pac-Man,583,296
+Hero,Palutena,806,377
+Hero,Peach,357,182
+Hero,Pichu,205,106
+Hero,Pikachu,408,202
+Hero,Piranha Plant,224,124
+Hero,Pit,255,135
+Hero,Pokemon Trainer,658,303
+Hero,Pyra & Mythra,877,440
+Hero,R.O.B.,1120,483
+Hero,Richter,123,62
+Hero,Ridley,328,157
+Hero,Robin,258,147
+Hero,Rosalina,119,75
+Hero,Roy,835,412
+Hero,Ryu,214,105
+Hero,Samus,377,215
+Hero,Sephiroth,467,249
+Hero,Sheik,322,182
+Hero,Shulk,281,154
+Hero,Simon Belmont,105,56
+Hero,Snake,1055,441
+Hero,Sonic,519,258
+Hero,Sora,388,227
+Hero,Steve,891,383
+Hero,Terry,513,236
+Hero,Toon Link,304,158
+Hero,Villager,133,84
+Hero,Wario,311,148
+Hero,Wii Fit Trainer,415,173
+Hero,Wolf,751,344
+Hero,Yoshi,787,450
+Hero,Young Link,423,222
+Hero,Zelda,365,214
+Hero,Zero Suit Samus,394,178
+Ice Climbers,Ike,134,70
+Ice Climbers,Incineroar,286,164
+Ice Climbers,Inkling,179,93
+Ice Climbers,Isabelle,67,36
+Ice Climbers,Jigglypuff,122,62
+Ice Climbers,Joker,368,194
+Ice Climbers,Kazuya,435,207
+Ice Climbers,Ken,64,45
+Ice Climbers,King Dedede,269,145
+Ice Climbers,King K. Rool,180,86
+Ice Climbers,Kirby,113,74
+Ice Climbers,Link,210,110
+Ice Climbers,Little Mac,171,82
+Ice Climbers,Lucario,69,41
+Ice Climbers,Lucas,264,135
+Ice Climbers,Lucina,156,77
+Ice Climbers,Luigi,272,163
+Ice Climbers,Mario,309,179
+Ice Climbers,Marth,87,59
+Ice Climbers,Mega Man,100,46
+Ice Climbers,Meta Knight,91,48
+Ice Climbers,Mewtwo,110,66
+Ice Climbers,Mii Brawler,157,79
+Ice Climbers,Mii Gunner,44,22
+Ice Climbers,Mii Swordfighter,103,46
+Ice Climbers,Min Min,239,94
+Ice Climbers,Mr. Game & Watch,309,151
+Ice Climbers,Ness,283,167
+Ice Climbers,Olimar,73,27
+Ice Climbers,Pac-Man,155,75
+Ice Climbers,Palutena,489,227
+Ice Climbers,Peach,203,91
+Ice Climbers,Pichu,94,50
+Ice Climbers,Pikachu,221,132
+Ice Climbers,Piranha Plant,92,47
+Ice Climbers,Pit,78,33
+Ice Climbers,Pokemon Trainer,299,169
+Ice Climbers,Pyra & Mythra,350,187
+Ice Climbers,R.O.B.,496,241
+Ice Climbers,Richter,84,40
+Ice Climbers,Ridley,151,79
+Ice Climbers,Robin,105,53
+Ice Climbers,Rosalina,65,27
+Ice Climbers,Roy,301,171
+Ice Climbers,Ryu,194,96
+Ice Climbers,Samus,130,70
+Ice Climbers,Sephiroth,186,91
+Ice Climbers,Sheik,77,37
+Ice Climbers,Shulk,108,56
+Ice Climbers,Simon Belmont,28,6
+Ice Climbers,Snake,345,129
+Ice Climbers,Sonic,180,112
+Ice Climbers,Sora,231,117
+Ice Climbers,Steve,397,160
+Ice Climbers,Terry,284,164
+Ice Climbers,Toon Link,213,92
+Ice Climbers,Villager,29,13
+Ice Climbers,Wario,103,56
+Ice Climbers,Wii Fit Trainer,196,105
+Ice Climbers,Wolf,406,223
+Ice Climbers,Yoshi,393,213
+Ice Climbers,Young Link,141,82
+Ice Climbers,Zelda,141,59
+Ice Climbers,Zero Suit Samus,216,99
+Ike,Incineroar,326,200
+Ike,Inkling,231,138
+Ike,Isabelle,153,98
+Ike,Jigglypuff,278,160
+Ike,Joker,458,228
+Ike,Kazuya,541,232
+Ike,Ken,151,57
+Ike,King Dedede,277,110
+Ike,King K. Rool,247,119
+Ike,Kirby,199,108
+Ike,Link,266,128
+Ike,Little Mac,225,117
+Ike,Lucario,84,52
+Ike,Lucas,242,120
+Ike,Lucina,226,107
+Ike,Luigi,378,160
+Ike,Mario,413,167
+Ike,Marth,138,70
+Ike,Mega Man,206,99
+Ike,Meta Knight,128,78
+Ike,Mewtwo,165,73
+Ike,Mii Brawler,236,113
+Ike,Mii Gunner,50,26
+Ike,Mii Swordfighter,134,68
+Ike,Min Min,258,110
+Ike,Mr. Game & Watch,380,195
+Ike,Ness,436,195
+Ike,Olimar,96,46
+Ike,Pac-Man,195,91
+Ike,Palutena,414,189
+Ike,Peach,278,115
+Ike,Pichu,110,64
+Ike,Pikachu,367,196
+Ike,Piranha Plant,179,103
+Ike,Pit,106,44
+Ike,Pokemon Trainer,391,171
+Ike,Pyra & Mythra,479,250
+Ike,R.O.B.,543,241
+Ike,Richter,67,31
+Ike,Ridley,243,116
+Ike,Robin,183,81
+Ike,Rosalina,67,34
+Ike,Roy,569,253
+Ike,Ryu,130,52
+Ike,Samus,252,111
+Ike,Sephiroth,327,163
+Ike,Sheik,134,71
+Ike,Shulk,190,91
+Ike,Simon Belmont,46,23
+Ike,Snake,566,249
+Ike,Sonic,226,99
+Ike,Sora,286,146
+Ike,Steve,523,214
+Ike,Terry,311,154
+Ike,Toon Link,219,120
+Ike,Villager,132,78
+Ike,Wario,254,113
+Ike,Wii Fit Trainer,221,102
+Ike,Wolf,517,234
+Ike,Yoshi,459,237
+Ike,Young Link,222,108
+Ike,Zelda,200,104
+Ike,Zero Suit Samus,320,145
+Incineroar,Inkling,316,133
+Incineroar,Isabelle,304,162
+Incineroar,Jigglypuff,422,212
+Incineroar,Joker,967,452
+Incineroar,Kazuya,895,328
+Incineroar,Ken,218,96
+Incineroar,King Dedede,448,183
+Incineroar,King K. Rool,485,251
+Incineroar,Kirby,349,163
+Incineroar,Link,371,176
+Incineroar,Little Mac,550,288
+Incineroar,Lucario,158,100
+Incineroar,Lucas,440,202
+Incineroar,Lucina,406,204
+Incineroar,Luigi,703,299
+Incineroar,Mario,762,352
+Incineroar,Marth,218,120
+Incineroar,Mega Man,273,112
+Incineroar,Meta Knight,206,110
+Incineroar,Mewtwo,305,148
+Incineroar,Mii Brawler,453,217
+Incineroar,Mii Gunner,110,50
+Incineroar,Mii Swordfighter,130,57
+Incineroar,Min Min,463,147
+Incineroar,Mr. Game & Watch,565,256
+Incineroar,Ness,632,266
+Incineroar,Olimar,117,37
+Incineroar,Pac-Man,400,159
+Incineroar,Palutena,692,302
+Incineroar,Peach,408,163
+Incineroar,Pichu,157,66
+Incineroar,Pikachu,492,247
+Incineroar,Piranha Plant,290,155
+Incineroar,Pit,216,115
+Incineroar,Pokemon Trainer,750,341
+Incineroar,Pyra & Mythra,706,343
+Incineroar,R.O.B.,1013,368
+Incineroar,Richter,123,43
+Incineroar,Ridley,430,194
+Incineroar,Robin,282,106
+Incineroar,Rosalina,155,85
+Incineroar,Roy,857,457
+Incineroar,Ryu,223,103
+Incineroar,Samus,451,203
+Incineroar,Sephiroth,488,220
+Incineroar,Sheik,221,96
+Incineroar,Shulk,282,134
+Incineroar,Simon Belmont,68,29
+Incineroar,Snake,983,397
+Incineroar,Sonic,400,193
+Incineroar,Sora,431,203
+Incineroar,Steve,750,300
+Incineroar,Terry,723,360
+Incineroar,Toon Link,292,120
+Incineroar,Villager,136,63
+Incineroar,Wario,382,135
+Incineroar,Wii Fit Trainer,380,148
+Incineroar,Wolf,739,330
+Incineroar,Yoshi,800,369
+Incineroar,Young Link,394,183
+Incineroar,Zelda,467,224
+Incineroar,Zero Suit Samus,490,242
+Inkling,Isabelle,217,107
+Inkling,Jigglypuff,234,128
+Inkling,Joker,680,342
+Inkling,Kazuya,648,301
+Inkling,Ken,242,121
+Inkling,King Dedede,316,168
+Inkling,King K. Rool,298,157
+Inkling,Kirby,195,125
+Inkling,Link,309,162
+Inkling,Little Mac,301,175
+Inkling,Lucario,145,86
+Inkling,Lucas,359,165
+Inkling,Lucina,352,188
+Inkling,Luigi,460,185
+Inkling,Mario,666,290
+Inkling,Marth,153,86
+Inkling,Mega Man,225,98
+Inkling,Meta Knight,134,71
+Inkling,Mewtwo,213,126
+Inkling,Mii Brawler,358,170
+Inkling,Mii Gunner,115,57
+Inkling,Mii Swordfighter,84,44
+Inkling,Min Min,371,189
+Inkling,Mr. Game & Watch,531,229
+Inkling,Ness,564,282
+Inkling,Olimar,145,51
+Inkling,Pac-Man,282,121
+Inkling,Palutena,750,332
+Inkling,Peach,294,127
+Inkling,Pichu,238,111
+Inkling,Pikachu,480,239
+Inkling,Piranha Plant,188,110
+Inkling,Pit,196,96
+Inkling,Pokemon Trainer,629,292
+Inkling,Pyra & Mythra,586,311
+Inkling,R.O.B.,828,305
+Inkling,Richter,145,64
+Inkling,Ridley,184,87
+Inkling,Robin,206,111
+Inkling,Rosalina,141,61
+Inkling,Roy,732,372
+Inkling,Ryu,179,74
+Inkling,Samus,331,143
+Inkling,Sephiroth,324,166
+Inkling,Sheik,277,145
+Inkling,Shulk,226,104
+Inkling,Simon Belmont,58,25
+Inkling,Snake,720,328
+Inkling,Sonic,464,236
+Inkling,Sora,310,149
+Inkling,Steve,527,208
+Inkling,Terry,473,248
+Inkling,Toon Link,343,155
+Inkling,Villager,110,56
+Inkling,Wario,299,134
+Inkling,Wii Fit Trainer,345,140
+Inkling,Wolf,785,374
+Inkling,Yoshi,574,261
+Inkling,Young Link,262,115
+Inkling,Zelda,364,217
+Inkling,Zero Suit Samus,389,217
+Isabelle,Jigglypuff,191,100
+Isabelle,Joker,374,197
+Isabelle,Kazuya,398,177
+Isabelle,Ken,104,41
+Isabelle,King Dedede,237,102
+Isabelle,King K. Rool,252,147
+Isabelle,Kirby,201,115
+Isabelle,Link,191,97
+Isabelle,Little Mac,222,92
+Isabelle,Lucario,115,60
+Isabelle,Lucas,235,105
+Isabelle,Lucina,167,91
+Isabelle,Luigi,331,159
+Isabelle,Mario,339,147
+Isabelle,Marth,98,54
+Isabelle,Mega Man,128,53
+Isabelle,Meta Knight,80,31
+Isabelle,Mewtwo,101,46
+Isabelle,Mii Brawler,261,140
+Isabelle,Mii Gunner,55,29
+Isabelle,Mii Swordfighter,105,42
+Isabelle,Min Min,271,94
+Isabelle,Mr. Game & Watch,321,157
+Isabelle,Ness,266,109
+Isabelle,Olimar,72,37
+Isabelle,Pac-Man,228,100
+Isabelle,Palutena,307,122
+Isabelle,Peach,143,68
+Isabelle,Pichu,97,41
+Isabelle,Pikachu,212,106
+Isabelle,Piranha Plant,102,51
+Isabelle,Pit,113,47
+Isabelle,Pokemon Trainer,278,100
+Isabelle,Pyra & Mythra,400,182
+Isabelle,R.O.B.,608,221
+Isabelle,Richter,63,30
+Isabelle,Ridley,152,74
+Isabelle,Robin,119,66
+Isabelle,Rosalina,76,42
+Isabelle,Roy,362,161
+Isabelle,Ryu,129,47
+Isabelle,Samus,237,119
+Isabelle,Sephiroth,178,93
+Isabelle,Sheik,108,42
+Isabelle,Shulk,130,61
+Isabelle,Simon Belmont,24,14
+Isabelle,Snake,487,180
+Isabelle,Sonic,207,93
+Isabelle,Sora,266,118
+Isabelle,Steve,362,116
+Isabelle,Terry,355,154
+Isabelle,Toon Link,124,58
+Isabelle,Villager,91,52
+Isabelle,Wario,133,63
+Isabelle,Wii Fit Trainer,218,108
+Isabelle,Wolf,374,150
+Isabelle,Yoshi,433,192
+Isabelle,Young Link,132,64
+Isabelle,Zelda,217,93
+Isabelle,Zero Suit Samus,234,114
+Jigglypuff,Joker,494,276
+Jigglypuff,Kazuya,450,168
+Jigglypuff,Ken,159,77
+Jigglypuff,King Dedede,250,94
+Jigglypuff,King K. Rool,232,121
+Jigglypuff,Kirby,288,164
+Jigglypuff,Link,296,129
+Jigglypuff,Little Mac,243,131
+Jigglypuff,Lucario,110,53
+Jigglypuff,Lucas,230,116
+Jigglypuff,Lucina,328,175
+Jigglypuff,Luigi,426,183
+Jigglypuff,Mario,366,176
+Jigglypuff,Marth,149,93
+Jigglypuff,Mega Man,220,100
+Jigglypuff,Meta Knight,145,71
+Jigglypuff,Mewtwo,157,78
+Jigglypuff,Mii Brawler,328,146
+Jigglypuff,Mii Gunner,58,29
+Jigglypuff,Mii Swordfighter,104,53
+Jigglypuff,Min Min,332,137
+Jigglypuff,Mr. Game & Watch,310,134
+Jigglypuff,Ness,423,193
+Jigglypuff,Olimar,93,32
+Jigglypuff,Pac-Man,246,73
+Jigglypuff,Palutena,493,186
+Jigglypuff,Peach,166,74
+Jigglypuff,Pichu,90,41
+Jigglypuff,Pikachu,301,146
+Jigglypuff,Piranha Plant,188,78
+Jigglypuff,Pit,134,78
+Jigglypuff,Pokemon Trainer,450,166
+Jigglypuff,Pyra & Mythra,440,217
+Jigglypuff,R.O.B.,586,214
+Jigglypuff,Richter,83,32
+Jigglypuff,Ridley,203,96
+Jigglypuff,Robin,152,71
+Jigglypuff,Rosalina,93,40
+Jigglypuff,Roy,503,257
+Jigglypuff,Ryu,152,72
+Jigglypuff,Samus,246,126
+Jigglypuff,Sephiroth,345,165
+Jigglypuff,Sheik,153,71
+Jigglypuff,Shulk,169,78
+Jigglypuff,Simon Belmont,24,12
+Jigglypuff,Snake,625,204
+Jigglypuff,Sonic,317,136
+Jigglypuff,Sora,308,117
+Jigglypuff,Steve,399,110
+Jigglypuff,Terry,335,140
+Jigglypuff,Toon Link,201,83
+Jigglypuff,Villager,93,49
+Jigglypuff,Wario,231,103
+Jigglypuff,Wii Fit Trainer,274,123
+Jigglypuff,Wolf,457,216
+Jigglypuff,Yoshi,460,192
+Jigglypuff,Young Link,252,116
+Jigglypuff,Zelda,259,97
+Jigglypuff,Zero Suit Samus,306,127
+Joker,Kazuya,1559,678
+Joker,Ken,622,275
+Joker,King Dedede,785,341
+Joker,King K. Rool,730,373
+Joker,Kirby,529,279
+Joker,Link,714,382
+Joker,Little Mac,738,365
+Joker,Lucario,237,133
+Joker,Lucas,716,320
+Joker,Lucina,819,459
+Joker,Luigi,1570,783
+Joker,Mario,1428,708
+Joker,Marth,405,238
+Joker,Mega Man,551,260
+Joker,Meta Knight,509,241
+Joker,Mewtwo,454,219
+Joker,Mii Brawler,725,335
+Joker,Mii Gunner,141,52
+Joker,Mii Swordfighter,245,103
+Joker,Min Min,1203,493
+Joker,Mr. Game & Watch,1009,496
+Joker,Ness,1358,594
+Joker,Olimar,311,143
+Joker,Pac-Man,739,300
+Joker,Palutena,1426,662
+Joker,Peach,907,346
+Joker,Pichu,335,171
+Joker,Pikachu,886,392
+Joker,Piranha Plant,436,210
+Joker,Pit,379,180
+Joker,Pokemon Trainer,1430,680
+Joker,Pyra & Mythra,1743,957
+Joker,R.O.B.,2030,874
+Joker,Richter,237,102
+Joker,Ridley,689,338
+Joker,Robin,495,249
+Joker,Rosalina,275,128
+Joker,Roy,1812,908
+Joker,Ryu,458,199
+Joker,Samus,861,418
+Joker,Sephiroth,897,446
+Joker,Sheik,576,274
+Joker,Shulk,585,265
+Joker,Simon Belmont,150,72
+Joker,Snake,2226,902
+Joker,Sonic,855,369
+Joker,Sora,735,400
+Joker,Steve,1519,666
+Joker,Terry,995,465
+Joker,Toon Link,636,321
+Joker,Villager,242,108
+Joker,Wario,781,377
+Joker,Wii Fit Trainer,688,328
+Joker,Wolf,1613,747
+Joker,Yoshi,1382,625
+Joker,Young Link,614,287
+Joker,Zelda,668,315
+Joker,Zero Suit Samus,922,426
+Kazuya,Ken,455,229
+Kazuya,King Dedede,599,338
+Kazuya,King K. Rool,616,375
+Kazuya,Kirby,488,263
+Kazuya,Link,655,417
+Kazuya,Little Mac,899,520
+Kazuya,Lucario,201,123
+Kazuya,Lucas,745,361
+Kazuya,Lucina,549,336
+Kazuya,Luigi,1190,614
+Kazuya,Mario,1141,644
+Kazuya,Marth,298,185
+Kazuya,Mega Man,535,283
+Kazuya,Meta Knight,297,170
+Kazuya,Mewtwo,309,172
+Kazuya,Mii Brawler,722,425
+Kazuya,Mii Gunner,178,97
+Kazuya,Mii Swordfighter,259,159
+Kazuya,Min Min,871,405
+Kazuya,Mr. Game & Watch,1131,541
+Kazuya,Ness,1306,609
+Kazuya,Olimar,275,154
+Kazuya,Pac-Man,824,424
+Kazuya,Palutena,1502,806
+Kazuya,Peach,615,322
+Kazuya,Pichu,309,181
+Kazuya,Pikachu,684,386
+Kazuya,Piranha Plant,394,254
+Kazuya,Pit,233,145
+Kazuya,Pokemon Trainer,1225,685
+Kazuya,Pyra & Mythra,1293,734
+Kazuya,R.O.B.,2435,1127
+Kazuya,Richter,220,112
+Kazuya,Ridley,755,366
+Kazuya,Robin,405,243
+Kazuya,Rosalina,185,109
+Kazuya,Roy,1357,790
+Kazuya,Ryu,408,213
+Kazuya,Samus,696,369
+Kazuya,Sephiroth,736,412
+Kazuya,Sheik,383,245
+Kazuya,Shulk,499,233
+Kazuya,Simon Belmont,109,55
+Kazuya,Snake,1791,849
+Kazuya,Sonic,584,257
+Kazuya,Sora,745,435
+Kazuya,Steve,2208,993
+Kazuya,Terry,969,585
+Kazuya,Toon Link,547,266
+Kazuya,Villager,220,145
+Kazuya,Wario,640,369
+Kazuya,Wii Fit Trainer,889,460
+Kazuya,Wolf,1253,719
+Kazuya,Yoshi,1495,842
+Kazuya,Young Link,590,327
+Kazuya,Zelda,662,377
+Kazuya,Zero Suit Samus,804,448
+Ken,King Dedede,277,171
+Ken,King K. Rool,196,117
+Ken,Kirby,114,58
+Ken,Link,176,79
+Ken,Little Mac,145,91
+Ken,Lucario,47,31
+Ken,Lucas,187,96
+Ken,Lucina,158,72
+Ken,Luigi,289,132
+Ken,Mario,350,167
+Ken,Marth,132,93
+Ken,Mega Man,183,104
+Ken,Meta Knight,111,65
+Ken,Mewtwo,127,77
+Ken,Mii Brawler,231,136
+Ken,Mii Gunner,54,30
+Ken,Mii Swordfighter,69,43
+Ken,Min Min,338,172
+Ken,Mr. Game & Watch,215,89
+Ken,Ness,305,150
+Ken,Olimar,81,50
+Ken,Pac-Man,190,80
+Ken,Palutena,380,193
+Ken,Peach,235,115
+Ken,Pichu,72,33
+Ken,Pikachu,152,66
+Ken,Piranha Plant,61,25
+Ken,Pit,104,61
+Ken,Pokemon Trainer,351,196
+Ken,Pyra & Mythra,411,238
+Ken,R.O.B.,676,342
+Ken,Richter,97,57
+Ken,Ridley,163,85
+Ken,Robin,147,79
+Ken,Rosalina,97,52
+Ken,Roy,428,206
+Ken,Ryu,151,79
+Ken,Samus,238,132
+Ken,Sephiroth,213,125
+Ken,Sheik,108,62
+Ken,Shulk,173,90
+Ken,Simon Belmont,47,21
+Ken,Snake,376,166
+Ken,Sonic,236,98
+Ken,Sora,213,103
+Ken,Steve,426,167
+Ken,Terry,272,147
+Ken,Toon Link,160,82
+Ken,Villager,66,27
+Ken,Wario,184,99
+Ken,Wii Fit Trainer,216,117
+Ken,Wolf,499,301
+Ken,Yoshi,340,174
+Ken,Young Link,238,136
+Ken,Zelda,234,130
+Ken,Zero Suit Samus,237,156
+King Dedede,King K. Rool,424,223
+King Dedede,Kirby,288,168
+King Dedede,Link,389,200
+King Dedede,Little Mac,370,188
+King Dedede,Lucario,116,84
+King Dedede,Lucas,383,199
+King Dedede,Lucina,288,173
+King Dedede,Luigi,560,261
+King Dedede,Mario,622,295
+King Dedede,Marth,149,96
+King Dedede,Mega Man,206,70
+King Dedede,Meta Knight,219,102
+King Dedede,Mewtwo,249,105
+King Dedede,Mii Brawler,336,144
+King Dedede,Mii Gunner,75,46
+King Dedede,Mii Swordfighter,130,68
+King Dedede,Min Min,392,159
+King Dedede,Mr. Game & Watch,505,241
+King Dedede,Ness,567,273
+King Dedede,Olimar,112,59
+King Dedede,Pac-Man,339,166
+King Dedede,Palutena,599,213
+King Dedede,Peach,249,131
+King Dedede,Pichu,148,70
+King Dedede,Pikachu,426,213
+King Dedede,Piranha Plant,152,84
+King Dedede,Pit,217,99
+King Dedede,Pokemon Trainer,647,324
+King Dedede,Pyra & Mythra,550,268
+King Dedede,R.O.B.,790,328
+King Dedede,Richter,123,47
+King Dedede,Ridley,366,205
+King Dedede,Robin,208,105
+King Dedede,Rosalina,85,45
+King Dedede,Roy,631,353
+King Dedede,Ryu,171,89
+King Dedede,Samus,345,169
+King Dedede,Sephiroth,427,176
+King Dedede,Sheik,184,90
+King Dedede,Shulk,231,119
+King Dedede,Simon Belmont,33,13
+King Dedede,Snake,763,323
+King Dedede,Sonic,356,178
+King Dedede,Sora,330,152
+King Dedede,Steve,758,281
+King Dedede,Terry,547,300
+King Dedede,Toon Link,301,135
+King Dedede,Villager,98,39
+King Dedede,Wario,336,153
+King Dedede,Wii Fit Trainer,375,154
+King Dedede,Wolf,613,308
+King Dedede,Yoshi,765,368
+King Dedede,Young Link,274,128
+King Dedede,Zelda,371,137
+King Dedede,Zero Suit Samus,347,190
+King K. Rool,Kirby,299,175
+King K. Rool,Link,306,147
+King K. Rool,Little Mac,406,219
+King K. Rool,Lucario,121,75
+King K. Rool,Lucas,319,152
+King K. Rool,Lucina,246,123
+King K. Rool,Luigi,384,146
+King K. Rool,Mario,449,182
+King K. Rool,Marth,151,100
+King K. Rool,Mega Man,221,103
+King K. Rool,Meta Knight,135,59
+King K. Rool,Mewtwo,201,101
+King K. Rool,Mii Brawler,329,150
+King K. Rool,Mii Gunner,64,33
+King K. Rool,Mii Swordfighter,97,45
+King K. Rool,Min Min,342,122
+King K. Rool,Mr. Game & Watch,541,242
+King K. Rool,Ness,626,275
+King K. Rool,Olimar,59,31
+King K. Rool,Pac-Man,385,160
+King K. Rool,Palutena,582,240
+King K. Rool,Peach,248,98
+King K. Rool,Pichu,120,49
+King K. Rool,Pikachu,316,157
+King K. Rool,Piranha Plant,208,101
+King K. Rool,Pit,146,46
+King K. Rool,Pokemon Trainer,523,260
+King K. Rool,Pyra & Mythra,546,289
+King K. Rool,R.O.B.,741,280
+King K. Rool,Richter,100,48
+King K. Rool,Ridley,346,172
+King K. Rool,Robin,232,92
+King K. Rool,Rosalina,124,69
+King K. Rool,Roy,655,307
+King K. Rool,Ryu,197,90
+King K. Rool,Samus,357,196
+King K. Rool,Sephiroth,290,141
+King K. Rool,Sheik,173,72
+King K. Rool,Shulk,270,124
+King K. Rool,Simon Belmont,50,21
+King K. Rool,Snake,800,298
+King K. Rool,Sonic,396,167
+King K. Rool,Sora,318,142
+King K. Rool,Steve,575,218
+King K. Rool,Terry,516,245
+King K. Rool,Toon Link,251,108
+King K. Rool,Villager,123,57
+King K. Rool,Wario,266,95
+King K. Rool,Wii Fit Trainer,365,142
+King K. Rool,Wolf,577,254
+King K. Rool,Yoshi,618,287
+King K. Rool,Young Link,289,118
+King K. Rool,Zelda,374,173
+King K. Rool,Zero Suit Samus,369,185
+Kirby,Link,194,85
+Kirby,Little Mac,376,191
+Kirby,Lucario,89,42
+Kirby,Lucas,288,130
+Kirby,Lucina,257,122
+Kirby,Luigi,435,151
+Kirby,Mario,464,197
+Kirby,Marth,148,71
+Kirby,Mega Man,146,62
+Kirby,Meta Knight,109,53
+Kirby,Mewtwo,122,44
+Kirby,Mii Brawler,337,153
+Kirby,Mii Gunner,84,30
+Kirby,Mii Swordfighter,67,32
+Kirby,Min Min,278,90
+Kirby,Mr. Game & Watch,410,152
+Kirby,Ness,466,210
+Kirby,Olimar,85,39
+Kirby,Pac-Man,328,126
+Kirby,Palutena,415,199
+Kirby,Peach,186,81
+Kirby,Pichu,131,39
+Kirby,Pikachu,339,128
+Kirby,Piranha Plant,185,74
+Kirby,Pit,165,73
+Kirby,Pokemon Trainer,407,161
+Kirby,Pyra & Mythra,487,217
+Kirby,R.O.B.,675,249
+Kirby,Richter,75,33
+Kirby,Ridley,277,115
+Kirby,Robin,126,41
+Kirby,Rosalina,99,44
+Kirby,Roy,465,213
+Kirby,Ryu,190,72
+Kirby,Samus,242,94
+Kirby,Sephiroth,217,70
+Kirby,Sheik,157,73
+Kirby,Shulk,154,51
+Kirby,Simon Belmont,30,17
+Kirby,Snake,481,156
+Kirby,Sonic,329,153
+Kirby,Sora,323,125
+Kirby,Steve,460,168
+Kirby,Terry,476,252
+Kirby,Toon Link,196,73
+Kirby,Villager,86,36
+Kirby,Wario,218,87
+Kirby,Wii Fit Trainer,236,113
+Kirby,Wolf,489,208
+Kirby,Yoshi,443,151
+Kirby,Young Link,193,74
+Kirby,Zelda,214,86
+Kirby,Zero Suit Samus,347,152
+Link,Little Mac,310,164
+Link,Lucario,97,38
+Link,Lucas,373,167
+Link,Lucina,322,167
+Link,Luigi,415,180
+Link,Mario,495,220
+Link,Marth,201,101
+Link,Mega Man,230,108
+Link,Meta Knight,176,97
+Link,Mewtwo,190,96
+Link,Mii Brawler,349,177
+Link,Mii Gunner,81,37
+Link,Mii Swordfighter,142,59
+Link,Min Min,459,183
+Link,Mr. Game & Watch,418,184
+Link,Ness,624,287
+Link,Olimar,137,68
+Link,Pac-Man,320,146
+Link,Palutena,593,256
+Link,Peach,261,137
+Link,Pichu,148,55
+Link,Pikachu,348,158
+Link,Piranha Plant,144,71
+Link,Pit,211,112
+Link,Pokemon Trainer,604,266
+Link,Pyra & Mythra,466,253
+Link,R.O.B.,745,302
+Link,Richter,62,26
+Link,Ridley,210,112
+Link,Robin,177,78
+Link,Rosalina,81,39
+Link,Roy,619,281
+Link,Ryu,165,85
+Link,Samus,293,111
+Link,Sephiroth,421,196
+Link,Sheik,271,112
+Link,Shulk,219,99
+Link,Simon Belmont,40,18
+Link,Snake,710,287
+Link,Sonic,361,165
+Link,Sora,262,143
+Link,Steve,634,263
+Link,Terry,344,177
+Link,Toon Link,327,158
+Link,Villager,133,48
+Link,Wario,232,112
+Link,Wii Fit Trainer,343,157
+Link,Wolf,788,345
+Link,Yoshi,661,321
+Link,Young Link,239,109
+Link,Zelda,286,123
+Link,Zero Suit Samus,379,167
+Little Mac,Lucario,98,64
+Little Mac,Lucas,375,163
+Little Mac,Lucina,311,165
+Little Mac,Luigi,611,235
+Little Mac,Mario,578,271
+Little Mac,Marth,171,84
+Little Mac,Mega Man,258,122
+Little Mac,Meta Knight,182,90
+Little Mac,Mewtwo,255,135
+Little Mac,Mii Brawler,354,202
+Little Mac,Mii Gunner,130,65
+Little Mac,Mii Swordfighter,161,106
+Little Mac,Min Min,381,127
+Little Mac,Mr. Game & Watch,606,274
+Little Mac,Ness,583,231
+Little Mac,Olimar,79,25
+Little Mac,Pac-Man,397,143
+Little Mac,Palutena,523,222
+Little Mac,Peach,254,99
+Little Mac,Pichu,108,56
+Little Mac,Pikachu,476,236
+Little Mac,Piranha Plant,193,116
+Little Mac,Pit,181,87
+Little Mac,Pokemon Trainer,657,320
+Little Mac,Pyra & Mythra,656,307
+Little Mac,R.O.B.,911,356
+Little Mac,Richter,147,72
+Little Mac,Ridley,390,173
+Little Mac,Robin,245,136
+Little Mac,Rosalina,153,82
+Little Mac,Roy,676,347
+Little Mac,Ryu,306,123
+Little Mac,Samus,338,195
+Little Mac,Sephiroth,306,163
+Little Mac,Sheik,197,91
+Little Mac,Shulk,262,116
+Little Mac,Simon Belmont,59,32
+Little Mac,Snake,751,286
+Little Mac,Sonic,382,168
+Little Mac,Sora,448,231
+Little Mac,Steve,765,296
+Little Mac,Terry,457,265
+Little Mac,Toon Link,327,152
+Little Mac,Villager,102,51
+Little Mac,Wario,244,106
+Little Mac,Wii Fit Trainer,433,200
+Little Mac,Wolf,662,300
+Little Mac,Yoshi,681,377
+Little Mac,Young Link,344,160
+Little Mac,Zelda,398,197
+Little Mac,Zero Suit Samus,354,181
+Lucario,Lucas,129,56
+Lucario,Lucina,130,70
+Lucario,Luigi,199,72
+Lucario,Mario,222,96
+Lucario,Marth,53,24
+Lucario,Mega Man,101,27
+Lucario,Meta Knight,58,32
+Lucario,Mewtwo,87,32
+Lucario,Mii Brawler,139,56
+Lucario,Mii Gunner,28,14
+Lucario,Mii Swordfighter,49,24
+Lucario,Min Min,141,55
+Lucario,Mr. Game & Watch,157,49
+Lucario,Ness,167,53
+Lucario,Olimar,52,17
+Lucario,Pac-Man,171,80
+Lucario,Palutena,175,54
+Lucario,Peach,111,43
+Lucario,Pichu,65,28
+Lucario,Pikachu,222,123
+Lucario,Piranha Plant,70,29
+Lucario,Pit,72,32
+Lucario,Pokemon Trainer,231,98
+Lucario,Pyra & Mythra,259,113
+Lucario,R.O.B.,372,120
+Lucario,Richter,79,42
+Lucario,Ridley,130,59
+Lucario,Robin,65,30
+Lucario,Rosalina,39,16
+Lucario,Roy,252,86
+Lucario,Ryu,52,14
+Lucario,Samus,121,53
+Lucario,Sephiroth,124,55
+Lucario,Sheik,65,28
+Lucario,Shulk,97,34
+Lucario,Simon Belmont,17,6
+Lucario,Snake,305,99
+Lucario,Sonic,156,71
+Lucario,Sora,231,115
+Lucario,Steve,188,55
+Lucario,Terry,130,59
+Lucario,Toon Link,105,51
+Lucario,Villager,62,26
+Lucario,Wario,96,31
+Lucario,Wii Fit Trainer,126,45
+Lucario,Wolf,234,91
+Lucario,Yoshi,262,99
+Lucario,Young Link,140,65
+Lucario,Zelda,162,73
+Lucario,Zero Suit Samus,178,83
+Lucas,Lucina,346,198
+Lucas,Luigi,523,244
+Lucas,Mario,652,358
+Lucas,Marth,171,87
+Lucas,Mega Man,353,187
+Lucas,Meta Knight,203,90
+Lucas,Mewtwo,235,110
+Lucas,Mii Brawler,396,183
+Lucas,Mii Gunner,70,38
+Lucas,Mii Swordfighter,100,51
+Lucas,Min Min,555,250
+Lucas,Mr. Game & Watch,503,234
+Lucas,Ness,778,395
+Lucas,Olimar,119,67
+Lucas,Pac-Man,370,149
+Lucas,Palutena,634,298
+Lucas,Peach,434,190
+Lucas,Pichu,96,63
+Lucas,Pikachu,487,285
+Lucas,Piranha Plant,191,119
+Lucas,Pit,300,163
+Lucas,Pokemon Trainer,575,272
+Lucas,Pyra & Mythra,625,340
+Lucas,R.O.B.,864,297
+Lucas,Richter,111,44
+Lucas,Ridley,309,179
+Lucas,Robin,184,78
+Lucas,Rosalina,108,57
+Lucas,Roy,705,357
+Lucas,Ryu,170,76
+Lucas,Samus,443,222
+Lucas,Sephiroth,499,247
+Lucas,Sheik,364,188
+Lucas,Shulk,229,107
+Lucas,Simon Belmont,31,16
+Lucas,Snake,1069,501
+Lucas,Sonic,373,227
+Lucas,Sora,483,245
+Lucas,Steve,821,336
+Lucas,Terry,519,274
+Lucas,Toon Link,355,172
+Lucas,Villager,124,67
+Lucas,Wario,318,159
+Lucas,Wii Fit Trainer,398,200
+Lucas,Wolf,835,417
+Lucas,Yoshi,766,365
+Lucas,Young Link,268,119
+Lucas,Zelda,455,215
+Lucas,Zero Suit Samus,420,210
+Lucina,Luigi,464,199
+Lucina,Mario,661,324
+Lucina,Marth,163,80
+Lucina,Mega Man,194,89
+Lucina,Meta Knight,164,68
+Lucina,Mewtwo,148,73
+Lucina,Mii Brawler,306,135
+Lucina,Mii Gunner,63,29
+Lucina,Mii Swordfighter,79,31
+Lucina,Min Min,339,122
+Lucina,Mr. Game & Watch,647,276
+Lucina,Ness,658,288
+Lucina,Olimar,237,106
+Lucina,Pac-Man,304,131
+Lucina,Palutena,634,268
+Lucina,Peach,272,102
+Lucina,Pichu,242,129
+Lucina,Pikachu,517,222
+Lucina,Piranha Plant,207,107
+Lucina,Pit,202,103
+Lucina,Pokemon Trainer,658,318
+Lucina,Pyra & Mythra,545,265
+Lucina,R.O.B.,798,302
+Lucina,Richter,92,47
+Lucina,Ridley,267,120
+Lucina,Robin,164,76
+Lucina,Rosalina,95,32
+Lucina,Roy,833,378
+Lucina,Ryu,238,102
+Lucina,Samus,294,153
+Lucina,Sephiroth,436,186
+Lucina,Sheik,225,88
+Lucina,Shulk,215,95
+Lucina,Simon Belmont,30,15
+Lucina,Snake,726,299
+Lucina,Sonic,304,138
+Lucina,Sora,263,116
+Lucina,Steve,595,251
+Lucina,Terry,428,193
+Lucina,Toon Link,325,132
+Lucina,Villager,112,35
+Lucina,Wario,303,129
+Lucina,Wii Fit Trainer,249,109
+Lucina,Wolf,836,362
+Lucina,Yoshi,597,270
+Lucina,Young Link,317,162
+Lucina,Zelda,329,133
+Lucina,Zero Suit Samus,396,176
+Luigi,Mario,914,506
+Luigi,Marth,327,199
+Luigi,Mega Man,391,189
+Luigi,Meta Knight,265,153
+Luigi,Mewtwo,272,148
+Luigi,Mii Brawler,568,348
+Luigi,Mii Gunner,158,61
+Luigi,Mii Swordfighter,125,73
+Luigi,Min Min,751,329
+Luigi,Mr. Game & Watch,1016,549
+Luigi,Ness,1050,509
+Luigi,Olimar,203,110
+Luigi,Pac-Man,677,293
+Luigi,Palutena,1163,511
+Luigi,Peach,481,258
+Luigi,Pichu,262,146
+Luigi,Pikachu,793,410
+Luigi,Piranha Plant,306,159
+Luigi,Pit,333,175
+Luigi,Pokemon Trainer,1160,597
+Luigi,Pyra & Mythra,936,525
+Luigi,R.O.B.,1645,764
+Luigi,Richter,206,80
+Luigi,Ridley,546,267
+Luigi,Robin,319,149
+Luigi,Rosalina,267,121
+Luigi,Roy,1193,692
+Luigi,Ryu,632,299
+Luigi,Samus,552,293
+Luigi,Sephiroth,673,297
+Luigi,Sheik,271,183
+Luigi,Shulk,470,229
+Luigi,Simon Belmont,112,57
+Luigi,Snake,1373,556
+Luigi,Sonic,685,324
+Luigi,Sora,512,309
+Luigi,Steve,1447,604
+Luigi,Terry,734,408
+Luigi,Toon Link,597,313
+Luigi,Villager,186,80
+Luigi,Wario,347,193
+Luigi,Wii Fit Trainer,557,256
+Luigi,Wolf,1217,593
+Luigi,Yoshi,1212,706
+Luigi,Young Link,440,236
+Luigi,Zelda,562,276
+Luigi,Zero Suit Samus,571,280
+Mario,Marth,278,134
+Mario,Mega Man,419,191
+Mario,Meta Knight,388,201
+Mario,Mewtwo,318,177
+Mario,Mii Brawler,564,290
+Mario,Mii Gunner,156,88
+Mario,Mii Swordfighter,161,95
+Mario,Min Min,766,368
+Mario,Mr. Game & Watch,814,361
+Mario,Ness,1141,587
+Mario,Olimar,257,130
+Mario,Pac-Man,668,295
+Mario,Palutena,1137,574
+Mario,Peach,728,313
+Mario,Pichu,295,176
+Mario,Pikachu,832,469
+Mario,Piranha Plant,349,202
+Mario,Pit,332,175
+Mario,Pokemon Trainer,1117,587
+Mario,Pyra & Mythra,1095,607
+Mario,R.O.B.,1618,737
+Mario,Richter,180,90
+Mario,Ridley,543,264
+Mario,Robin,351,206
+Mario,Rosalina,227,102
+Mario,Roy,1268,646
+Mario,Ryu,279,129
+Mario,Samus,586,294
+Mario,Sephiroth,477,247
+Mario,Sheik,332,188
+Mario,Shulk,467,231
+Mario,Simon Belmont,57,29
+Mario,Snake,1527,725
+Mario,Sonic,691,340
+Mario,Sora,492,269
+Mario,Steve,1325,669
+Mario,Terry,709,393
+Mario,Toon Link,599,318
+Mario,Villager,205,115
+Mario,Wario,530,261
+Mario,Wii Fit Trainer,649,320
+Mario,Wolf,1293,656
+Mario,Yoshi,925,464
+Mario,Young Link,553,307
+Mario,Zelda,541,289
+Mario,Zero Suit Samus,734,369
+Marth,Mega Man,83,37
+Marth,Meta Knight,138,63
+Marth,Mewtwo,90,40
+Marth,Mii Brawler,172,90
+Marth,Mii Gunner,29,12
+Marth,Mii Swordfighter,38,22
+Marth,Min Min,175,68
+Marth,Mr. Game & Watch,251,104
+Marth,Ness,336,155
+Marth,Olimar,48,24
+Marth,Pac-Man,218,105
+Marth,Palutena,289,107
+Marth,Peach,111,47
+Marth,Pichu,81,34
+Marth,Pikachu,176,73
+Marth,Piranha Plant,78,34
+Marth,Pit,87,38
+Marth,Pokemon Trainer,280,133
+Marth,Pyra & Mythra,254,124
+Marth,R.O.B.,355,97
+Marth,Richter,48,11
+Marth,Ridley,107,42
+Marth,Robin,96,36
+Marth,Rosalina,61,31
+Marth,Roy,486,229
+Marth,Ryu,132,47
+Marth,Samus,196,87
+Marth,Sephiroth,166,77
+Marth,Sheik,106,44
+Marth,Shulk,133,59
+Marth,Simon Belmont,20,8
+Marth,Snake,420,139
+Marth,Sonic,227,80
+Marth,Sora,160,79
+Marth,Steve,301,148
+Marth,Terry,240,92
+Marth,Toon Link,242,92
+Marth,Villager,52,26
+Marth,Wario,126,43
+Marth,Wii Fit Trainer,189,88
+Marth,Wolf,351,157
+Marth,Yoshi,347,148
+Marth,Young Link,148,64
+Marth,Zelda,177,75
+Marth,Zero Suit Samus,173,70
+Mega Man,Meta Knight,138,77
+Mega Man,Mewtwo,139,85
+Mega Man,Mii Brawler,225,106
+Mega Man,Mii Gunner,79,42
+Mega Man,Mii Swordfighter,135,71
+Mega Man,Min Min,339,174
+Mega Man,Mr. Game & Watch,475,267
+Mega Man,Ness,494,273
+Mega Man,Olimar,166,89
+Mega Man,Pac-Man,348,189
+Mega Man,Palutena,465,226
+Mega Man,Peach,370,134
+Mega Man,Pichu,119,67
+Mega Man,Pikachu,359,177
+Mega Man,Piranha Plant,131,75
+Mega Man,Pit,143,73
+Mega Man,Pokemon Trainer,410,239
+Mega Man,Pyra & Mythra,455,263
+Mega Man,R.O.B.,807,363
+Mega Man,Richter,119,59
+Mega Man,Ridley,229,144
+Mega Man,Robin,142,62
+Mega Man,Rosalina,62,38
+Mega Man,Roy,509,262
+Mega Man,Ryu,146,71
+Mega Man,Samus,207,88
+Mega Man,Sephiroth,216,115
+Mega Man,Sheik,181,93
+Mega Man,Shulk,170,94
+Mega Man,Simon Belmont,29,17
+Mega Man,Snake,778,389
+Mega Man,Sonic,411,200
+Mega Man,Sora,265,134
+Mega Man,Steve,645,280
+Mega Man,Terry,288,153
+Mega Man,Toon Link,300,138
+Mega Man,Villager,70,34
+Mega Man,Wario,226,91
+Mega Man,Wii Fit Trainer,255,132
+Mega Man,Wolf,766,353
+Mega Man,Yoshi,539,259
+Mega Man,Young Link,279,138
+Mega Man,Zelda,278,141
+Mega Man,Zero Suit Samus,395,185
+Meta Knight,Mewtwo,137,65
+Meta Knight,Mii Brawler,226,111
+Meta Knight,Mii Gunner,28,9
+Meta Knight,Mii Swordfighter,59,32
+Meta Knight,Min Min,372,188
+Meta Knight,Mr. Game & Watch,293,138
+Meta Knight,Ness,374,173
+Meta Knight,Olimar,96,39
+Meta Knight,Pac-Man,227,95
+Meta Knight,Palutena,337,171
+Meta Knight,Peach,139,69
+Meta Knight,Pichu,100,53
+Meta Knight,Pikachu,193,90
+Meta Knight,Piranha Plant,145,66
+Meta Knight,Pit,73,33
+Meta Knight,Pokemon Trainer,360,171
+Meta Knight,Pyra & Mythra,352,184
+Meta Knight,R.O.B.,611,275
+Meta Knight,Richter,56,23
+Meta Knight,Ridley,183,98
+Meta Knight,Robin,143,92
+Meta Knight,Rosalina,67,37
+Meta Knight,Roy,452,220
+Meta Knight,Ryu,114,50
+Meta Knight,Samus,204,125
+Meta Knight,Sephiroth,190,108
+Meta Knight,Sheik,170,87
+Meta Knight,Shulk,153,74
+Meta Knight,Simon Belmont,22,11
+Meta Knight,Snake,480,219
+Meta Knight,Sonic,220,124
+Meta Knight,Sora,268,137
+Meta Knight,Steve,448,189
+Meta Knight,Terry,193,93
+Meta Knight,Toon Link,197,68
+Meta Knight,Villager,87,40
+Meta Knight,Wario,134,57
+Meta Knight,Wii Fit Trainer,162,80
+Meta Knight,Wolf,483,217
+Meta Knight,Yoshi,312,149
+Meta Knight,Young Link,199,97
+Meta Knight,Zelda,154,75
+Meta Knight,Zero Suit Samus,198,101
+Mewtwo,Mii Brawler,206,98
+Mewtwo,Mii Gunner,83,42
+Mewtwo,Mii Swordfighter,72,44
+Mewtwo,Min Min,271,113
+Mewtwo,Mr. Game & Watch,288,121
+Mewtwo,Ness,388,184
+Mewtwo,Olimar,64,36
+Mewtwo,Pac-Man,186,74
+Mewtwo,Palutena,333,134
+Mewtwo,Peach,180,93
+Mewtwo,Pichu,78,35
+Mewtwo,Pikachu,264,122
+Mewtwo,Piranha Plant,76,41
+Mewtwo,Pit,98,48
+Mewtwo,Pokemon Trainer,270,123
+Mewtwo,Pyra & Mythra,445,221
+Mewtwo,R.O.B.,515,198
+Mewtwo,Richter,54,24
+Mewtwo,Ridley,127,68
+Mewtwo,Robin,114,64
+Mewtwo,Rosalina,91,36
+Mewtwo,Roy,394,190
+Mewtwo,Ryu,123,49
+Mewtwo,Samus,220,120
+Mewtwo,Sephiroth,186,91
+Mewtwo,Sheik,114,61
+Mewtwo,Shulk,159,94
+Mewtwo,Simon Belmont,12,8
+Mewtwo,Snake,550,207
+Mewtwo,Sonic,235,99
+Mewtwo,Sora,173,99
+Mewtwo,Steve,321,104
+Mewtwo,Terry,298,150
+Mewtwo,Toon Link,148,78
+Mewtwo,Villager,73,42
+Mewtwo,Wario,220,97
+Mewtwo,Wii Fit Trainer,260,114
+Mewtwo,Wolf,368,153
+Mewtwo,Yoshi,374,162
+Mewtwo,Young Link,241,92
+Mewtwo,Zelda,171,79
+Mewtwo,Zero Suit Samus,302,141
+Mii Brawler,Mii Gunner,104,52
+Mii Brawler,Mii Swordfighter,128,61
+Mii Brawler,Min Min,542,283
+Mii Brawler,Mr. Game & Watch,710,335
+Mii Brawler,Ness,594,251
+Mii Brawler,Olimar,105,46
+Mii Brawler,Pac-Man,472,235
+Mii Brawler,Palutena,553,240
+Mii Brawler,Peach,320,142
+Mii Brawler,Pichu,119,84
+Mii Brawler,Pikachu,431,197
+Mii Brawler,Piranha Plant,242,133
+Mii Brawler,Pit,226,121
+Mii Brawler,Pokemon Trainer,568,251
+Mii Brawler,Pyra & Mythra,550,293
+Mii Brawler,R.O.B.,1197,550
+Mii Brawler,Richter,159,70
+Mii Brawler,Ridley,340,168
+Mii Brawler,Robin,261,120
+Mii Brawler,Rosalina,101,60
+Mii Brawler,Roy,601,308
+Mii Brawler,Ryu,222,111
+Mii Brawler,Samus,393,201
+Mii Brawler,Sephiroth,350,194
+Mii Brawler,Sheik,223,116
+Mii Brawler,Shulk,283,150
+Mii Brawler,Simon Belmont,30,13
+Mii Brawler,Snake,851,401
+Mii Brawler,Sonic,365,160
+Mii Brawler,Sora,445,239
+Mii Brawler,Steve,882,370
+Mii Brawler,Terry,378,182
+Mii Brawler,Toon Link,355,167
+Mii Brawler,Villager,130,58
+Mii Brawler,Wario,260,126
+Mii Brawler,Wii Fit Trainer,418,222
+Mii Brawler,Wolf,841,365
+Mii Brawler,Yoshi,758,370
+Mii Brawler,Young Link,234,122
+Mii Brawler,Zelda,384,174
+Mii Brawler,Zero Suit Samus,427,228
+Mii Gunner,Mii Swordfighter,55,27
+Mii Gunner,Min Min,163,84
+Mii Gunner,Mr. Game & Watch,147,80
+Mii Gunner,Ness,136,85
+Mii Gunner,Olimar,24,13
+Mii Gunner,Pac-Man,76,38
+Mii Gunner,Palutena,264,110
+Mii Gunner,Peach,80,42
+Mii Gunner,Pichu,26,10
+Mii Gunner,Pikachu,98,43
+Mii Gunner,Piranha Plant,34,23
+Mii Gunner,Pit,65,35
+Mii Gunner,Pokemon Trainer,113,49
+Mii Gunner,Pyra & Mythra,133,74
+Mii Gunner,R.O.B.,248,116
+Mii Gunner,Richter,30,14
+Mii Gunner,Ridley,59,27
+Mii Gunner,Robin,82,31
+Mii Gunner,Rosalina,26,17
+Mii Gunner,Roy,126,71
+Mii Gunner,Ryu,96,42
+Mii Gunner,Samus,93,43
+Mii Gunner,Sephiroth,88,44
+Mii Gunner,Sheik,47,25
+Mii Gunner,Shulk,55,22
+Mii Gunner,Simon Belmont,14,9
+Mii Gunner,Snake,287,118
+Mii Gunner,Sonic,109,46
+Mii Gunner,Sora,89,47
+Mii Gunner,Steve,202,67
+Mii Gunner,Terry,157,90
+Mii Gunner,Toon Link,88,48
+Mii Gunner,Villager,35,17
+Mii Gunner,Wario,70,30
+Mii Gunner,Wii Fit Trainer,81,31
+Mii Gunner,Wolf,160,66
+Mii Gunner,Yoshi,166,83
+Mii Gunner,Young Link,94,48
+Mii Gunner,Zelda,79,40
+Mii Gunner,Zero Suit Samus,116,61
+Mii Swordfighter,Min Min,189,88
+Mii Swordfighter,Mr. Game & Watch,198,90
+Mii Swordfighter,Ness,225,112
+Mii Swordfighter,Olimar,56,31
+Mii Swordfighter,Pac-Man,134,80
+Mii Swordfighter,Palutena,247,99
+Mii Swordfighter,Peach,99,46
+Mii Swordfighter,Pichu,37,12
+Mii Swordfighter,Pikachu,189,95
+Mii Swordfighter,Piranha Plant,115,62
+Mii Swordfighter,Pit,60,21
+Mii Swordfighter,Pokemon Trainer,251,100
+Mii Swordfighter,Pyra & Mythra,168,85
+Mii Swordfighter,R.O.B.,259,94
+Mii Swordfighter,Richter,35,14
+Mii Swordfighter,Ridley,91,44
+Mii Swordfighter,Robin,79,37
+Mii Swordfighter,Rosalina,26,19
+Mii Swordfighter,Roy,234,110
+Mii Swordfighter,Ryu,50,24
+Mii Swordfighter,Samus,107,58
+Mii Swordfighter,Sephiroth,113,51
+Mii Swordfighter,Sheik,52,19
+Mii Swordfighter,Shulk,79,29
+Mii Swordfighter,Simon Belmont,12,10
+Mii Swordfighter,Snake,343,135
+Mii Swordfighter,Sonic,144,61
+Mii Swordfighter,Sora,170,86
+Mii Swordfighter,Steve,329,160
+Mii Swordfighter,Terry,158,78
+Mii Swordfighter,Toon Link,102,52
+Mii Swordfighter,Villager,73,36
+Mii Swordfighter,Wario,73,35
+Mii Swordfighter,Wii Fit Trainer,142,65
+Mii Swordfighter,Wolf,290,118
+Mii Swordfighter,Yoshi,307,147
+Mii Swordfighter,Young Link,113,45
+Mii Swordfighter,Zelda,131,60
+Mii Swordfighter,Zero Suit Samus,154,87
+Min Min,Mr. Game & Watch,761,381
+Min Min,Ness,709,404
+Min Min,Olimar,114,62
+Min Min,Pac-Man,513,264
+Min Min,Palutena,808,422
+Min Min,Peach,431,226
+Min Min,Pichu,196,111
+Min Min,Pikachu,464,238
+Min Min,Piranha Plant,238,154
+Min Min,Pit,319,185
+Min Min,Pokemon Trainer,753,434
+Min Min,Pyra & Mythra,959,577
+Min Min,R.O.B.,1478,617
+Min Min,Richter,169,78
+Min Min,Ridley,391,205
+Min Min,Robin,306,186
+Min Min,Rosalina,232,120
+Min Min,Roy,996,534
+Min Min,Ryu,274,160
+Min Min,Samus,538,321
+Min Min,Sephiroth,581,367
+Min Min,Sheik,326,161
+Min Min,Shulk,362,191
+Min Min,Simon Belmont,51,31
+Min Min,Snake,1362,708
+Min Min,Sonic,653,344
+Min Min,Sora,583,334
+Min Min,Steve,1041,556
+Min Min,Terry,734,419
+Min Min,Toon Link,396,211
+Min Min,Villager,136,89
+Min Min,Wario,408,206
+Min Min,Wii Fit Trainer,545,248
+Min Min,Wolf,1218,659
+Min Min,Yoshi,834,407
+Min Min,Young Link,428,217
+Min Min,Zelda,446,250
+Min Min,Zero Suit Samus,608,292
+Mr. Game & Watch,Ness,797,462
+Mr. Game & Watch,Olimar,336,171
+Mr. Game & Watch,Pac-Man,619,301
+Mr. Game & Watch,Palutena,1245,631
+Mr. Game & Watch,Peach,392,196
+Mr. Game & Watch,Pichu,281,170
+Mr. Game & Watch,Pikachu,637,367
+Mr. Game & Watch,Piranha Plant,328,159
+Mr. Game & Watch,Pit,304,166
+Mr. Game & Watch,Pokemon Trainer,854,420
+Mr. Game & Watch,Pyra & Mythra,1347,689
+Mr. Game & Watch,R.O.B.,1576,720
+Mr. Game & Watch,Richter,182,79
+Mr. Game & Watch,Ridley,460,223
+Mr. Game & Watch,Robin,405,204
+Mr. Game & Watch,Rosalina,262,128
+Mr. Game & Watch,Roy,1065,582
+Mr. Game & Watch,Ryu,494,232
+Mr. Game & Watch,Samus,561,291
+Mr. Game & Watch,Sephiroth,650,366
+Mr. Game & Watch,Sheik,357,204
+Mr. Game & Watch,Shulk,338,149
+Mr. Game & Watch,Simon Belmont,76,48
+Mr. Game & Watch,Snake,1651,843
+Mr. Game & Watch,Sonic,831,419
+Mr. Game & Watch,Sora,548,275
+Mr. Game & Watch,Steve,1339,574
+Mr. Game & Watch,Terry,550,350
+Mr. Game & Watch,Toon Link,498,240
+Mr. Game & Watch,Villager,176,90
+Mr. Game & Watch,Wario,565,306
+Mr. Game & Watch,Wii Fit Trainer,654,358
+Mr. Game & Watch,Wolf,1215,639
+Mr. Game & Watch,Yoshi,1117,608
+Mr. Game & Watch,Young Link,543,294
+Mr. Game & Watch,Zelda,573,246
+Mr. Game & Watch,Zero Suit Samus,725,331
+Ness,Olimar,272,170
+Ness,Pac-Man,694,310
+Ness,Palutena,1094,440
+Ness,Peach,579,253
+Ness,Pichu,172,101
+Ness,Pikachu,700,412
+Ness,Piranha Plant,269,147
+Ness,Pit,406,205
+Ness,Pokemon Trainer,1073,592
+Ness,Pyra & Mythra,1085,563
+Ness,R.O.B.,1546,650
+Ness,Richter,177,83
+Ness,Ridley,482,261
+Ness,Robin,396,214
+Ness,Rosalina,238,106
+Ness,Roy,1169,622
+Ness,Ryu,382,187
+Ness,Samus,483,260
+Ness,Sephiroth,715,382
+Ness,Sheik,346,196
+Ness,Shulk,385,178
+Ness,Simon Belmont,90,51
+Ness,Snake,1454,713
+Ness,Sonic,581,268
+Ness,Sora,552,284
+Ness,Steve,1400,664
+Ness,Terry,883,473
+Ness,Toon Link,520,275
+Ness,Villager,244,140
+Ness,Wario,521,257
+Ness,Wii Fit Trainer,610,309
+Ness,Wolf,1414,771
+Ness,Yoshi,1164,597
+Ness,Young Link,528,290
+Ness,Zelda,566,295
+Ness,Zero Suit Samus,630,304
+Olimar,Pac-Man,132,75
+Olimar,Palutena,444,227
+Olimar,Peach,186,84
+Olimar,Pichu,120,81
+Olimar,Pikachu,242,140
+Olimar,Piranha Plant,44,31
+Olimar,Pit,69,36
+Olimar,Pokemon Trainer,251,128
+Olimar,Pyra & Mythra,256,122
+Olimar,R.O.B.,340,155
+Olimar,Richter,82,56
+Olimar,Ridley,164,86
+Olimar,Robin,102,47
+Olimar,Rosalina,98,54
+Olimar,Roy,341,166
+Olimar,Ryu,63,27
+Olimar,Samus,145,72
+Olimar,Sephiroth,172,82
+Olimar,Sheik,99,54
+Olimar,Shulk,169,77
+Olimar,Simon Belmont,11,9
+Olimar,Snake,372,189
+Olimar,Sonic,223,139
+Olimar,Sora,132,57
+Olimar,Steve,307,137
+Olimar,Terry,161,70
+Olimar,Toon Link,146,68
+Olimar,Villager,47,39
+Olimar,Wario,149,73
+Olimar,Wii Fit Trainer,103,56
+Olimar,Wolf,415,211
+Olimar,Yoshi,200,113
+Olimar,Young Link,144,85
+Olimar,Zelda,113,50
+Olimar,Zero Suit Samus,254,145
+Pac-Man,Palutena,761,349
+Pac-Man,Peach,274,153
+Pac-Man,Pichu,111,66
+Pac-Man,Pikachu,390,248
+Pac-Man,Piranha Plant,235,131
+Pac-Man,Pit,170,107
+Pac-Man,Pokemon Trainer,657,376
+Pac-Man,Pyra & Mythra,644,352
+Pac-Man,R.O.B.,982,450
+Pac-Man,Richter,197,90
+Pac-Man,Ridley,404,236
+Pac-Man,Robin,173,82
+Pac-Man,Rosalina,159,87
+Pac-Man,Roy,849,434
+Pac-Man,Ryu,259,144
+Pac-Man,Samus,312,134
+Pac-Man,Sephiroth,357,189
+Pac-Man,Sheik,186,105
+Pac-Man,Shulk,284,163
+Pac-Man,Simon Belmont,72,30
+Pac-Man,Snake,1012,406
+Pac-Man,Sonic,440,243
+Pac-Man,Sora,391,229
+Pac-Man,Steve,812,372
+Pac-Man,Terry,534,298
+Pac-Man,Toon Link,371,210
+Pac-Man,Villager,126,65
+Pac-Man,Wario,324,158
+Pac-Man,Wii Fit Trainer,465,211
+Pac-Man,Wolf,797,409
+Pac-Man,Yoshi,815,462
+Pac-Man,Young Link,354,211
+Pac-Man,Zelda,322,129
+Pac-Man,Zero Suit Samus,544,296
+Palutena,Peach,570,297
+Palutena,Pichu,259,149
+Palutena,Pikachu,781,426
+Palutena,Piranha Plant,320,210
+Palutena,Pit,355,196
+Palutena,Pokemon Trainer,1188,597
+Palutena,Pyra & Mythra,1189,641
+Palutena,R.O.B.,1813,926
+Palutena,Richter,209,129
+Palutena,Ridley,624,335
+Palutena,Robin,354,183
+Palutena,Rosalina,176,100
+Palutena,Roy,1612,851
+Palutena,Ryu,369,192
+Palutena,Samus,715,367
+Palutena,Sephiroth,875,478
+Palutena,Sheik,439,199
+Palutena,Shulk,472,239
+Palutena,Simon Belmont,115,61
+Palutena,Snake,1952,962
+Palutena,Sonic,754,378
+Palutena,Sora,654,361
+Palutena,Steve,1595,731
+Palutena,Terry,957,558
+Palutena,Toon Link,550,276
+Palutena,Villager,198,118
+Palutena,Wario,679,346
+Palutena,Wii Fit Trainer,484,242
+Palutena,Wolf,1376,689
+Palutena,Yoshi,1253,683
+Palutena,Young Link,641,348
+Palutena,Zelda,569,311
+Palutena,Zero Suit Samus,748,365
+Peach,Pichu,123,77
+Peach,Pikachu,455,283
+Peach,Piranha Plant,117,66
+Peach,Pit,151,68
+Peach,Pokemon Trainer,560,272
+Peach,Pyra & Mythra,622,357
+Peach,R.O.B.,961,504
+Peach,Richter,94,50
+Peach,Ridley,182,72
+Peach,Robin,184,92
+Peach,Rosalina,155,87
+Peach,Roy,694,385
+Peach,Ryu,247,159
+Peach,Samus,250,118
+Peach,Sephiroth,378,209
+Peach,Sheik,223,119
+Peach,Shulk,216,108
+Peach,Simon Belmont,41,17
+Peach,Snake,990,547
+Peach,Sonic,390,208
+Peach,Sora,295,137
+Peach,Steve,866,427
+Peach,Terry,433,243
+Peach,Toon Link,253,126
+Peach,Villager,183,96
+Peach,Wario,295,163
+Peach,Wii Fit Trainer,283,127
+Peach,Wolf,703,374
+Peach,Yoshi,495,267
+Peach,Young Link,290,151
+Peach,Zelda,324,168
+Peach,Zero Suit Samus,451,245
+Pichu,Pikachu,260,131
+Pichu,Piranha Plant,67,42
+Pichu,Pit,61,30
+Pichu,Pokemon Trainer,350,166
+Pichu,Pyra & Mythra,256,134
+Pichu,R.O.B.,420,186
+Pichu,Richter,70,28
+Pichu,Ridley,93,56
+Pichu,Robin,73,28
+Pichu,Rosalina,103,45
+Pichu,Roy,354,153
+Pichu,Ryu,95,39
+Pichu,Samus,118,53
+Pichu,Sephiroth,142,84
+Pichu,Sheik,162,81
+Pichu,Shulk,111,59
+Pichu,Simon Belmont,18,10
+Pichu,Snake,345,123
+Pichu,Sonic,211,101
+Pichu,Sora,119,60
+Pichu,Steve,281,100
+Pichu,Terry,179,87
+Pichu,Toon Link,92,34
+Pichu,Villager,31,18
+Pichu,Wario,126,46
+Pichu,Wii Fit Trainer,142,62
+Pichu,Wolf,428,223
+Pichu,Yoshi,292,128
+Pichu,Young Link,166,83
+Pichu,Zelda,141,51
+Pichu,Zero Suit Samus,167,82
+Pikachu,Piranha Plant,306,155
+Pikachu,Pit,173,80
+Pikachu,Pokemon Trainer,768,373
+Pikachu,Pyra & Mythra,894,481
+Pikachu,R.O.B.,1003,410
+Pikachu,Richter,91,34
+Pikachu,Ridley,312,174
+Pikachu,Robin,240,120
+Pikachu,Rosalina,177,88
+Pikachu,Roy,874,463
+Pikachu,Ryu,286,141
+Pikachu,Samus,391,194
+Pikachu,Sephiroth,466,228
+Pikachu,Sheik,269,143
+Pikachu,Shulk,292,130
+Pikachu,Simon Belmont,50,19
+Pikachu,Snake,1059,447
+Pikachu,Sonic,502,249
+Pikachu,Sora,477,260
+Pikachu,Steve,872,365
+Pikachu,Terry,586,251
+Pikachu,Toon Link,321,145
+Pikachu,Villager,112,41
+Pikachu,Wario,378,183
+Pikachu,Wii Fit Trainer,342,165
+Pikachu,Wolf,916,486
+Pikachu,Yoshi,815,368
+Pikachu,Young Link,404,203
+Pikachu,Zelda,330,164
+Pikachu,Zero Suit Samus,467,235
+Piranha Plant,Pit,96,42
+Piranha Plant,Pokemon Trainer,322,146
+Piranha Plant,Pyra & Mythra,347,191
+Piranha Plant,R.O.B.,434,138
+Piranha Plant,Richter,70,34
+Piranha Plant,Ridley,180,75
+Piranha Plant,Robin,150,58
+Piranha Plant,Rosalina,43,19
+Piranha Plant,Roy,380,180
+Piranha Plant,Ryu,110,48
+Piranha Plant,Samus,170,78
+Piranha Plant,Sephiroth,187,92
+Piranha Plant,Sheik,124,62
+Piranha Plant,Shulk,115,50
+Piranha Plant,Simon Belmont,22,10
+Piranha Plant,Snake,246,84
+Piranha Plant,Sonic,178,72
+Piranha Plant,Sora,228,124
+Piranha Plant,Steve,383,126
+Piranha Plant,Terry,311,129
+Piranha Plant,Toon Link,116,52
+Piranha Plant,Villager,88,30
+Piranha Plant,Wario,198,80
+Piranha Plant,Wii Fit Trainer,169,52
+Piranha Plant,Wolf,290,127
+Piranha Plant,Yoshi,390,169
+Piranha Plant,Young Link,145,61
+Piranha Plant,Zelda,185,74
+Piranha Plant,Zero Suit Samus,202,100
+Pit,Pokemon Trainer,411,190
+Pit,Pyra & Mythra,375,212
+Pit,R.O.B.,506,195
+Pit,Richter,82,40
+Pit,Ridley,238,98
+Pit,Robin,156,77
+Pit,Rosalina,57,33
+Pit,Roy,436,221
+Pit,Ryu,173,75
+Pit,Samus,257,140
+Pit,Sephiroth,216,98
+Pit,Sheik,96,35
+Pit,Shulk,170,82
+Pit,Simon Belmont,39,22
+Pit,Snake,199,66
+Pit,Sonic,132,60
+Pit,Sora,143,69
+Pit,Steve,288,111
+Pit,Terry,257,115
+Pit,Toon Link,112,60
+Pit,Villager,67,28
+Pit,Wario,207,108
+Pit,Wii Fit Trainer,256,126
+Pit,Wolf,397,179
+Pit,Yoshi,330,150
+Pit,Young Link,184,100
+Pit,Zelda,161,74
+Pit,Zero Suit Samus,241,99
+Pokemon Trainer,Pyra & Mythra,1097,576
+Pokemon Trainer,R.O.B.,1594,681
+Pokemon Trainer,Richter,203,91
+Pokemon Trainer,Ridley,525,269
+Pokemon Trainer,Robin,355,172
+Pokemon Trainer,Rosalina,203,120
+Pokemon Trainer,Roy,1518,718
+Pokemon Trainer,Ryu,346,154
+Pokemon Trainer,Samus,502,238
+Pokemon Trainer,Sephiroth,638,365
+Pokemon Trainer,Sheik,313,141
+Pokemon Trainer,Shulk,493,240
+Pokemon Trainer,Simon Belmont,85,47
+Pokemon Trainer,Snake,1548,722
+Pokemon Trainer,Sonic,641,310
+Pokemon Trainer,Sora,725,370
+Pokemon Trainer,Steve,1600,696
+Pokemon Trainer,Terry,859,423
+Pokemon Trainer,Toon Link,482,211
+Pokemon Trainer,Villager,212,92
+Pokemon Trainer,Wario,500,252
+Pokemon Trainer,Wii Fit Trainer,537,265
+Pokemon Trainer,Wolf,1408,706
+Pokemon Trainer,Yoshi,1345,675
+Pokemon Trainer,Young Link,521,245
+Pokemon Trainer,Zelda,633,293
+Pokemon Trainer,Zero Suit Samus,588,285
+Pyra & Mythra,R.O.B.,1689,721
+Pyra & Mythra,Richter,235,102
+Pyra & Mythra,Ridley,546,223
+Pyra & Mythra,Robin,417,211
+Pyra & Mythra,Rosalina,238,122
+Pyra & Mythra,Roy,1520,727
+Pyra & Mythra,Ryu,402,170
+Pyra & Mythra,Samus,756,391
+Pyra & Mythra,Sephiroth,701,333
+Pyra & Mythra,Sheik,420,198
+Pyra & Mythra,Shulk,493,220
+Pyra & Mythra,Simon Belmont,113,72
+Pyra & Mythra,Snake,1675,639
+Pyra & Mythra,Sonic,980,461
+Pyra & Mythra,Sora,755,395
+Pyra & Mythra,Steve,1550,739
+Pyra & Mythra,Terry,858,428
+Pyra & Mythra,Toon Link,456,231
+Pyra & Mythra,Villager,242,135
+Pyra & Mythra,Wario,552,262
+Pyra & Mythra,Wii Fit Trainer,710,347
+Pyra & Mythra,Wolf,1476,651
+Pyra & Mythra,Yoshi,1325,623
+Pyra & Mythra,Young Link,735,404
+Pyra & Mythra,Zelda,489,236
+Pyra & Mythra,Zero Suit Samus,743,368
+R.O.B.,Richter,310,187
+R.O.B.,Ridley,626,330
+R.O.B.,Robin,560,357
+R.O.B.,Rosalina,338,209
+R.O.B.,Roy,2255,1212
+R.O.B.,Ryu,316,173
+R.O.B.,Samus,1045,632
+R.O.B.,Sephiroth,1074,639
+R.O.B.,Sheik,654,332
+R.O.B.,Shulk,865,472
+R.O.B.,Simon Belmont,131,55
+R.O.B.,Snake,2723,1424
+R.O.B.,Sonic,1163,673
+R.O.B.,Sora,1148,673
+R.O.B.,Steve,2849,1425
+R.O.B.,Terry,1312,729
+R.O.B.,Toon Link,780,384
+R.O.B.,Villager,350,206
+R.O.B.,Wario,896,436
+R.O.B.,Wii Fit Trainer,927,463
+R.O.B.,Wolf,2050,1188
+R.O.B.,Yoshi,1869,1028
+R.O.B.,Young Link,722,390
+R.O.B.,Zelda,1117,634
+R.O.B.,Zero Suit Samus,1068,588
+Richter,Ridley,127,60
+Richter,Robin,49,23
+Richter,Rosalina,57,27
+Richter,Roy,256,137
+Richter,Ryu,74,48
+Richter,Samus,103,44
+Richter,Sephiroth,102,58
+Richter,Sheik,51,31
+Richter,Shulk,82,29
+Richter,Simon Belmont,10,6
+Richter,Snake,281,131
+Richter,Sonic,154,75
+Richter,Sora,108,49
+Richter,Steve,257,133
+Richter,Terry,130,77
+Richter,Toon Link,85,43
+Richter,Villager,52,24
+Richter,Wario,250,127
+Richter,Wii Fit Trainer,155,69
+Richter,Wolf,264,117
+Richter,Yoshi,186,92
+Richter,Young Link,100,67
+Richter,Zelda,130,67
+Richter,Zero Suit Samus,130,58
+Ridley,Robin,239,122
+Ridley,Rosalina,96,40
+Ridley,Roy,585,321
+Ridley,Ryu,202,94
+Ridley,Samus,314,152
+Ridley,Sephiroth,319,157
+Ridley,Sheik,149,63
+Ridley,Shulk,196,105
+Ridley,Simon Belmont,71,37
+Ridley,Snake,633,271
+Ridley,Sonic,263,134
+Ridley,Sora,382,193
+Ridley,Steve,537,218
+Ridley,Terry,455,253
+Ridley,Toon Link,271,113
+Ridley,Villager,115,58
+Ridley,Wario,337,181
+Ridley,Wii Fit Trainer,416,189
+Ridley,Wolf,638,331
+Ridley,Yoshi,579,302
+Ridley,Young Link,332,148
+Ridley,Zelda,340,153
+Ridley,Zero Suit Samus,400,219
+Robin,Rosalina,83,36
+Robin,Roy,546,285
+Robin,Ryu,104,46
+Robin,Samus,209,112
+Robin,Sephiroth,237,134
+Robin,Sheik,152,74
+Robin,Shulk,209,104
+Robin,Simon Belmont,19,9
+Robin,Snake,566,216
+Robin,Sonic,183,75
+Robin,Sora,237,136
+Robin,Steve,380,176
+Robin,Terry,281,128
+Robin,Toon Link,176,89
+Robin,Villager,107,49
+Robin,Wario,163,74
+Robin,Wii Fit Trainer,199,106
+Robin,Wolf,508,238
+Robin,Yoshi,485,195
+Robin,Young Link,221,110
+Robin,Zelda,191,87
+Robin,Zero Suit Samus,206,104
+Rosalina,Roy,312,124
+Rosalina,Ryu,70,30
+Rosalina,Samus,99,50
+Rosalina,Sephiroth,96,41
+Rosalina,Sheik,68,40
+Rosalina,Shulk,72,31
+Rosalina,Simon Belmont,23,9
+Rosalina,Snake,253,118
+Rosalina,Sonic,208,106
+Rosalina,Sora,104,43
+Rosalina,Steve,245,76
+Rosalina,Terry,177,82
+Rosalina,Toon Link,100,43
+Rosalina,Villager,30,16
+Rosalina,Wario,106,48
+Rosalina,Wii Fit Trainer,91,42
+Rosalina,Wolf,263,120
+Rosalina,Yoshi,272,94
+Rosalina,Young Link,110,46
+Rosalina,Zelda,106,35
+Rosalina,Zero Suit Samus,187,77
+Roy,Ryu,519,224
+Roy,Samus,827,451
+Roy,Sephiroth,774,390
+Roy,Sheik,448,234
+Roy,Shulk,540,256
+Roy,Simon Belmont,115,55
+Roy,Snake,1764,634
+Roy,Sonic,1050,469
+Roy,Sora,727,413
+Roy,Steve,1224,529
+Roy,Terry,826,411
+Roy,Toon Link,552,278
+Roy,Villager,247,121
+Roy,Wario,809,380
+Roy,Wii Fit Trainer,721,348
+Roy,Wolf,1710,824
+Roy,Yoshi,1297,667
+Roy,Young Link,627,323
+Roy,Zelda,683,327
+Roy,Zero Suit Samus,875,462
+Ryu,Samus,191,100
+Ryu,Sephiroth,181,93
+Ryu,Sheik,109,63
+Ryu,Shulk,126,58
+Ryu,Simon Belmont,24,18
+Ryu,Snake,686,349
+Ryu,Sonic,284,136
+Ryu,Sora,199,119
+Ryu,Steve,411,168
+Ryu,Terry,305,167
+Ryu,Toon Link,172,95
+Ryu,Villager,83,39
+Ryu,Wario,162,98
+Ryu,Wii Fit Trainer,227,117
+Ryu,Wolf,339,169
+Ryu,Yoshi,475,279
+Ryu,Young Link,177,107
+Ryu,Zelda,195,93
+Ryu,Zero Suit Samus,259,161
+Samus,Sephiroth,425,223
+Samus,Sheik,241,104
+Samus,Shulk,240,126
+Samus,Simon Belmont,29,18
+Samus,Snake,946,413
+Samus,Sonic,410,224
+Samus,Sora,356,206
+Samus,Steve,714,291
+Samus,Terry,516,274
+Samus,Toon Link,285,129
+Samus,Villager,110,59
+Samus,Wario,290,145
+Samus,Wii Fit Trainer,274,109
+Samus,Wolf,674,333
+Samus,Yoshi,648,344
+Samus,Young Link,258,138
+Samus,Zelda,333,163
+Samus,Zero Suit Samus,526,229
+Sephiroth,Sheik,293,140
+Sephiroth,Shulk,294,121
+Sephiroth,Simon Belmont,39,18
+Sephiroth,Snake,966,429
+Sephiroth,Sonic,426,190
+Sephiroth,Sora,485,268
+Sephiroth,Steve,926,419
+Sephiroth,Terry,403,202
+Sephiroth,Toon Link,375,194
+Sephiroth,Villager,103,55
+Sephiroth,Wario,314,143
+Sephiroth,Wii Fit Trainer,294,129
+Sephiroth,Wolf,682,309
+Sephiroth,Yoshi,774,365
+Sephiroth,Young Link,271,113
+Sephiroth,Zelda,423,205
+Sephiroth,Zero Suit Samus,439,224
+Sheik,Shulk,188,80
+Sheik,Simon Belmont,13,8
+Sheik,Snake,467,188
+Sheik,Sonic,311,171
+Sheik,Sora,213,130
+Sheik,Steve,409,163
+Sheik,Terry,202,97
+Sheik,Toon Link,213,112
+Sheik,Villager,41,22
+Sheik,Wario,195,97
+Sheik,Wii Fit Trainer,145,59
+Sheik,Wolf,504,227
+Sheik,Yoshi,319,165
+Sheik,Young Link,176,72
+Sheik,Zelda,222,112
+Sheik,Zero Suit Samus,269,135
+Shulk,Simon Belmont,33,21
+Shulk,Snake,710,285
+Shulk,Sonic,296,160
+Shulk,Sora,296,158
+Shulk,Steve,519,233
+Shulk,Terry,334,198
+Shulk,Toon Link,217,118
+Shulk,Villager,62,43
+Shulk,Wario,268,135
+Shulk,Wii Fit Trainer,253,135
+Shulk,Wolf,539,296
+Shulk,Yoshi,542,281
+Shulk,Young Link,219,132
+Shulk,Zelda,242,123
+Shulk,Zero Suit Samus,279,149
+Simon Belmont,Snake,139,51
+Simon Belmont,Sonic,27,10
+Simon Belmont,Sora,50,23
+Simon Belmont,Steve,101,54
+Simon Belmont,Terry,47,26
+Simon Belmont,Toon Link,41,23
+Simon Belmont,Villager,31,10
+Simon Belmont,Wario,39,20
+Simon Belmont,Wii Fit Trainer,59,33
+Simon Belmont,Wolf,107,55
+Simon Belmont,Yoshi,58,27
+Simon Belmont,Young Link,110,61
+Simon Belmont,Zelda,47,21
+Simon Belmont,Zero Suit Samus,58,28
+Snake,Sonic,1206,655
+Snake,Sora,925,596
+Snake,Steve,1787,973
+Snake,Terry,1011,640
+Snake,Toon Link,756,355
+Snake,Villager,310,201
+Snake,Wario,688,360
+Snake,Wii Fit Trainer,941,495
+Snake,Wolf,2037,1200
+Snake,Yoshi,1825,969
+Snake,Young Link,864,513
+Snake,Zelda,811,445
+Snake,Zero Suit Samus,1040,546
+Sonic,Sora,343,173
+Sonic,Steve,838,331
+Sonic,Terry,648,335
+Sonic,Toon Link,314,173
+Sonic,Villager,156,68
+Sonic,Wario,282,146
+Sonic,Wii Fit Trainer,404,171
+Sonic,Wolf,853,424
+Sonic,Yoshi,719,386
+Sonic,Young Link,370,193
+Sonic,Zelda,336,167
+Sonic,Zero Suit Samus,603,326
+Sora,Steve,733,291
+Sora,Terry,538,274
+Sora,Toon Link,299,126
+Sora,Villager,155,76
+Sora,Wario,338,154
+Sora,Wii Fit Trainer,411,197
+Sora,Wolf,664,291
+Sora,Yoshi,812,385
+Sora,Young Link,293,129
+Sora,Zelda,384,174
+Sora,Zero Suit Samus,463,231
+Steve,Terry,1135,668
+Steve,Toon Link,825,393
+Steve,Villager,320,185
+Steve,Wario,730,404
+Steve,Wii Fit Trainer,821,387
+Steve,Wolf,1804,1031
+Steve,Yoshi,1509,829
+Steve,Young Link,704,362
+Steve,Zelda,609,384
+Steve,Zero Suit Samus,948,484
+Terry,Toon Link,373,160
+Terry,Villager,205,105
+Terry,Wario,434,232
+Terry,Wii Fit Trainer,480,214
+Terry,Wolf,1035,557
+Terry,Yoshi,916,444
+Terry,Young Link,481,254
+Terry,Zelda,389,187
+Terry,Zero Suit Samus,501,246
+Toon Link,Villager,79,44
+Toon Link,Wario,204,117
+Toon Link,Wii Fit Trainer,373,181
+Toon Link,Wolf,614,285
+Toon Link,Yoshi,656,363
+Toon Link,Young Link,219,122
+Toon Link,Zelda,257,128
+Toon Link,Zero Suit Samus,307,138
+Villager,Wario,118,46
+Villager,Wii Fit Trainer,123,62
+Villager,Wolf,307,125
+Villager,Yoshi,164,75
+Villager,Young Link,155,83
+Villager,Zelda,116,62
+Villager,Zero Suit Samus,147,87
+Wario,Wii Fit Trainer,271,125
+Wario,Wolf,680,344
+Wario,Yoshi,566,309
+Wario,Young Link,277,140
+Wario,Zelda,293,149
+Wario,Zero Suit Samus,403,225
+Wii Fit Trainer,Wolf,799,407
+Wii Fit Trainer,Yoshi,817,435
+Wii Fit Trainer,Young Link,348,169
+Wii Fit Trainer,Zelda,332,185
+Wii Fit Trainer,Zero Suit Samus,429,204
+Wolf,Yoshi,1435,770
+Wolf,Young Link,749,430
+Wolf,Zelda,698,332
+Wolf,Zero Suit Samus,865,462
+Yoshi,Young Link,582,284
+Yoshi,Zelda,607,282
+Yoshi,Zero Suit Samus,698,346
+Young Link,Zelda,221,124
+Young Link,Zero Suit Samus,366,195
+Zelda,Zero Suit Samus,383,198

@@ -1,87 +1,87 @@
 char,strength_logit,win_pct_vs_average,rank
-Steve,0.3536,58.7,1
-Min Min,0.3484,58.6,2
-Kazuya,0.2728,56.8,3
-Snake,0.2619,56.5,4
-Olimar,0.1971,54.9,5
-Ken,0.1915,54.8,6
-R.O.B.,0.1913,54.8,7
-Luigi,0.1803,54.5,8
-Wii Fit Trainer,0.1708,54.3,9
-Bayonetta,0.1588,54.0,10
-Ryu,0.1499,53.7,11
-Mii Gunner,0.1428,53.6,12
-Daisy,0.1363,53.4,13
-Palutena,0.1332,53.3,14
-Pac-Man,0.1322,53.3,15
-Terry,0.1215,53.0,16
-Robin,0.1102,52.8,17
-Greninja,0.1092,52.7,18
-Duck Hunt,0.1031,52.6,19
-Zero Suit Samus,0.0976,52.4,20
-Yoshi,0.0833,52.1,21
-Hero,0.0768,51.9,22
-Diddy Kong,0.0744,51.9,23
-Falco,0.0725,51.8,24
-Pokemon Trainer,0.0708,51.8,25
-Mii Swordfighter,0.0665,51.7,26
-Bowser Jr.,0.0655,51.6,27
-Wario,0.0637,51.6,28
-Shulk,0.0628,51.6,29
-King Dedede,0.0622,51.6,30
-Zelda,0.0576,51.4,31
-Ice Climbers,0.044,51.1,32
-Inkling,0.0386,51.0,33
-Donkey Kong,0.0369,50.9,34
-Banjo-Kazooie,0.0314,50.8,35
-Dark Samus,0.0309,50.8,36
-Mega Man,0.0138,50.3,37
-Rosalina,0.0088,50.2,38
-Richter,0.0031,50.1,39
-Chrom,0.0006,50.0,40
-Wolf,0.0,50.0,41
-Simon Belmont,-0.0042,49.9,42
-Mario,-0.007,49.8,43
-Peach,-0.007,49.8,44
-Ness,-0.0126,49.7,45
-Mr. Game & Watch,-0.0153,49.6,46
-Isabelle,-0.0166,49.6,47
-Ike,-0.0192,49.5,48
-Lucas,-0.025,49.4,49
-Incineroar,-0.0295,49.3,50
-Sora,-0.0306,49.2,51
-Little Mac,-0.0344,49.1,52
-Bowser,-0.0425,48.9,53
-Sephiroth,-0.0541,48.6,54
-Roy,-0.0583,48.5,55
-Samus,-0.0592,48.5,56
-Ridley,-0.0607,48.5,57
-Toon Link,-0.0646,48.4,58
-Fox,-0.0671,48.3,59
-Cloud,-0.0756,48.1,60
-Pichu,-0.0861,47.8,61
-Mewtwo,-0.0864,47.8,62
-Meta Knight,-0.0883,47.8,63
-Joker,-0.0917,47.7,64
-Pikachu,-0.1056,47.4,65
-Young Link,-0.1077,47.3,66
-Dark Pit,-0.1115,47.2,67
-Link,-0.112,47.2,68
-Sonic,-0.1155,47.1,69
-Pyra & Mythra,-0.1194,47.0,70
-Dr. Mario,-0.1229,46.9,71
-Pit,-0.1263,46.8,72
-Captain Falcon,-0.1293,46.8,73
-Byleth,-0.134,46.7,74
-Villager,-0.1346,46.6,75
-King K. Rool,-0.1379,46.6,76
-Sheik,-0.1457,46.4,77
-Piranha Plant,-0.1464,46.3,78
-Jigglypuff,-0.1521,46.2,79
-Corrin,-0.1559,46.1,80
-Lucina,-0.1691,45.8,81
-Mii Brawler,-0.1813,45.5,82
-Ganondorf,-0.1938,45.2,83
-Lucario,-0.2143,44.7,84
-Marth,-0.2905,42.8,85
-Kirby,-0.385,40.5,86
+Steve,0.3586,58.9,1
+Min Min,0.3513,58.7,2
+Kazuya,0.2703,56.7,3
+Snake,0.2638,56.6,4
+Olimar,0.1945,54.8,5
+R.O.B.,0.1893,54.7,6
+Ken,0.1863,54.6,7
+Luigi,0.1779,54.4,8
+Wii Fit Trainer,0.163,54.1,9
+Bayonetta,0.1611,54.0,10
+Ryu,0.1435,53.6,11
+Mii Gunner,0.143,53.6,12
+Daisy,0.1352,53.4,13
+Palutena,0.1338,53.3,14
+Pac-Man,0.1265,53.2,15
+Terry,0.1241,53.1,16
+Duck Hunt,0.1069,52.7,17
+Greninja,0.1013,52.5,18
+Robin,0.0977,52.4,19
+Zero Suit Samus,0.0923,52.3,20
+Ice Climbers,0.085,52.1,21
+Yoshi,0.0807,52.0,22
+Diddy Kong,0.0782,52.0,23
+Pokemon Trainer,0.0744,51.9,24
+Falco,0.0724,51.8,25
+Hero,0.0715,51.8,26
+King Dedede,0.0673,51.7,27
+Zelda,0.0666,51.7,28
+Shulk,0.0654,51.6,29
+Mii Swordfighter,0.065,51.6,30
+Bowser Jr.,0.0646,51.6,31
+Wario,0.0616,51.5,32
+Inkling,0.0369,50.9,33
+Donkey Kong,0.0368,50.9,34
+Banjo-Kazooie,0.0299,50.7,35
+Dark Samus,0.0226,50.6,36
+Rosalina,0.0151,50.4,37
+Mega Man,0.0134,50.3,38
+Richter,0.0051,50.1,39
+Wolf,0.004,50.1,40
+Chrom,0.0021,50.1,41
+Peach,-0.0026,49.9,42
+Mario,-0.0052,49.9,43
+Simon Belmont,-0.0088,49.8,44
+Ness,-0.0123,49.7,45
+Mr. Game & Watch,-0.0159,49.6,46
+Ike,-0.0203,49.5,47
+Isabelle,-0.0218,49.5,48
+Lucas,-0.0243,49.4,49
+Incineroar,-0.029,49.3,50
+Sora,-0.0358,49.1,51
+Bowser,-0.0378,49.1,52
+Little Mac,-0.044,48.9,53
+Sephiroth,-0.0533,48.7,54
+Roy,-0.0561,48.6,55
+Ridley,-0.0588,48.5,56
+Samus,-0.0596,48.5,57
+Fox,-0.0668,48.3,58
+Toon Link,-0.0675,48.3,59
+Cloud,-0.0766,48.1,60
+Mewtwo,-0.0791,48.0,61
+Pichu,-0.0857,47.9,62
+Meta Knight,-0.0873,47.8,63
+Joker,-0.0962,47.6,64
+Pikachu,-0.1003,47.5,65
+Young Link,-0.1014,47.5,66
+Sonic,-0.1106,47.2,67
+Link,-0.1126,47.2,68
+Dark Pit,-0.1153,47.1,69
+Pyra & Mythra,-0.1176,47.1,70
+Dr. Mario,-0.1182,47.0,71
+Pit,-0.1284,46.8,72
+Captain Falcon,-0.1343,46.6,73
+Byleth,-0.1372,46.6,74
+Villager,-0.1389,46.5,75
+King K. Rool,-0.1395,46.5,76
+Sheik,-0.1494,46.3,77
+Piranha Plant,-0.1504,46.2,78
+Jigglypuff,-0.1513,46.2,79
+Corrin,-0.1536,46.2,80
+Lucina,-0.1705,45.7,81
+Mii Brawler,-0.1738,45.7,82
+Ganondorf,-0.2003,45.0,83
+Lucario,-0.2085,44.8,84
+Marth,-0.2927,42.7,85
+Kirby,-0.3896,40.4,86

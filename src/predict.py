@@ -41,6 +41,10 @@ def set_prob(p: float, best_of: int = 3) -> float:
     return sum(math.comb(need - 1 + k, k) * p ** need * q ** k for k in range(need))
 
 
+def pct_text(p: float) -> str:
+    return f"{100 * p:.0f}%"
+
+
 def split(p: float) -> str:
     """0.6 -> '60-40'."""
     a = round(100 * p)
@@ -68,6 +72,12 @@ class SmashModel:
         self.model = json.loads((d / "matchup_model.json").read_text(encoding="utf-8"))
         self.characters = self.model["characters"]
         self.beta, self.scale = self.model["beta"], self.model["scale"]
+        # data-vs-experts panel (optional files: older model folders simply don't show it)
+        raw = d / "matchup_raw.csv"
+        self.matchup_raw = (pd.read_csv(raw).set_index(["char_lo", "char_hi"])[["games", "wins_lo"]].to_dict("index")
+                            if raw.exists() else {})
+        ex = d / "expert_characters.csv"
+        self.experts = pd.read_csv(ex).set_index("char").to_dict("index") if ex.exists() else {}
         self.gamma = self.model.get("experience_coef", 0.0)
         self._tag_lower = self.players.tag.str.lower()
         self._other_lower = self.players.other_tags.str.lower()
@@ -148,6 +158,55 @@ class SmashModel:
             return 0.0
         n_pc = self.pc_games.get((pid, char), 0)
         return self.gamma * math.log((1 + n_pc) / (1 + n_p)) + self.pc_adj.get((pid, char), 0.0)
+
+    def vs_experts(self, char_a: str, char_b: str) -> dict | None:
+        """The pitch's dashboard spec for a character matchup: games observed, observed win rate with a 95%
+        interval, the skill-adjusted estimate, what the experts' tier list expects, and whether the data agrees.
+        None for a mirror match or when the expert/raw tables are missing."""
+        if char_a == char_b or not self.experts or char_a not in self.experts or char_b not in self.experts:
+            return None
+        lo, hi = sorted((char_a, char_b))
+        rec = self.matchup_raw.get((lo, hi), {"games": 0, "wins_lo": 0})
+        n = int(rec["games"])
+        wins_a = rec["wins_lo"] if char_a == lo else n - rec["wins_lo"]
+        if n:
+            ci_lo, ci_hi = clean.wilson(wins_a, n)
+            observed = {"games": n, "wins": int(wins_a), "win_pct": wins_a / n, "ci": (float(ci_lo), float(ci_hi))}
+        else:
+            observed = {"games": 0, "wins": 0, "win_pct": None, "ci": None}
+        adjusted = _sigmoid(self.matchup_logit(char_a, char_b))          # equal players, per game
+        ea, eb = self.experts[char_a], self.experts[char_b]
+        if ea["tier_entry"] == eb["tier_entry"] or ea["expert_rank"] == eb["expert_rank"]:
+            expected, favoured = "Same tier-list entry: experts expect an even matchup.", None
+        else:
+            favoured = char_a if ea["expert_rank"] < eb["expert_rank"] else char_b
+            other = char_b if favoured == char_a else char_a
+            expected = (f"Experts rank {favoured} higher ({self.experts[favoured]['tier_2026']}, #{self.experts[favoured]['expert_rank']}) "
+                        f"than {other} ({self.experts[other]['tier_2026']}, #{self.experts[other]['expert_rank']}), so they expect "
+                        f"{favoured} to be favoured.")
+        # is the data clear? approximate 95% band on the adjusted log-odds from the games observed
+        # (standard error of a log-odds near 50% is about 2 / sqrt(games))
+        z_logit = math.log(adjusted / (1 - adjusted))
+        clear = n >= 30 and abs(z_logit) > 1.96 * 2 / math.sqrt(n)
+        data_fav = char_a if adjusted > 0.5 else char_b
+        p_fav = max(adjusted, 1 - adjusted)
+        if not clear:
+            agree = None
+            difference = (f"Too close to call: the data has {char_a} at {pct_text(adjusted)} of games between equal players, "
+                          f"within what chance allows for {n:,} games" + ("." if favoured is None else
+                          f", so it neither confirms nor contradicts the experts."))
+        elif favoured is None:
+            agree = False
+            difference = f"The data finds an edge the tier list doesn't show: {data_fav} wins {pct_text(p_fav)} of games between equal players."
+        elif data_fav == favoured:
+            agree, difference = True, f"The data agrees: {favoured} wins {pct_text(p_fav)} of games between equal players."
+        else:
+            agree, difference = False, (f"The data disagrees: {data_fav} wins {pct_text(p_fav)} of games between equal players, "
+                                        f"despite the lower tier-list placement.")
+        chars = {c: {k: self.experts[c][k] for k in ("tier_2026", "expert_rank", "data_rank", "data_rank_lo", "data_rank_hi", "verdict")}
+                 for c in (char_a, char_b)}
+        return {"observed": observed, "adjusted_pct": adjusted, "expected": expected, "expert_favoured": favoured,
+                "difference": difference, "agree": agree, "clear": clear, "characters": chars}
 
     def matchup_games(self, a: str, b: str) -> int:
         lo, hi = sorted((a, b))

@@ -23,8 +23,8 @@ What start.gg records is what tournament organizers (TOs) and players entered:
 | 04 | `04_build_dataset.py` | Flat tables; a set is "complete" if it has two entrants and a winner and is not a DQ |
 | clean | `clean.py` | Completed sets; games from completed sets; duplicate games removed; sets with impossible game numbers removed; "Random Character" removed; games whose winner is not one of the two players removed |
 
-Numbers at the last full build (`data/processed/audit.txt`): 26,694 events, 3,002,474 sets, of which 2,784,015
-completed (192,542 DQs). 17.6% of completed sets report characters, giving 1,396,835 games with both characters.
+Numbers at the last full build (`data/processed/audit.txt`): 27,013 events, 3,032,218 sets, of which 2,811,475
+completed (194,770 DQs). 18.1% of completed sets report characters, giving 1,444,359 games with both characters.
 
 ## What the collection process implies
 

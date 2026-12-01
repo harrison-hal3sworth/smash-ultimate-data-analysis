@@ -148,6 +148,9 @@ def part_a(d, d0, rated, min_r, tier, out):
                                ["data: stronger than experts rate", "data: weaker than experts rate"], "consistent")
     per.index.name = "character"
     per.to_csv(TABLES / "expert_character_comparison.csv")
+    import json
+    model_chars = json.loads((ROOT / "data" / "models" / "matchup_model.json").read_text())["characters"]
+    export_for_app(per, tier, model_chars)
 
     # figure
     fig, ax = plt.subplots(figsize=(10, 6.5))
@@ -197,6 +200,30 @@ def part_a(d, d0, rated, min_r, tier, out):
     out["A"] = dict(diag=diag, rho=rho, rho_ci=ci(rho_b), rho_raw=rho_raw, p_perm=p_perm, null_95=np.percentile(null, 95),
                     earlier=earlier, levels=levels, per=per, slope=slope, n_games=len(d))
     return s, S
+
+
+def export_for_app(per: pd.DataFrame, tier: pd.DataFrame, characters: list) -> pd.DataFrame:
+    """One row per start.gg character (echo fighters share their tier-list entry's values), written to
+    data/models/expert_characters.csv for the dashboard's data-vs-experts panel."""
+    rows = []
+    for c in characters:
+        e = pcs.to_tier(c)
+        if e not in per.index:
+            continue
+        r = per.loc[e]
+        # plain-language verdict for the dashboard: is the experts' rank inside the data's 95% rank interval?
+        if r.expert_rank < r.data_rank_lo:
+            verdict = "experts rank it higher than the data does"
+        elif r.expert_rank > r.data_rank_hi:
+            verdict = "the data ranks it higher than experts do"
+        else:
+            verdict = "consistent with experts"
+        rows.append({"char": c, "tier_entry": e, "tier_2026": tier.at[e, "tier_2026"], "expert_rank": int(r.expert_rank),
+                     "data_rank": int(r.data_rank), "data_rank_lo": int(r.data_rank_lo), "data_rank_hi": int(r.data_rank_hi),
+                     "verdict": verdict})
+    out = pd.DataFrame(rows)
+    out.to_csv(ROOT / "data" / "models" / "expert_characters.csv", index=False)
+    return out
 
 
 # ── B. matchups vs what the tier list implies ──────────────────────────

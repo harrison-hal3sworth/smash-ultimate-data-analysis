@@ -156,3 +156,60 @@ def test_unknown_entrants_get_the_newcomer_rating(tmp_path):
     assert m2.newcomer_rating(32) == 1150 and m2.newcomer_rating(128) == pytest.approx(1190)
     table = m2.seed([1, None], names=["Alpha", "Mystery"])
     assert table.set_index("player").at["Mystery", "rating"] == 1150   # 2-player field -> 32-entrant floor
+
+
+# ── data vs experts panel (pitch spec: games, win rate, uncertainty, adjusted, expert expectation, difference) ──
+
+def _experts_dir(tmp_path, games=1000, wins_kirby=420, steve_rank=1, kirby_rank=60):
+    import pandas as pd
+    root = make_model_dir(tmp_path)
+    d = root / "data" / "models"
+    pd.DataFrame([("Kirby", "Steve", games, wins_kirby)], columns=["char_lo", "char_hi", "games", "wins_lo"]).to_csv(
+        d / "matchup_raw.csv", index=False)
+    rows = [("Steve", "Steve", "S+", steve_rank, 3, 1, 5, "consistent with experts"),
+            ("Kirby", "Kirby", "C-", kirby_rank, 70, 60, 78, "consistent with experts"),
+            ("Fox", "Fox", "A+", 13, 50, 40, 60, "experts rank it higher than the data does")]
+    pd.DataFrame(rows, columns=["char", "tier_entry", "tier_2026", "expert_rank", "data_rank", "data_rank_lo",
+                                "data_rank_hi", "verdict"]).to_csv(d / "expert_characters.csv", index=False)
+    return SmashModel(root)
+
+
+def test_vs_experts_observed_record_in_both_orders(tmp_path):
+    m = _experts_dir(tmp_path)
+    a, b = m.vs_experts("Steve", "Kirby"), m.vs_experts("Kirby", "Steve")
+    assert a["observed"]["games"] == 1000 and a["observed"]["wins"] == 580 and b["observed"]["wins"] == 420
+    lo, hi = a["observed"]["ci"]
+    assert lo < 0.58 < hi and hi - lo < 0.07                     # Wilson interval around 58%
+    assert a["adjusted_pct"] + b["adjusted_pct"] == pytest.approx(1)
+
+
+def test_vs_experts_agrees_when_data_and_tier_list_point_the_same_way(tmp_path):
+    m = _experts_dir(tmp_path)                                   # model: Steve beats Kirby (log-odds 0.3)
+    v = m.vs_experts("Steve", "Kirby")
+    assert v["expert_favoured"] == "Steve" and v["agree"] is True and v["clear"]
+    assert "agrees" in v["difference"] and "S+, #1" in v["expected"]
+
+
+def test_vs_experts_disagrees_when_the_tier_list_favours_the_other(tmp_path):
+    m = _experts_dir(tmp_path, steve_rank=60, kirby_rank=1)
+    v = m.vs_experts("Kirby", "Steve")
+    assert v["expert_favoured"] == "Kirby" and v["agree"] is False and "disagrees" in v["difference"]
+
+
+def test_vs_experts_too_close_to_call_with_few_games(tmp_path):
+    m = _experts_dir(tmp_path, games=50, wins_kirby=21)
+    v = m.vs_experts("Steve", "Kirby")
+    assert v["agree"] is None and not v["clear"] and "Too close to call" in v["difference"]
+
+
+def test_vs_experts_none_for_mirrors_unknown_characters_and_old_model_folders(tmp_path):
+    m = _experts_dir(tmp_path)
+    assert m.vs_experts("Steve", "Steve") is None and m.vs_experts("Steve", "Cloud") is None
+    m0 = SmashModel(make_model_dir(tmp_path / "old"))
+    assert m0.vs_experts("Steve", "Kirby") is None
+
+
+def test_vs_experts_with_no_games_observed(tmp_path):
+    m = _experts_dir(tmp_path)
+    v = m.vs_experts("Fox", "Steve")
+    assert v["observed"]["games"] == 0 and v["observed"]["win_pct"] is None and v["agree"] is None

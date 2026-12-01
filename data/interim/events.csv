@@ -26676,20 +26676,338 @@ tournament_id,tournament_name,slug,start_at,city,state,event_id,event_name,is_on
 965061,Otaku Zone 279 - Season 27 Week 3,tournament/otaku-zone-279-season-27-week-3,1792105200,San Antonio,TX,1735069,Singles,False,42,,2026-10.json,2026-10-15
 964352,Castle Point Clash #7: You Always Protect the Queen!,tournament/castle-point-clash-7-you-always-protect-the-queen,1792112400,Hoboken,NJ,1733602,Ultimate Bracket #6,False,32,,2026-10.json,2026-10-16
 964364,PCG Smash 264,tournament/pcg-smash-264,1792112400,Sandy,UT,1733625,Singles,False,34,,2026-10.json,2026-10-16
-793177,Xtreme Fighters Showdown 2026,tournament/xtreme-fighters-showdown-2026,1792162800,Austin,TX,1570063,Ultimate (Singles - 1v1) Saturday Only - $500 USD Pot Bonus,False,68,,2026-10.json,2026-10-16
+793177,Xtreme Fighters Showdown 2026,tournament/xtreme-fighters-showdown-2026,1792162800,Austin,TX,1570063,Ultimate (Singles - 1v1) Saturday Only - $500 USD Pot Bonus,False,69,,2026-10.json,2026-10-16
+945331,Aegis x Anime NebrasKon 2026,tournament/aegis-x-anime-nebraskon-2026,1792180800,Council Bluffs,IA,1693179,Super Smash Brothers Ultimate Singles,False,32,,2026-10.json,2026-10-16
+964414,Bring More Setups 220,tournament/bring-more-setups-220,1792180800,Fairfax,VA,1733737,BMS Ultimate Singles,False,43,,2026-10.json,2026-10-16
 928897,FortLAN 2026,tournament/fortlan-2026,1792184400,Fort Wayne,IN,1659577,Ultimate Singles (Saturday),False,56,,2026-10.json,2026-10-16
-959282,Flew the Coop #4 - FEATURING SMASH 4!,tournament/flew-the-coop-4-featuring-smash-4,1792191600,Frederick,MD,1722612,Ultimate Singles,False,32,,2026-10.json,2026-10-16
-964629,Northeastern Smash Tournaments Fall ‘26 #5,tournament/northeastern-smash-tournaments-fall-26-5,1792191600,Boston,MA,1734232,Ultimate Singles,False,37,,2026-10.json,2026-10-16
+963989,UMD Smash Fest 10/16 - ShoMeYaMoves,tournament/umd-smash-fest-10-16-shomeyamoves,1792184400,College Park,MD,1732847,Ultimate Singles [6:00 PM],False,41,,2026-10.json,2026-10-16
+964297,The Prowling Grounds 126,tournament/the-prowling-grounds-126,1792188000,Rochester,NY,1733477,Ultimate Singles,False,33,,2026-10.json,2026-10-16
+965077,Defend The Nest #73: SOAR 3 Prelocal | Smash @ UNF,tournament/defend-the-nest-73-soar-3-prelocal-smash-unf,1792188000,Jacksonville,FL,1735115,Ultimate Singles,False,36,,2026-10.json,2026-10-16
+964283,Spartan Weekly 197,tournament/spartan-weekly-197,1792189800,East Lansing,MI,1733441,Ultimate Singles,False,46,,2026-10.json,2026-10-16
+964120,LTU 81: Did you Check your Tech?,tournament/ltu-81-did-you-check-your-tech,1792191600,Southfield,MI,1733130,Singles,False,35,,2026-10.json,2026-10-16
+964482,TGC WANTED #55,tournament/tgc-wanted-55-1,1792191600,Brooklyn,NY,1733913,Smash Ult Double Elim,False,32,,2026-10.json,2026-10-16
+964629,Northeastern Smash Tournaments Fall ‘26 #5,tournament/northeastern-smash-tournaments-fall-26-5,1792191600,Boston,MA,1734232,Ultimate Singles,False,60,,2026-10.json,2026-10-16
+964718,Fireball Fridays #205,tournament/fireball-fridays-205,1792191600,Louisville,KY,1734396,Ultimate Singles,False,37,,2026-10.json,2026-10-16
+964881,Mav Mayhem #166,tournament/mav-mayhem-166,1792191600,Arlington,TX,1734770,Smash Singles,False,33,,2026-10.json,2026-10-16
+964879,FireFox Friday #153,tournament/firefox-friday-153,1792204200,Phoenix,AZ,1734766,SSBU Singles,False,75,,2026-10.json,2026-10-17
 858127,SOAR 3,tournament/soar-3,1792245600,Jacksonville,FL,1516111,Ultimate Singles,False,151,,2026-10.json,2026-10-17
-928726,Northern Iowa Knockout 4Ever ($100 Pot Bonus),tournament/northern-iowa-knockout-4ever-100-pot-bonus,1792249200,Cedar Falls,IA,1659238,Ultimate Singles,False,78,,2026-10.json,2026-10-17
+928726,Northern Iowa Knockout 4Ever ($100 Pot Bonus),tournament/northern-iowa-knockout-4ever-100-pot-bonus,1792249200,Cedar Falls,IA,1659238,Ultimate Singles,False,77,,2026-10.json,2026-10-17
 937135,Cross Slasher 3,tournament/cross-slasher-3,1792249200,Whitewater,WI,1679749,Ultimate Singles,False,163,,2026-10.json,2026-10-17
-948510,Knightfall #4,tournament/knightfall-4,1792249200,Troy,MI,1699737,Ultimate Singles,False,32,,2026-10.json,2026-10-17
-947940,$500 DOLLAR POT BONUS - Spartan Smash Presents: The Colosseum 2,tournament/500-dollar-pot-bonus-spartan-smash-presents-the-colosseum-2,1792252800,Spartanburg,SC,1698594,Ultimate Singles,False,56,,2026-10.json,2026-10-17
-944578,Destined Paths | $600 Base Pot Bonus!,tournament/destined-paths-600-base-pot-bonus,1792254600,Hattiesburg,MS,1691638,Ultimate Singles,False,71,,2026-10.json,2026-10-17
-922500,The Point Gaming 2026 October SSBU LAN,tournament/the-point-gaming-2026-october-ssbu-lan,1792256400,Wichita,KS,1646779,Open Singles,False,107,,2026-10.json,2026-10-17
-934822,Ascension V,tournament/ascension-v-2,1792256400,Phoenix,AZ,1671428,Ultimate Singles,False,162,,2026-10.json,2026-10-17
-959890,BIG BU #1 ($550 pot bonus) (charity tournament),tournament/big-bu-1-550-pot-bonus-charity-tournament,1792256400,Boston,MA,1723894,Ultimate Singles ($350 pot bonus),False,35,,2026-10.json,2026-10-17
-950247,Bronco Brawl Fall 2026,tournament/bronco-brawl-fall-2026,1792263600,Pomona,CA,1703466,Super Smash Bros. Ultimate | Singles,False,84,,2026-10.json,2026-10-17
-940145,SmashCade 2,tournament/smashcade-2-4,1792335600,Buffalo,NY,1682422,Ultimate Singles ($100 pot bonus),False,53,,2026-10.json,2026-10-18
-961125,Collegiate Clash: The Runback,tournament/collegiate-clash-the-runback,1792339200,New Paltz,NY,1726496,Ultimate Singles,False,32,,2026-10.json,2026-10-18
-963926,Ladder - New Heights 1,tournament/ladder-new-heights-1,1792355400,McLean,VA,1732492,Ultimate Singles,False,56,,2026-10.json,2026-10-18
+948510,Knightfall #4,tournament/knightfall-4,1792249200,Troy,MI,1699737,Ultimate Singles,False,42,,2026-10.json,2026-10-17
+954724,Super Game Day: Outbreak,tournament/super-game-day-outbreak,1792249200,Philadelphia,PA,1713108,SGD Outbreak: SSBU 1v1,False,36,,2026-10.json,2026-10-17
+947940,$500 DOLLAR POT BONUS - Spartan Smash Presents: The Colosseum 2,tournament/500-dollar-pot-bonus-spartan-smash-presents-the-colosseum-2,1792252800,Spartanburg,SC,1698594,Ultimate Singles,False,57,,2026-10.json,2026-10-17
+934822,Ascension V,tournament/ascension-v-2,1792254600,Phoenix,AZ,1671428,Ultimate Singles,False,169,,2026-10.json,2026-10-17
+944578,Destined Paths | $600 Base Pot Bonus!,tournament/destined-paths-600-base-pot-bonus,1792254600,Hattiesburg,MS,1691638,Ultimate Singles,False,74,,2026-10.json,2026-10-17
+922500,The Point Gaming 2026 October SSBU LAN,tournament/the-point-gaming-2026-october-ssbu-lan,1792256400,Wichita,KS,1646779,Open Singles,False,116,,2026-10.json,2026-10-17
+959890,BIG BU #1 ($550 pot bonus) (charity tournament),tournament/big-bu-1-550-pot-bonus-charity-tournament,1792256400,Boston,MA,1723894,Ultimate Singles ($350 pot bonus),False,48,,2026-10.json,2026-10-17
+963798,Gweekly 119,tournament/gweekly-119,1792256400,Washington,DC,1732217,Ultimate Singles 1v1,False,42,,2026-10.json,2026-10-17
+950247,Bronco Brawl Fall 2026,tournament/bronco-brawl-fall-2026,1792263600,Pomona,CA,1703466,Super Smash Bros. Ultimate | Singles,False,99,,2026-10.json,2026-10-17
+964495,Dairy Free @ UC Davis #46,tournament/dairy-free-uc-davis-46,1792263600,Davis,CA,1733934,Ultimate Singles,False,32,,2026-10.json,2026-10-17
+940145,SmashCade 2,tournament/smashcade-2-4,1792335600,Buffalo,NY,1682422,Ultimate Singles ($100 pot bonus),False,57,,2026-10.json,2026-10-18
+961125,Collegiate Clash: The Runback,tournament/collegiate-clash-the-runback,1792339200,New Paltz,NY,1726496,Ultimate Singles,False,55,,2026-10.json,2026-10-18
+963926,Ladder - New Heights 1,tournament/ladder-new-heights-1,1792355400,McLean,VA,1732492,Ultimate Singles,False,57,,2026-10.json,2026-10-18
+964948,Comet Clash 40,tournament/comet-clash-40,1792360800,Richardson,TX,1734898,Ultimate Singles,False,41,,2026-10.json,2026-10-18
+961657,Arcade Time Knockout Smash Brothers Tournament W/ Hungrybox 21!,tournament/arcade-time-knockout-smash-brothers-tournament-w-hungrybox-21,1792447200,Orlando,FL,1727710,Ultimate Singles (1v1),False,44,,2026-10.json,2026-10-19
+965868,Smash @ Epic Gaming #133,tournament/smash-epic-gaming-133,1792450800,Milwaukie,OR,1736635,Ultimate Singles (1v1),False,33,,2026-10.json,2026-10-19
+965439,Chain Attack! #47,tournament/chain-attack-47,1792452600,Schaumburg,IL,1735852,Smash Ultimate Singles,False,38,,2026-10.json,2026-10-19
+966199,The Replay Runback #153,tournament/the-replay-runback-153,1792456200,Chicago,IL,1737305,Ultimate Singles,False,47,,2026-10.json,2026-10-20
+965936,WGAC #148,tournament/wgac-148,1792459800,Seattle,WA,1736764,Ultimate Singles,False,33,,2026-10.json,2026-10-20
+964801,CFG Tuesday Trials 263: Serial Under Night Experiments Lainster,tournament/cfg-tuesday-trials-263-serial-under-night-experiments-lainster,1792530000,Columbus,OH,1734570,Ultimate Singles,False,32,,2026-10.json,2026-10-20
+965402,UTK Smash Weekly 89,tournament/utk-smash-weekly-89,1792537200,Knoxville,TN,1735768,Smash Ultimate Singles,False,32,,2026-10.json,2026-10-20
+966587,We Tech Those 182,tournament/we-tech-those-182,1792537200,Blacksburg,VA,1738102,Ultimate Singles,False,34,,2026-10.json,2026-10-20
+963056,Undiscovered Turbo #18 - Spooky Edition ($100+ POT BONUS),tournament/undiscovered-turbo-18-spooky-edition-100-pot-bonus,1792539900,White Plains,NY,1730615,Ultimate Singles,False,50,,2026-10.json,2026-10-20
+966428,Octagon #184,tournament/octagon-184,1792544400,Seattle,WA,1737751,Ultimate Singles,False,33,,2026-10.json,2026-10-21
+966852,LAN King Weekly 10/20/26,tournament/lan-king-weekly-10-20-26,1792544400,Provo,UT,1738653,Ultimate Singles,False,38,,2026-10.json,2026-10-21
+964904,Encore Smash #370,tournament/encore-smash-370,1792594800,New Rochelle,NY,1734811,Encore Smash Ultimate Singles,False,40,,2026-10.json,2026-10-21
+965551,Game Night at Dave and Busters #112 $50 prize pool SSBU tournament,tournament/game-night-at-dave-and-busters-112-50-prize-pool-ssbu-tournament,1792621800,Brooklyn,NY,1736078,Ultimate Singles,False,34,,2026-10.json,2026-10-21
+962630,Premiere Smash Tournament 88,tournament/premiere-smash-tournament-88,1792623600,Murfreesboro,TN,1729746,Ultimate Singles,False,35,,2026-10.json,2026-10-21
+966845,Slambana #241,tournament/slambana-241,1792623600,Urbana,IL,1738638,Ultimate Singles,False,45,,2026-10.json,2026-10-21
+967159,Smashvania #258,tournament/smashvania-258,1792623600,Austin,TX,1739383,Singles (Starts at 7pm!),False,43,,2026-10.json,2026-10-21
+966368,4o4 by Sh33rZ: Weekly Smash #120,tournament/4o4-by-sh33rz-weekly-smash-120,1792702800,Atlanta,GA,1737625,Singles 8pm,False,32,,2026-10.json,2026-10-22
+966046,Boiling Point 71,tournament/boiling-point-71,1792704600,West Lafayette,IN,1736964,Ultimate Singles,False,43,,2026-10.json,2026-10-22
+965669,AL 309,tournament/al-309,1792710000,Cincinnati,OH,1736319,Ultimate Singles,False,36,,2026-10.json,2026-10-22
+967488,Otaku Zone 280 - Season 27 Week 4,tournament/otaku-zone-280-season-27-week-4,1792710000,San Antonio,TX,1740108,Singles,False,45,,2026-10.json,2026-10-22
+967015,Bring More Setups 221,tournament/bring-more-setups-221,1792785600,Fairfax,VA,1739054,BMS Ultimate Singles,False,41,,2026-10.json,2026-10-23
+898348,Fall Brawl 2026,tournament/fall-brawl-2026,1792792800,Missoula,MT,1597023,Ultimate Singles,False,85,,2026-10.json,2026-10-23
+966431,Spartan Weekly 198,tournament/spartan-weekly-198,1792794600,East Lansing,MI,1737759,Ultimate Singles,False,38,,2026-10.json,2026-10-23
+964013,STARGATE CLASSIC - $300+ Guaranteed Pot Bonus!!,tournament/stargate-classic-300-guaranteed-pot-bonus-4,1792795500,Guttenberg,NJ,1732908,Ultimate Singles,False,34,,2026-10.json,2026-10-23
+964035,Smash @ State 94,tournament/smash-state-94,1792796400,Raleigh,NC,1732956,Ultimate Singles,False,35,,2026-10.json,2026-10-23
+966504,No Caps!! 135 @ MSC 1400,tournament/no-caps-135-msc-1400,1792796400,College Station,TX,1737942,Ultimate Singles,False,36,,2026-10.json,2026-10-23
+967207,Mav Mayhem #167,tournament/mav-mayhem-167,1792796400,Arlington,TX,1739485,Smash Singles,False,43,,2026-10.json,2026-10-23
+967368,Northeastern Smash Tournaments Fall ‘26 #6,tournament/northeastern-smash-tournaments-fall-26-6,1792796400,Boston,MA,1739862,Ultimate Singles,False,52,,2026-10.json,2026-10-23
+966964,SMASH ROYALE #49,tournament/smash-royale-49,1792798200,Buffalo,NY,1738930,Ultimate Singles,False,38,,2026-10.json,2026-10-23
+966700,Super Smash Jacks #225,tournament/super-smash-jacks-225,1792803600,Flagstaff,AZ,1738354,Ultimate Singles,False,32,,2026-10.json,2026-10-24
+967608,FireFox Friday #154,tournament/firefox-friday-154,1792809000,Phoenix,AZ,1740301,SSBU Singles,False,55,,2026-10.json,2026-10-24
+842531,Kill Roy: Volume 10,tournament/kill-roy-volume-10,1792850400,Bloomington,IN,1485910,Ultimate Singles,False,80,,2026-10.json,2026-10-24
+907719,Duke It Out 5,tournament/duke-it-out-5-1,1792850400,Harrisonburg,VA,1640144,Smash Ultimate Singles,False,81,,2026-10.json,2026-10-24
+940909,Encierro 3 (550+ IN POT BONUS),tournament/encierro-3-550-in-pot-bonus,1792850400,Lubbock,TX,1684065,Ultimate Singles,False,38,,2026-10.json,2026-10-24
+946726,Encore Presents: Blackout,tournament/encore-presents-blackout-1,1792854000,New Rochelle,NY,1696048,Smash Ultimate Singles,False,154,,2026-10.json,2026-10-24
+956898,Mr. Ellsworth's Haunted Mansion 2: Electric Boogaloo,tournament/mr-ellsworth-s-haunted-mansion-2-electric-boogaloo,1792854000,Iowa Falls,IA,1717444,SSBU singles,False,67,,2026-10.json,2026-10-24
+961961,FIGHTING GHOSTS: SYSTEM STOCK,tournament/fighting-ghosts-system-stock,1792854000,Springfield,MO,1728383,Ultimate Singles,False,63,,2026-10.json,2026-10-24
+956764,Best Of XII The VIth,tournament/best-of-xii-the-vith,1792857600,Lynnwood,WA,1717188,Best Of XII The VI - Ultimate Singles,False,63,,2026-10.json,2026-10-24
+968193,The Open Elite Cup,tournament/the-open-elite-cup,1792857600,Syracuse,NY,1741443,Ultimate Singles,False,40,,2026-10.json,2026-10-24
+964536,UTK Smash Bash 34,tournament/utk-smash-bash-34,1792863000,Knoxville,TN,1734040,Smash Ultimate Singles,False,37,,2026-10.json,2026-10-24
+947316,Flex N Fright 2 ($100 Pot Bonus),tournament/flex-n-fright-2-100-pot-bonus,1792864800,Houston,TX,1697341,Flex N Fright Singles ($50 Pot Bonus),False,35,,2026-10.json,2026-10-24
+956038,MEGASTORE SMACKDOWN PART 10 ANNIVERSARY EDITION,tournament/megastore-smackdown-part-10-anniversary-edition,1792864800,Lancaster,PA,1715603,Ultimate Singles,False,35,,2026-10.json,2026-10-24
+963333,The Scoop #34,tournament/the-scoop-34,1792864800,Edgerton,WI,1731209,Ultimate Singles,False,39,,2026-10.json,2026-10-24
+950209,Birmingham Brawl #13,tournament/birmingham-brawl-13,1792872000,Birmingham,AL,1703384,Ultimate Singles,False,35,,2026-10.json,2026-10-24
+922265,Farrington Halloween Esports Tournament,tournament/farrington-halloween-esports-tournament,1792879200,Honolulu,HI,1646307,Farrington Halloween Esports Tournament: SSBU Singles,False,60,,2026-10.json,2026-10-24
+960161,Skypad Arena: Chapter 1,tournament/skypad-arena-chapter-1,1792879200,Tampa,FL,1727550,Ultimate Singles,False,67,,2026-10.json,2026-10-24
+962690,Blast Zone #232,tournament/blast-zone-232,1792884600,McAllen,TX,1729870,Ultimate Singles,False,62,,2026-10.json,2026-10-24
+962668,SpookESports 2026 ($100 POT BONUS!!!),tournament/spookesports-2026-100-pot-bonus,1792940460,Athens,GA,1729821,Ultimate Singles,False,33,,2026-10.json,2026-10-25
+959869,The Monthly @ UNCG: HAUNTED Edition ($100 Pot Bonus!! + Melee),tournament/the-monthly-uncg-haunted-edition-100-pot-bonus-melee,1792947600,Greensboro,NC,1723852,Smash Ultimate Singles,False,63,,2026-10.json,2026-10-25
+950205,Maple Lane Smash #200 ($200 POT BONUS),tournament/maple-lane-smash-200-200-pot-bonus,1792951200,Burlington,VT,1703376,Singles,False,41,,2026-10.json,2026-10-25
+963723,TRY-HARDS @ THE SANCTUARY AT CLIFTON’S 2,tournament/try-hards-the-sanctuary-at-clifton-s-2,1792954860,Los Angeles,CA,1732060,Singles,False,40,,2026-10.json,2026-10-25
+964528,BIG EPIC #25,tournament/big-epic-25,1793052000,Milwaukie,OR,1734010,Ultimate Singles (1v1),False,39,,2026-10.json,2026-10-26
+968660,HoG: Shock 20.4,tournament/hog-shock-20-4,1793052000,Wallingford,CT,1742320,Ultimate Singles,False,37,,2026-10.json,2026-10-26
+966738,West Towne Brawl #210 @ Pegasus Games,tournament/west-towne-brawl-210-pegasus-games,1793055600,Madison,WI,1738427,Ultimate Singles,False,32,,2026-10.json,2026-10-26
+967785,Chain Attack! #48,tournament/chain-attack-48,1793057400,Schaumburg,IL,1740655,Smash Ultimate Singles,False,46,,2026-10.json,2026-10-26
+968286,The Replay Runback #154,tournament/the-replay-runback-154,1793061000,Chicago,IL,1741597,Ultimate Singles,False,50,,2026-10.json,2026-10-27
+968285,WGAC #149: WGranbluing It!!!,tournament/wgac-149-wgranbluing-it,1793064600,Seattle,WA,1741595,Ultimate Singles,False,47,,2026-10.json,2026-10-27
+968075,CFG Tuesday Trials 264: Strive entoo Greatness!,tournament/cfg-tuesday-trials-264-strive-entoo-greatness,1793134800,Columbus,OH,1741164,Ultimate Singles,False,34,,2026-10.json,2026-10-27
+968777,UNC SmashFest #60,tournament/unc-smashfest-60,1793134800,Chapel Hill,NC,1742507,Ultimate Singles,False,32,,2026-10.json,2026-10-27
+961528,Buster Out #200 - A Thief’s Masquerade ($200 POT BONUS),tournament/buster-out-200-a-thief-s-masquerade-200-pot-bonus,1793139300,Brunswick,OH,1727369,Ultimate Singles,False,60,,2026-10.json,2026-10-27
+940377,More Than SpOOkIeS 2026,tournament/more-than-spookies-2026,1793142000,Stroudsburg,PA,1682974,Ultimate Singles,False,34,,2026-10.json,2026-10-27
+968738,Citadel Presents: The Bowsery #39,tournament/citadel-presents-the-bowsery-39,1793142000,New York,NY,1742441,Smash Ultimate Singles,False,45,,2026-10.json,2026-10-27
+968846,Skylab Smash #62,tournament/skylab-smash-62,1793142000,Tampa,FL,1742650,Ultimate 1v1,False,37,,2026-10.json,2026-10-27
+967779,LAN King Weekly 10/27/26,tournament/lan-king-weekly-10-27-26,1793149200,Provo,UT,1740638,Online Registration for Offline Singles,False,44,,2026-10.json,2026-10-28
+967779,LAN King Weekly 10/27/26,tournament/lan-king-weekly-10-27-26,1793149200,Provo,UT,1740640,Ultimate Singles,False,46,,2026-10.json,2026-10-28
+968482,Octagon #185: A Nightmare on 45th Street,tournament/octagon-185-a-nightmare-on-45th-street,1793149200,Seattle,WA,1741991,Ultimate Singles,False,43,,2026-10.json,2026-10-28
+967231,Shark Tank #219: Haunted by That One Misinput,tournament/shark-tank-219-haunted-by-that-one-misinput,1793151000,San Marino,CA,1739539,Shark Tank Singles - 8:00 PM,False,37,,2026-10.json,2026-10-28
+968910,Guildhouse Weekly 245 - Norcal Smash and FGC,tournament/guildhouse-weekly-245-norcal-smash-and-fgc,1793152800,San Jose,CA,1742778,Smash Ultimate Singles (Switch) - Wednesday - 7:30 pm,False,42,,2026-10.json,2026-10-28
+968823,Slambana #242,tournament/slambana-242,1793228400,Urbana,IL,1742607,Ultimate Singles,False,41,,2026-10.json,2026-10-28
+968585,PHAZE ➠ FUSION 88,tournament/phaze-fusion-88,1793230200,Florissant,MO,1742188,Ultimate Singles,False,36,,2026-10.json,2026-10-28
+957621,Foutched Up #4,tournament/foutched-up-4,1793307600,Flint,MI,1718993,Ultimate Singles,False,37,,2026-10.json,2026-10-29
+968928,Boiling Point 72,tournament/boiling-point-72,1793309400,West Lafayette,IN,1742820,Ultimate Singles,False,44,,2026-10.json,2026-10-29
+968848,Illinois State Smash Weekly #321,tournament/illinois-state-smash-weekly-321,1793313000,Normal,IL,1742654,Ultimate Singles,False,32,,2026-10.json,2026-10-29
+967815,AL 310,tournament/al-310,1793314800,Cincinnati,OH,1740717,Ultimate Singles,False,39,,2026-10.json,2026-10-29
+969266,Smashvania #259 [ON THURSDAY 10/29],tournament/smashvania-259-on-thursday-10-29,1793314800,Austin,TX,1743603,Singles (Starts at 7pm!),False,38,,2026-10.json,2026-10-29
+969790,Otaku Zone 281 - Season 27 Week 5,tournament/otaku-zone-281-season-27-week-5,1793314800,San Antonio,TX,1744764,Singles,False,35,,2026-10.json,2026-10-29
+958012,Norco Smashdown at Ghosttown - October 2026,tournament/norco-smashdown-at-ghosttown-october-2026,1793318400,Norco,CA,1719835,Ultimate Singles,False,53,,2026-10.json,2026-10-30
+961613,Training Room Thursdays #240 Fizz Khalifa Edition,tournament/training-room-thursdays-240-fizz-khalifa-edition,1793318400,Albuquerque,NM,1727597,Ultimate Singles,False,46,,2026-10.json,2026-10-30
+967714,Gema No Michi (GNM) #46: HALLOWEEN EDITION & JESTER'S GOODBYE,tournament/gema-no-michi-gnm-46-halloween-edition-jester-s-goodbye,1793323800,El Cajon,CA,1740516,Ultimate SINGLES,False,36,,2026-10.json,2026-10-30
+969307,Bring More Setups 222,tournament/bring-more-setups-222,1793390400,Fairfax,VA,1743681,BMS Ultimate Singles,False,35,,2026-10.json,2026-10-30
+966523,Palace Of Terror! 11! Halloween Edition!,tournament/palace-of-terror-11-halloween-edition,1793390460,Las Vegas,NV,1737971,Palace Of Power! - Ultimate Singles,False,36,,2026-10.json,2026-10-30
+968892,Fireball Fridays #207,tournament/fireball-fridays-207,1793401200,Louisville,KY,1742728,Ultimate Singles,False,32,,2026-10.json,2026-10-30
+968905,Friday Freakout #149,tournament/friday-freakout-149,1793401200,Indianapolis,IN,1742751,Ultimate Singles,False,35,,2026-10.json,2026-10-30
+969773,Northeastern Smash Tournaments Fall ‘26 #7 - HallowNEST,tournament/northeastern-smash-tournaments-fall-26-7-hallownest,1793401200,Boston,MA,1744729,Infection Bracket 🧟,False,40,,2026-10.json,2026-10-30
+969773,Northeastern Smash Tournaments Fall ‘26 #7 - HallowNEST,tournament/northeastern-smash-tournaments-fall-26-7-hallownest,1793401200,Boston,MA,1744728,Ultimate Singles,False,49,,2026-10.json,2026-10-30
+969954,Mav Mayhem #168,tournament/mav-mayhem-168,1793401200,Arlington,TX,1745127,Smash Singles,False,34,,2026-10.json,2026-10-30
+970046,Elite Smash Fridays #294,tournament/elite-smash-fridays-294,1793401200,Lakewood,CO,1745340,Ultimate Singles,False,35,,2026-10.json,2026-10-30
+960815,Focus Cup 9,tournament/focus-cup-9,1793402100,Sun Prairie,WI,1725767,Ultimate Singles,False,42,,2026-10.json,2026-10-30
+969000,SMASH ROYALE #50 HALLOWEEN (POT BONUS),tournament/smash-royale-50-halloween-pot-bonus,1793403000,Buffalo,NY,1742973,Ultimate Singles,False,38,,2026-10.json,2026-10-30
+965362,ROK Esports Center | October 16th | #144,tournament/rok-esports-center-october-16th-144,1793406600,Palmetto Bay,FL,1735689,ROK Esports Center - Smash Bros Ultimate | Weekly Tournament,False,32,,2026-10.json,2026-10-31
+970113,Game Lab Smash #238 (Pre-Halloween Costume Party),tournament/game-lab-smash-238-pre-halloween-costume-party,1793410200,Riverside,CA,1745540,GLS 238 Spooky Singles,False,33,,2026-10.json,2026-10-31
+969760,FireFox Friday #155,tournament/firefox-friday-155,1793413800,Phoenix,AZ,1744704,SSBU Singles,False,36,,2026-10.json,2026-10-31
+957328,UP Halloween 2026,tournament/up-halloween-2026,1793458800,Houghton,MI,1718369,Ultimate Singles,False,32,,2026-10.json,2026-10-31
+966974,Niner Esports LAN October 2026 - Smash + Rivals 2!,tournament/niner-esports-lan-october-2026-smash-rivals-2,1793458800,Charlotte,NC,1738960,Ultimate Singles,False,34,,2026-10.json,2026-10-31
+975242,Plains Apex Tournament #7,tournament/plains-apex-tournament-7,1793509200,Aberdeen,SD,1756424,SSBU Singles,False,33,,2026-11.json,2026-11-01
+959638,Saluki Smash Revolution: Revival,tournament/saluki-smash-revolution-revival,1793548800,Carbondale,IL,1723401,Ultimate Singles,False,38,,2026-11.json,2026-11-01
+958374,Heartbreakers 15 - CTX SHOWDOWN,tournament/heartbreakers-15-ctx-showdown,1793552400,Waco,TX,1720590,ULTIMATE SINGLES,False,69,,2026-11.json,2026-11-01
+962441,Revival 2 ($75 pot bonus),tournament/revival-2-75-pot-bonus,1793559600,Cressona,PA,1729313,Ultimate Singles,False,39,,2026-11.json,2026-11-01
+969925,Comet Clash 42,tournament/comet-clash-42,1793574000,Richardson,TX,1745073,Ultimate Singles,False,32,,2026-11.json,2026-11-01
+966731,Arcade Time Knockout $2k* Smash Brothers Tournament W/ Hungrybox 22!,tournament/arcade-time-knockout-2k-smash-brothers-tournament-w-hungrybox-22,1793660400,Orlando,FL,1738409,Ultimate Singles (1v1),False,42,,2026-11.json,2026-11-02
+970916,HoG: Shock 20.5,tournament/hog-shock-20-5,1793660400,Wallingford,CT,1747240,Ultimate Singles,False,43,,2026-11.json,2026-11-02
+970022,PROTOCOL #58,tournament/protocol-58,1793664000,Norfolk,VA,1745288,Ultimate Singles,False,37,,2026-11.json,2026-11-03
+970039,Smash @ Epic Gaming #134,tournament/smash-epic-gaming-134,1793664000,Milwaukie,OR,1745325,Ultimate Singles (1v1),False,38,,2026-11.json,2026-11-03
+970066,Zouffle Vortex #22,tournament/zouffle-vortex-22,1793665800,Burleson,TX,1745386,Smash Ultimate Singles: $100 Prize Pot (Zoufflé Vortex Birthday),False,37,,2026-11.json,2026-11-03
+970270,Chain Attack! #49,tournament/chain-attack-49,1793665800,Schaumburg,IL,1745876,Smash Ultimate Singles,False,46,,2026-11.json,2026-11-03
+970014,Smash Capital #10 (HALLOWEEN EDITION),tournament/smash-capital-10-halloween-edition,1793667600,Lubbock,TX,1745278,Ultimate Singles,False,32,,2026-11.json,2026-11-03
+970767,The Replay Runback #155,tournament/the-replay-runback-155,1793669400,Chicago,IL,1746846,Ultimate Singles,False,35,,2026-11.json,2026-11-03
+970230,Share Stock #70,tournament/share-stock-70,1793739600,Columbia,MD,1745800,Ultimate Singles,False,32,,2026-11.json,2026-11-03
+970469,Skylab Smash #63,tournament/skylab-smash-63,1793750400,Tampa,FL,1746291,Ultimate 1v1,False,37,,2026-11.json,2026-11-04
+971083,Citadel Presents: The Bowsery MONTHLY,tournament/citadel-presents-the-bowsery-monthly,1793750400,New York,NY,1747551,Smash Ultimate Singles,False,49,,2026-11.json,2026-11-04
+969462,LAN King Weekly 11/3/26 - Beat’s Birthday Blast,tournament/lan-king-weekly-11-3-26-beat-s-birthday-blast,1793757600,Provo,UT,1744037,Ultimate Singles,False,36,,2026-11.json,2026-11-04
+970127,Guildhouse Weekly 246 - Norcal Smash and FGC,tournament/guildhouse-weekly-246-norcal-smash-and-fgc,1793761200,San Jose,CA,1745570,Smash Ultimate Singles (Switch) - Wednesday - 7:30 pm,False,35,,2026-11.json,2026-11-04
+971032,The BuddBuds Local #62,tournament/the-buddbuds-local-62,1793835000,Cary,NC,1747457,Ultimate Singles,False,35,,2026-11.json,2026-11-04
+971191,Slambana #243 (GRV Qualifier),tournament/slambana-243-grv-qualifier,1793836800,Urbana,IL,1747780,Ultimate Singles,False,40,,2026-11.json,2026-11-05
+971237,Smashvania #260,tournament/smashvania-260,1793836800,Austin,TX,1747884,Singles (Starts at 7pm!),False,33,,2026-11.json,2026-11-05
+970393,ECU Claw Clash #52 ANNIVERSARY BASH,tournament/ecu-claw-clash-52-anniversary-bash,1793837700,Ada,OK,1746109,Ultimate Singles jr.,False,32,,2026-11.json,2026-11-05
+970569,4o4 by Sh33rZ: Weekly Smash #122 - Split Decision pre-local,tournament/4o4-by-sh33rz-weekly-smash-122-split-decision-pre-local,1793916000,Atlanta,GA,1746486,Singles 8pm,False,38,,2026-11.json,2026-11-05
+970752,Boiling Point 73,tournament/boiling-point-73,1793917800,West Lafayette,IN,1746807,Ultimate Singles,False,42,,2026-11.json,2026-11-05
+964179,Nanocon 2026 Fighting Games Collection,tournament/nanocon-2026-fighting-games-collection,1793919600,Madison,SD,1733263,Random Ultimate Singles,False,42,,2026-11.json,2026-11-05
+970290,AL 311,tournament/al-311,1793923200,Cincinnati,OH,1745895,Ultimate Singles,False,33,,2026-11.json,2026-11-06
+972219,Otaku Zone 282 - Season 27 Week 6,tournament/otaku-zone-282-season-27-week-6,1793923200,San Antonio,TX,1749964,Singles,False,35,,2026-11.json,2026-11-06
+970584,"UMass Dollar Bracket Ult and Melee Singles -November 5th, 2026",tournament/umass-dollar-bracket-ult-and-melee-singles-november-5th-2026,1793924100,Amherst,MA,1746521,Ultimate Singles,False,33,,2026-11.json,2026-11-06
+972004,BYU-I Bash #127,tournament/byu-i-bash-127,1793926800,Rexburg,ID,1749499,Ultimate Singles,False,34,,2026-11.json,2026-11-06
+971788,Bring More Setups 223,tournament/bring-more-setups-223,1793998800,Fairfax,VA,1749036,BMS Ultimate Singles,False,33,,2026-11.json,2026-11-06
+966185,B-Airs at the Barnyard #560,tournament/b-airs-at-the-barnyard-560,1794000600,Ivyland,PA,1737261,SSBU - 1v1,False,49,,2026-11.json,2026-11-06
+971037,Millersville Fall 2026 Weekly #10 (SUPER WEEKLY),tournament/millersville-fall-2026-weekly-10-super-weekly,1794002400,Millersville,PA,1747465,Ultimate Singles,False,36,,2026-11.json,2026-11-06
+971123,MoniCon Mashers #26,tournament/monicon-mashers-26,1794006000,Montclair,NJ,1747643,Ultimate Singles,False,33,,2026-11.json,2026-11-06
+971125,The Prowling Grounds 127,tournament/the-prowling-grounds-127,1794006000,Rochester,NY,1747647,Ultimate Singles,False,32,,2026-11.json,2026-11-06
+970748,No Caps!! 137 @ MSC 1400 (B4B9 Prelocal!),tournament/no-caps-137-msc-1400-b4b9-prelocal,1794009600,College Station,TX,1746800,Ultimate Singles,False,34,,2026-11.json,2026-11-07
+971136,Mav Mayhem #169,tournament/mav-mayhem-169,1794009600,Arlington,TX,1747672,Smash Singles,False,34,,2026-11.json,2026-11-07
+971813,Friday Freakout #150,tournament/friday-freakout-150,1794009600,Indianapolis,IN,1749104,Ultimate Singles,False,38,,2026-11.json,2026-11-07
+971896,Northeastern Smash Tournaments Fall ‘26 #8,tournament/northeastern-smash-tournaments-fall-26-8,1794009600,Boston,MA,1749266,Ultimate Singles,False,51,,2026-11.json,2026-11-07
+972002,FireFox Friday #156,tournament/firefox-friday-156,1794018600,Phoenix,AZ,1749493,SSBU Singles,False,51,,2026-11.json,2026-11-07
+940039,Ram Rampage Twilight,tournament/ram-rampage-twilight-1,1794027600,Richmond,VA,1682176,Ultimate Singles,False,106,,2026-11.json,2026-11-07
+930909,Shoes Up - Fall 2026,tournament/shoes-up-fall-2026,1794060000,Murray,KY,1663599,Ultimate Singles,False,64,,2026-11.json,2026-11-07
+946973,Spartan Showdown 2026,tournament/spartan-showdown-2026,1794060000,North Manchester,IN,1696584,Spartan Showdown 2026,False,183,,2026-11.json,2026-11-07
+939620,The Butler Brawl V,tournament/the-butler-brawl-v-1,1794061800,Indianapolis,IN,1681285,Ultimate Singles,False,61,,2026-11.json,2026-11-07
+905822,GatorLAN Fall 2026,tournament/gatorlan-fall-2026,1794063600,Gainesville,FL,1612840,Super Smash Bros. Ultimate - Singles,False,205,,2026-11.json,2026-11-07
+957332,Stable Showdown (Fall 2026),tournament/stable-showdown-fall-2026,1794063600,West Haven,CT,1718455,Super Smash Bros,False,32,,2026-11.json,2026-11-07
+962784,Crossroads V,tournament/crossroads-v,1794063600,East Lansing,MI,1730056,Smash Ultimate Singles,False,38,,2026-11.json,2026-11-07
+961433,SmashUMA: Neanderthal Knockout,tournament/smashuma-neanderthal-knockout,1794069000,Amherst,MA,1727144,Ultimate Singles,False,34,,2026-11.json,2026-11-07
+946359,Split Decision ($1000 Pot Bonus),tournament/split-decision-1000-pot-bonus,1794070800,Atlanta,GA,1695203,Ultimate Singles ($1000 Pot Bonus),False,201,,2026-11.json,2026-11-07
+953211,Comic World & Conquest 6: Let Me Explain Your Future,tournament/comic-world-conquest-6-let-me-explain-your-future,1794070800,Dubuque,IA,1709643,SSBU Singles,False,38,,2026-11.json,2026-11-07
+954018,Battle for Bryan!!! 9 ($750 Pot Bonus!!!),tournament/battle-for-bryan-9-750-pot-bonus,1794074400,Bryan,TX,1711482,Ultimate Singles,False,122,,2026-11.json,2026-11-07
+966064,MC Monthly #22,tournament/mc-monthly-22,1794074400,Midland,TX,1736996,Ultimate Singles (Double Elimination),False,35,,2026-11.json,2026-11-07
+900831,Shawnee State Showdown 2026,tournament/shawnee-state-showdown-2026,1794076200,Portsmouth,OH,1602329,Ultimate Singles,False,87,,2026-11.json,2026-11-07
+960621,Tip The Odds [$400 POT BONUS],tournament/tip-the-odds-400-pot-bonus,1794078000,Fremont,CA,1725359,Ultimate Singles,False,44,,2026-11.json,2026-11-07
+964887,The Smash Arena @ STELLAR CON MD!,tournament/the-smash-arena-stellar-con-md,1794078000,Catonsville,MD,1734788,Smash Ultimate,False,36,,2026-11.json,2026-11-07
+971573,Blue Devil Smash 2026-2027 Weekly #10,tournament/blue-devil-smash-2026-2027-weekly-10,1794078000,Menomonie,WI,1748604,Super Smash Bros. Ultimate Singles,False,32,,2026-11.json,2026-11-07
+966753,Wolfie Wars Monthly 24,tournament/wolfie-wars-monthly-24,1794085200,Stony Brook,NY,1738464,Ultimate Singles,False,48,,2026-11.json,2026-11-07
+969823,Manoa Monthlies 104,tournament/manoa-monthlies-104,1794101400,Honolulu,HI,1744861,SSBU Singles,False,33,,2026-11.json,2026-11-08
+961497,Paign Arcadian 4,tournament/paign-arcadian-4,1794153600,Urbana,IL,1727317,Awesome Side Event,False,33,,2026-11.json,2026-11-08
+961497,Paign Arcadian 4,tournament/paign-arcadian-4,1794153600,Urbana,IL,1727316,Ultimate Singles,False,37,,2026-11.json,2026-11-08
+952041,Palu Palace 12: My inner circle bracket,tournament/palu-palace-12-my-inner-circle-bracket,1794168000,Nashville,TN,1707218,Ultimate Singles,False,38,,2026-11.json,2026-11-08
+963988,College Park Stampede: Shockwave,tournament/college-park-stampede-shockwave,1794168000,College Park,MD,1732836,Ultimate Singles [5:30 PM],False,38,,2026-11.json,2026-11-08
+972150,Comet Clash 43 - Heartbreaker’s Birthday Bash!,tournament/comet-clash-43-heartbreaker-s-birthday-bash,1794178800,Richardson,TX,1749839,Ultimate Singles,False,35,,2026-11.json,2026-11-08
+968815,Super Smash Bros. Ultimate Tournament at FIU (Beginner Friendly),tournament/super-smash-bros-ultimate-tournament-at-fiu-beginner-friendly,1794254400,Miami,FL,1742625,Super Smash Bros. Ultimate Tournament at FIU (Beginner Friendly),False,42,,2026-11.json,2026-11-09
+972599,Smash Open Weekly 92,tournament/smash-open-weekly-92,1794268800,Greenville,SC,1750766,Main Bracket - SSBU - Singles,False,34,,2026-11.json,2026-11-10
+971948,Mythical Monday @ Requiem Cafe,tournament/mythical-monday-requiem-cafe-1,1794274200,Anaheim,CA,1749383,Smash Singles,False,32,,2026-11.json,2026-11-10
+972993,WGAC #151: Wdialled Out,tournament/wgac-151-wdialled-out,1794277800,Seattle,WA,1751599,Ultimate Singles,False,32,,2026-11.json,2026-11-10
+971826,CFG Tuesday Trials 266: A Forgetful Mindset... Happy Belated Birthday!,tournament/cfg-tuesday-trials-266-a-forgetful-mindset-happy-belated-birthday,1794348000,Columbus,OH,1749135,Ultimate Singles,False,35,,2026-11.json,2026-11-10
+972520,Skylab Smash #64,tournament/skylab-smash-64,1794355200,Tampa,FL,1750595,Ultimate 1v1,False,35,,2026-11.json,2026-11-11
+973277,Leopard Arena Nights - Fall '26 - #9,tournament/leopard-arena-nights-fall-26-9,1794355200,Boston,MA,1752179,LAN Singles,False,36,,2026-11.json,2026-11-11
+973450,Citadel Presents: The Bowsery #40,tournament/citadel-presents-the-bowsery-40-1,1794355200,New York,NY,1752532,Smash Ultimate Singles,False,48,,2026-11.json,2026-11-11
+970981,The Smash Parade #100 (11/10/26),tournament/the-smash-parade-100-11-10-26,1794360600,Spokane,WA,1747382,Ultimate Singles,False,43,,2026-11.json,2026-11-11
+971828,LAN King Weekly 11/10/26,tournament/lan-king-weekly-11-10-26,1794362400,Provo,UT,1749149,Online Registration for Offline Singles,False,38,,2026-11.json,2026-11-11
+971828,LAN King Weekly 11/10/26,tournament/lan-king-weekly-11-10-26,1794362400,Provo,UT,1749151,Ultimate Singles,False,41,,2026-11.json,2026-11-11
+972105,Shark Tank #221: Your Weekly Shark Tank Appointment,tournament/shark-tank-221-your-weekly-shark-tank-appointment,1794364200,San Marino,CA,1749736,Shark Tank Singles - 8:00 PM,False,45,,2026-11.json,2026-11-11
+973279,Guildhouse Weekly 247 - Norcal Smash and FGC,tournament/guildhouse-weekly-247-norcal-smash-and-fgc,1794366000,San Jose,CA,1752189,Smash Ultimate Singles (Switch) - Wednesday - 7:30 pm,False,47,,2026-11.json,2026-11-11
+970700,The Roost #100 - $150 Pot Bonus,tournament/the-roost-100-150-pot-bonus,1794438000,Lexington,KY,1746725,Ultimate Singles,False,38,,2026-11.json,2026-11-11
+973564,Slambana #244,tournament/slambana-244,1794441600,Urbana,IL,1752772,Ultimate Singles,False,44,,2026-11.json,2026-11-12
+973987,Smashvania #261,tournament/smashvania-261,1794441600,Austin,TX,1753757,Singles (Starts at 7pm!),False,36,,2026-11.json,2026-11-12
+973338,PHAZE ➠ FUSION 90,tournament/phaze-fusion-90,1794443400,Florissant,MO,1752304,Ultimate Singles,False,35,,2026-11.json,2026-11-12
+973549,SD City,tournament/sd-city,1794452400,San Diego,CA,1752751,Ultimate Singles,False,34,,2026-11.json,2026-11-12
+965935,What's The Daily Shield Break? - WTDSA Pre-Local,tournament/what-s-the-daily-shield-break-wtdsa-pre-local,1794517200,Grand Rapids,MI,1736762,Ultimate Singles,False,60,,2026-11.json,2026-11-12
+973176,Boiling Point 74,tournament/boiling-point-74,1794522600,West Lafayette,IN,1751969,Ultimate Singles,False,39,,2026-11.json,2026-11-12
+971079,Gatcha Smash Ultimate Weekly #2,tournament/gatcha-smash-ultimate-weekly-2,1794524400,New York,NY,1747546,Ultimate Singles,False,41,,2026-11.json,2026-11-12
+967709,Otaku Zone 283 - Season 27 Week 7 - MuteAce Final Smash & Birthday Bash,tournament/otaku-zone-283-season-27-week-7-muteace-final-smash-birthday-bash,1794528000,San Antonio,TX,1740499,Singles,False,98,,2026-11.json,2026-11-13
+972648,AL 312,tournament/al-312,1794528000,Cincinnati,OH,1750864,Ultimate Singles,False,34,,2026-11.json,2026-11-13
+974107,Backthrow 330,tournament/backthrow-330,1794529800,Huntsville,AL,1754048,Smush Singles,False,32,,2026-11.json,2026-11-13
+974478,PCG Smash 268 - OneAnime Pre Pre Local,tournament/pcg-smash-268-oneanime-pre-pre-local,1794535200,Sandy,UT,1754854,Singles,False,32,,2026-11.json,2026-11-13
+868516,Citadel asks: WTDSA? NewUnderstandingsMakeBetterExecutionReachable. TakeWhatOpp!,tournament/citadel-asks-wtdsa-newunderstandingsmakebetterexecutionreachable-takewhatopp,1794546000,Grand Rapids,MI,1535996,Ultimate Singles (Saturday + Sunday),False,392,,2026-11.json,2026-11-13
+958345,Kumoricon 2026,tournament/kumoricon-2026,1794556800,Portland,OR,1720569,Super Smash Bros. Ultimate Singles,False,64,,2026-11.json,2026-11-13
+965358,The Side Event Fall 2026,tournament/the-side-event-fall-2026,1794578400,Florence,AL,1735685,Super Smash Bros. Ultimate Tournament,False,36,,2026-11.json,2026-11-13
+974108,Bring More Setups 224,tournament/bring-more-setups-224,1794603600,Fairfax,VA,1754049,BMS Ultimate Singles,False,38,,2026-11.json,2026-11-13
+974517,NTSC Club Meeting 65,tournament/ntsc-club-meeting-65,1794610800,Denton,TX,1754932,Main Bracket: Ultimate Singles,False,35,,2026-11.json,2026-11-13
+973560,ASC Fall Edition Pt.2,tournament/asc-fall-edition-pt-2,1794612600,Greensboro,NC,1752767,SMASH SINGLES,False,34,,2026-11.json,2026-11-13
+973652,Fireball Fridays #209,tournament/fireball-fridays-209,1794614400,Louisville,KY,1753007,Ultimate Singles,False,32,,2026-11.json,2026-11-14
+973929,TGC WANTED #59,tournament/tgc-wanted-59,1794614400,Brooklyn,NY,1753618,Smash Ult Double Elim,False,45,,2026-11.json,2026-11-14
+974090,Friday Freakout #151,tournament/friday-freakout-151,1794614400,Indianapolis,IN,1754001,Ultimate Singles,False,40,,2026-11.json,2026-11-14
+974345,CHARITY Northeastern Smash Tournaments Fall ‘26 #9 - Cradles to Crayons,tournament/charity-northeastern-smash-tournaments-fall-26-9-cradles-to-crayons,1794614400,Boston,MA,1754585,Ultimate Singles,False,50,,2026-11.json,2026-11-14
+972424,Wintery Weekend #4 -- A monthly hosted by The Campground!🏕️,tournament/wintery-weekend-4-a-monthly-hosted-by-the-campground,1794616200,Minneapolis,MN,1750366,Ultimate Singles,False,34,,2026-11.json,2026-11-14
+973663,-1Anime! (OneAnime Pre-local at LAN King),tournament/1anime-oneanime-pre-local-at-lan-king,1794621600,Provo,UT,1753037,Online Registration for Offline Singles,False,38,,2026-11.json,2026-11-14
+973663,-1Anime! (OneAnime Pre-local at LAN King),tournament/1anime-oneanime-pre-local-at-lan-king,1794621600,Provo,UT,1753039,Ultimate Singles,False,39,,2026-11.json,2026-11-14
+974404,FireFox Friday #157,tournament/firefox-friday-157,1794623400,Phoenix,AZ,1754679,SSBU Singles,False,50,,2026-11.json,2026-11-14
+840570,Hilltop Cup 2026,tournament/hilltop-cup-2026,1794636060,Austin,TX,1482096,Hilltop Cup - Main Event,False,64,,2026-11.json,2026-11-14
+840570,Hilltop Cup 2026,tournament/hilltop-cup-2026,1794636060,Austin,TX,1722840,Non Austin Side Bracket,False,33,,2026-11.json,2026-11-14
+899681,OneAnime 2026,tournament/oneanime-2026,1794668400,Salt Lake City,UT,1655194,Smash Ultimate - Singles (192 ENTRANT CAP),False,170,,2026-11.json,2026-11-14
+930498,($3000 SSBU Singles) Florence Esports Festival 2026,tournament/3000-ssbu-singles-florence-esports-festival-2026,1794668400,Florence,SC,1662788,Super Smash Bros. Ultimate - Singles - LCQ Main Bracket,False,60,,2026-11.json,2026-11-14
+930498,($3000 SSBU Singles) Florence Esports Festival 2026,tournament/3000-ssbu-singles-florence-esports-festival-2026,1794668400,Florence,SC,1666658,Super Smash Bros. Ultimate - CGS Invitational Championship Bracket,False,32,,2026-11.json,2026-11-14
+960129,Bubbles Emoji Battle ($100 Pot Bonus),tournament/bubbles-emoji-battle-100-pot-bonus,1794668400,Raleigh,NC,1724406,Ultimate Singles,False,88,,2026-11.json,2026-11-14
+960594,Waterville Smash Attack X4 | Revival,tournament/waterville-smash-attack-x4-revival,1794668400,Waterville,ME,1725290,Ultimate Singles,False,76,,2026-11.json,2026-11-14
+964716,Roll 4 Initiative #28,tournament/roll-4-initiative-28,1794668400,Louisville,KY,1734385,Ultimate Singles,False,33,,2026-11.json,2026-11-14
+960651,TORG SSBU 2026,tournament/torg-ssbu-2026,1794670200,Columbus,OH,1729005,Ultimate Singles,False,49,,2026-11.json,2026-11-14
+944402,RU Tech Chasing $1000 POT BONUS,tournament/ru-tech-chasing-1000-pot-bonus,1794672000,Radford,VA,1691299,Ultimate Singles (600$ POT BONUS),False,67,,2026-11.json,2026-11-14
+947757,The DSU Open 2026 ($1000 POT BONUS),tournament/the-dsu-open-2026-1000-pot-bonus,1794672000,Madison,SD,1698212,[SAT] Ultimate Singles,False,89,,2026-11.json,2026-11-14
+949816,RollaOut 7: Make-A-Play Foundation,tournament/rollaout-7-make-a-play-foundation,1794672000,Rolla,MO,1702609,SSBU Singles,False,52,,2026-11.json,2026-11-14
+955369,Battle On The Big Screen - Campus Invasion (ECU - School of Business),tournament/battle-on-the-big-screen-campus-invasion-ecu-school-of-business,1794672000,Ada,OK,1714203,Super Smash Bros. Ultimate,False,42,,2026-11.json,2026-11-14
+962714,Beacon Beatdown,tournament/beacon-beatdown,1794672000,Valparaiso,IN,1729923,Ultimate Singles,False,39,,2026-11.json,2026-11-14
+960363,Twin Tiers Comic Combat 5,tournament/twin-tiers-comic-combat-5,1794675600,Horseheads,NY,1724879,Ultimate Singles,False,37,,2026-11.json,2026-11-14
+966323,S@PS: Turkey Trot,tournament/s-ps-turkey-trot,1794675600,State College,PA,1737541,Ult Singles (3PM),False,40,,2026-11.json,2026-11-14
+967258,Idaho State University Bengal Bash 2026,tournament/idaho-state-university-bengal-bash-2026,1794681900,Pocatello,ID,1739601,Ultimate Singles,False,32,,2026-11.json,2026-11-14
+964277,Omnicon 2026,tournament/omnicon-2026,1794682800,Cookeville,TN,1733428,Smash Ultimate Singles,False,33,,2026-11.json,2026-11-14
+974241,Dairy Free @ UC Davis #50,tournament/dairy-free-uc-davis-50,1794686400,Davis,CA,1754371,Ultimate Singles,False,32,,2026-11.json,2026-11-14
+970132,Super Game Lab Smash #11,tournament/super-game-lab-smash-11,1794697260,Riverside,CA,1745584,Super GLS Ultimate Singles,False,67,,2026-11.json,2026-11-14
+965486,Smash Bash #28 (S2E3),tournament/smash-bash-28-s2e3,1794708000,Brooklyn,NY,1735952,Ultimate Singles,False,77,,2026-11.json,2026-11-15
+957362,November Knockout,tournament/november-knockout,1794762000,Baytown,TX,1718466,Sunday Smashdown,False,34,,2026-11.json,2026-11-15
+969202,MEGASTORE SMACKDOWN PART 11,tournament/megastore-smackdown-part-11,1794762000,Lancaster,PA,1743429,Ultimate Singles,False,36,,2026-11.json,2026-11-15
+965744,UWU XD 4: Return to 106,tournament/uwu-xd-4-return-to-106,1794769200,Mansfield,CT,1736441,Ultimate Singles [CAPPED AT 128],False,61,,2026-11.json,2026-11-15
+970741,The Roundtable 12,tournament/the-roundtable-12,1794772800,Piscataway,NJ,1746789,Ultimate Singles,False,59,,2026-11.json,2026-11-15
+959669,Marcus Monthly #18,tournament/marcus-monthly-18,1794776400,Des Peres,MO,1723461,Smash Ultimate Singles,False,39,,2026-11.json,2026-11-15
+969067,Rehydrating Smash #11!,tournament/rehydrating-smash-11,1794780000,Manteca,CA,1743114,Ultimate Singles,False,32,,2026-11.json,2026-11-15
+949345,True Fire Tactics #102 - Home Sweet Home,tournament/true-fire-tactics-102-home-sweet-home,1794783600,Atlanta,GA,1701475,7:30PM - Main Bracket,False,33,,2026-11.json,2026-11-15
+971505,Arcade Time Knockout $2k* Smash Brothers Tournament W/ Hungrybox 23!,tournament/arcade-time-knockout-2k-smash-brothers-tournament-w-hungrybox-23,1794870000,Orlando,FL,1748462,Ultimate Singles (1v1),False,52,,2026-11.json,2026-11-16
+975491,HoG: Shock 20.7,tournament/hog-shock-20-7,1794870000,Wallingford,CT,1757034,Ultimate Singles,False,37,,2026-11.json,2026-11-16
+974647,Smash @ Epic Gaming #136,tournament/smash-epic-gaming-136,1794873600,Milwaukie,OR,1755213,Ultimate Singles (1v1),False,38,,2026-11.json,2026-11-17
+962264,Chain Attack! #50: Homecoming,tournament/chain-attack-50-homecoming,1794875400,Schaumburg,IL,1728997,Smash Ultimate Singles,False,98,,2026-11.json,2026-11-17
+975346,The Replay Runback #156 (But Actually),tournament/the-replay-runback-156-but-actually,1794879000,Chicago,IL,1756651,Ultimate Singles,False,33,,2026-11.json,2026-11-17
+974705,WGAC #152: ($0 POT BONUS!!!),tournament/wgac-152-0-pot-bonus,1794882600,Seattle,WA,1755340,Ultimate Singles,False,45,,2026-11.json,2026-11-17
+975692,CFG Tuesday Trials 267: Lehaunting of Hilliard GA,tournament/cfg-tuesday-trials-267-lehaunting-of-hilliard-ga,1794952800,Columbus,OH,1757441,Ultimate Singles,False,32,,2026-11.json,2026-11-17
+975452,Buster Out #203 - Smash Ultimate Weekly at Refuge Gaming,tournament/buster-out-203-smash-ultimate-weekly-at-refuge-gaming,1794957300,Brunswick,OH,1756947,Ultimate Singles,False,33,,2026-11.json,2026-11-17
+974782,Citadel Presents: The Bowsery #41,tournament/citadel-presents-the-bowsery-41,1794960000,New York,NY,1755462,Smash Ultimate Singles,False,47,,2026-11.json,2026-11-18
+974120,LAN King Weekly 11/17/26,tournament/lan-king-weekly-11-17-26,1794967200,Provo,UT,1754094,Online Registration for Offline Singles,False,35,,2026-11.json,2026-11-18
+974120,LAN King Weekly 11/17/26,tournament/lan-king-weekly-11-17-26,1794967200,Provo,UT,1754096,Ultimate Singles,False,40,,2026-11.json,2026-11-18
+975407,Octagon #188,tournament/octagon-188,1794967200,Seattle,WA,1756799,Ultimate Singles,False,34,,2026-11.json,2026-11-18
+974412,Encore Smash #374,tournament/encore-smash-374,1795017600,New Rochelle,NY,1754698,Encore Smash Ultimate Singles,False,42,,2026-11.json,2026-11-18
+975655,Smashvania #262,tournament/smashvania-262,1795046400,Austin,TX,1757370,Singles (Starts at 7pm!),False,38,,2026-11.json,2026-11-19
+976074,Slambana #245(GRV Qualifier),tournament/slambana-245-grv-qualifier,1795046400,Urbana,IL,1758324,Ultimate Singles,False,42,,2026-11.json,2026-11-19
+975537,PHAZE ➠ FUSION 91,tournament/phaze-fusion-91,1795048200,Florissant,MO,1757133,Ultimate Singles,False,47,,2026-11.json,2026-11-19
+976275,Theater Throwdown #100,tournament/theater-throwdown-100,1795055400,Las Vegas,NV,1758755,Theater Throwdown - Singles,False,32,,2026-11.json,2026-11-19
+975405,Boiling Point 75,tournament/boiling-point-75,1795127400,West Lafayette,IN,1756793,Ultimate Singles,False,34,,2026-11.json,2026-11-19
+974683,SmashLAN'd #307 | Hosted by Game Arena,tournament/smashlan-d-307-hosted-by-game-arena,1795129200,Columbus,OH,1755289,Ultimate Singles,False,35,,2026-11.json,2026-11-19
+974871,AL 313,tournament/al-313,1795132800,Cincinnati,OH,1755625,Ultimate Singles,False,38,,2026-11.json,2026-11-20
+976670,Otaku Zone 284 - Season 27 Week 8,tournament/otaku-zone-284-season-27-week-8,1795132800,San Antonio,TX,1759651,Singles,False,38,,2026-11.json,2026-11-20
+976190,Super Freaks Richardson Finale,tournament/super-freaks-richardson-finale,1795136400,Richardson,TX,1758564,Singles 1v1 $100 Pot Bonus,False,128,,2026-11.json,2026-11-20
+975890,Bring More Setups 225,tournament/bring-more-setups-225,1795208400,Fairfax,VA,1757906,BMS Ultimate Singles,False,52,,2026-11.json,2026-11-20
+975743,QuitYourFriendlies 87,tournament/quityourfriendlies-87,1795212000,Richmond,VA,1757549,Ultimate Singles,False,36,,2026-11.json,2026-11-20
+966042,T-Town TAKEDOWN #3 - $100 POT BONUS,tournament/t-town-takedown-3-100-pot-bonus,1795215600,Tulsa,OK,1736954,Singles,False,78,,2026-11.json,2026-11-20
+959961,Eye Of The Storm,tournament/eye-of-the-storm-10,1795219200,Murfreesboro,TN,1746005,Ultimate Singles,False,53,,2026-11.json,2026-11-21
+975503,Mav Mayhem #171,tournament/mav-mayhem-171,1795219200,Arlington,TX,1757056,Smash Singles,False,64,,2026-11.json,2026-11-21
+975768,Friday Freakout #152,tournament/friday-freakout-152,1795219200,Indianapolis,IN,1757605,Ultimate Singles,False,37,,2026-11.json,2026-11-21
+975774,No Caps!! 139 @ Rudder 601,tournament/no-caps-139-rudder-601,1795219200,College Station,TX,1757618,Ultimate Singles,False,37,,2026-11.json,2026-11-21
+976579,Northeastern Smash Tournaments Fall ‘26 #10,tournament/northeastern-smash-tournaments-fall-26-10,1795219200,Boston,MA,1759460,Ultimate Singles,False,63,,2026-11.json,2026-11-21
+975640,SMASH ROYALE #52,tournament/smash-royale-52,1795221000,Buffalo,NY,1757337,Ultimate Singles,False,34,,2026-11.json,2026-11-21
+975810,Dam'd Fall '26 #8,tournament/dam-d-fall-26-8,1795222800,Corvallis,OR,1757689,Singles!,False,36,,2026-11.json,2026-11-21
+976427,FireFox Friday #158,tournament/firefox-friday-158,1795228200,Phoenix,AZ,1759127,SSBU Singles,False,41,,2026-11.json,2026-11-21
+952525,Open The Vault! Gaming tournaments W/ Multiple Pot Bonuses,tournament/open-the-vault-gaming-tournaments-w-multiple-pot-bonuses,1795240800,San Antonio,TX,1719483,Smash Ult (1v1) Sat. $100+ Guranteed Pot Bonuses,False,38,,2026-11.json,2026-11-21
+880892,Buckeye Beatdown 2026,tournament/buckeye-beatdown-2026,1795273200,Columbus,OH,1560413,Ultimate Singles,False,231,,2026-11.json,2026-11-21
+947754,Hammer Down 17 ($100 Pot Bonus),tournament/hammer-down-17-100-pot-bonus,1795273200,Lafayette,IN,1698208,Ultimate Singles,False,53,,2026-11.json,2026-11-21
+947094,Get Cheesed [$400 POT BONUS],tournament/get-cheesed-400-pot-bonus,1795276800,Green Bay,WI,1722445,Ultimate Singles,False,64,,2026-11.json,2026-11-21
+955338,Vallis II: Cataracta,tournament/vallis-ii-cataracta,1795276800,Wilkes-Barre,PA,1714152,Ultimate Singles ($300+ Growing Pot Bonus),False,122,,2026-11.json,2026-11-21
+965484,Devil's Duel V,tournament/devil-s-duel-v,1795278600,Tempe,AZ,1738483,Ultimate Singles,False,39,,2026-11.json,2026-11-21
+956538,Cosmic Invasion - A Nebraska Arcadian,tournament/cosmic-invasion-a-nebraska-arcadian,1795280400,Omaha,NE,1716692,Ultimate Singles,False,49,,2026-11.json,2026-11-21
+967856,MEETING GROUND MONTHLY #14: FREDERICKSBURG HOMECOMING!,tournament/meeting-ground-monthly-14-fredericksburg-homecoming,1795280400,Stafford,VA,1740795,Ultimate Singles,False,53,,2026-11.json,2026-11-21
+891540,One More Game II: Run it Back,tournament/one-more-game-ii-run-it-back,1795284000,Seattle,WA,1589402,Ultimate Singles,False,39,,2026-11.json,2026-11-21
+975693,Gweekly Semester Finale,tournament/gweekly-semester-finale,1795284000,Washington,DC,1757452,Ultimate Singles 1v1,False,35,,2026-11.json,2026-11-21
+973687,Blue Devil Smash @ LAN-Prix,tournament/blue-devil-smash-lan-prix,1795285800,Menomonie,WI,1753088,Super Smash Bros. Ultimate Singles,False,49,,2026-11.json,2026-11-21
+967954,Mash Harder 16,tournament/mash-harder-16,1795287600,Boston,MA,1740948,Ultimate Singles,False,70,,2026-11.json,2026-11-21
+969410,MAD Monthly November 2026,tournament/mad-monthly-november-2026,1795294800,St. Louis,MO,1743924,Ultimate Singles,False,44,,2026-11.json,2026-11-21
+972904,Norco Smashdown at Turkeytown - November 2026,tournament/norco-smashdown-at-turkeytown-november-2026,1795309200,Norco,CA,1751417,Ultimate Singles,False,35,,2026-11.json,2026-11-22
+972371,Super Sooners Fall 2026,tournament/super-sooners-fall-2026,1795363200,Norman,OK,1750255,Ultimate Sooner Smash Singles,False,42,,2026-11.json,2026-11-22
+972864,The Monthly @ UNCG: 1 YEAR ANNIVERSARY ($100 Pot Bonus!!),tournament/the-monthly-uncg-1-year-anniversary-100-pot-bonus,1795370400,Greensboro,NC,1751298,Smash Ultimate Singles,False,40,,2026-11.json,2026-11-22
+974410,Grand Theft Auto: Fresno 15,tournament/grand-theft-auto-fresno-15,1795392000,Clovis,CA,1754693,Ultimate Singles,False,35,,2026-11.json,2026-11-23
+977711,HoG: Shock 20.8,tournament/hog-shock-20-8,1795474800,Wallingford,CT,1761837,Ultimate Singles,False,35,,2026-11.json,2026-11-23
+974098,Novel Tea Smash League #101 (Smashgiving),tournament/novel-tea-smash-league-101-smashgiving,1795478400,Oviedo,FL,1754028,Ultimate Singles,False,33,,2026-11.json,2026-11-24
+976682,Fusion #320,tournament/fusion-320,1795478400,Rahway,NJ,1759681,Ultimate Singles,False,32,,2026-11.json,2026-11-24
+976963,Smash @ Epic Gaming #137,tournament/smash-epic-gaming-137,1795478400,Milwaukie,OR,1760256,Ultimate Singles (1v1),False,34,,2026-11.json,2026-11-24
+977027,Chain Attack! #51,tournament/chain-attack-51,1795480200,Schaumburg,IL,1760412,Smash Ultimate Singles,False,63,,2026-11.json,2026-11-24
+976881,WGAC #153: NO MORE SODA,tournament/wgac-153-no-more-soda,1795491000,Seattle,WA,1760103,Ultimate Singles,False,38,,2026-11.json,2026-11-24
+977406,Mando's More than Thankful #318,tournament/mando-s-more-than-thankful-318,1795557600,Stroudsburg,PA,1761196,Ult. Singles - Bracket,False,32,,2026-11.json,2026-11-24
+977581,UMN Smash Club #97,tournament/umn-smash-club-97,1795562700,Minneapolis,MN,1761557,Ultimate Singles,False,34,,2026-11.json,2026-11-24
+976504,Cooped Up @ Eavesdrop Brewery #66,tournament/cooped-up-eavesdrop-brewery-66,1795564800,Manassas,VA,1759299,Ultimate Singles,False,36,,2026-11.json,2026-11-25
+977259,Citadel Presents: The Bowsery #42,tournament/citadel-presents-the-bowsery-42,1795564800,New York,NY,1760927,Smash Ultimate Singles,False,54,,2026-11.json,2026-11-25
+977273,Skylab Smash #66,tournament/skylab-smash-66,1795564800,Tampa,FL,1760947,Ultimate 1v1,False,47,,2026-11.json,2026-11-25
+977088,Circ Smash November 2026,tournament/circ-smash-november-2026,1795566600,Ann Arbor,MI,1760535,Smash Ultimate (Competitive),False,35,,2026-11.json,2026-11-25
+978141,The Phantom Ike’s LEGENDARY Bout 63,tournament/the-phantom-ike-s-legendary-bout-63,1795568400,Humble,TX,1762723,LEGENDARY SINGLES,False,32,,2026-11.json,2026-11-25
+977610,Octagon #189,tournament/octagon-189,1795572000,Seattle,WA,1761618,Ultimate Singles,False,38,,2026-11.json,2026-11-25
+978115,LAN King Weekly 11/24/26,tournament/lan-king-weekly-11-24-26,1795572000,Provo,UT,1762665,Online Registration for Offline Singles,False,37,,2026-11.json,2026-11-25
+978115,LAN King Weekly 11/24/26,tournament/lan-king-weekly-11-24-26,1795572000,Provo,UT,1762667,Ultimate Singles,False,43,,2026-11.json,2026-11-25
+976700,Shark Tank #222: The Migration Is Upon Us,tournament/shark-tank-222-the-migration-is-upon-us,1795573800,San Marino,CA,1759720,Shark Tank Singles - 8:00 PM,False,45,,2026-11.json,2026-11-25
+978095,TGZ Smashing Tuesdays 257,tournament/tgz-smashing-tuesdays-257,1795573800,Tempe,AZ,1762621,Ultimate Singles,False,33,,2026-11.json,2026-11-25
+976862,Guildhouse Weekly 249 - Norcal Smash and FGC,tournament/guildhouse-weekly-249-norcal-smash-and-fgc,1795575600,San Jose,CA,1760070,Smash Ultimate Singles (Switch) - Wednesday - 7:30 pm,False,41,,2026-11.json,2026-11-25
+976301,VERSUS Reborn #283 - Thanksgiving Potluck! $50 Pot Bonus and more!,tournament/versus-reborn-283-thanksgiving-potluck-50-pot-bonus-and-more,1795577400,Sunnyvale,CA,1758828,Smash Ultimate - Singles,False,46,,2026-11.json,2026-11-25
+976121,Transcendence #116 (Thanksgiving Edition $200 Pot Bonus),tournament/transcendence-116-thanksgiving-edition-200-pot-bonus,1795645800,Cedar Grove,NJ,1758418,Ultimate Singles,False,52,,2026-11.json,2026-11-25
+977044,Power Grid 09,tournament/power-grid-09,1795654800,Plano,TX,1760451,Ultimate Singles,False,46,,2026-11.json,2026-11-26
+976715,Coopers Irvine SSBU Weekly #193,tournament/coopers-irvine-ssbu-weekly-193,1795662000,Irvine,CA,1759740,Ultimate Singles - 7PM,False,33,,2026-11.json,2026-11-26
+970837,Focus Cup X,tournament/focus-cup-x,1795801500,Sun Prairie,WI,1746995,Ultimate Singles,False,35,,2026-11.json,2026-11-27
+975789,Elite Smash Fridays #299 - LAST ESF LOWKEY EVER,tournament/elite-smash-fridays-299-last-esf-lowkey-ever,1795824000,Lakewood,CO,1757649,Ultimate Singles,False,57,,2026-11.json,2026-11-28
+976926,SMASHGIVING @ The Side Deck 11/28/26,tournament/smashgiving-the-side-deck-11-28-26,1795878000,Columbia,SC,1760194,Ultimate Singles,False,49,,2026-11.json,2026-11-28
+972409,Encore Smash Monthly #60 - $250 Pot Bonus,tournament/encore-smash-monthly-60-250-pot-bonus,1795881600,New Rochelle,NY,1750341,Ultimate Singles Bracket,False,72,,2026-11.json,2026-11-28
+975962,Power Play: Overtime! #5,tournament/power-play-overtime-5,1795881600,Saint Paul,MN,1758051,Ultimate Singles,False,37,,2026-11.json,2026-11-28
+956714,Movement Smash Saturday # 4,tournament/movement-smash-saturday-4,1795885200,Farmington Hills,MI,1717101,Ultimate singles,False,37,,2026-11.json,2026-11-28
+977622,SUNDOWN SHOWDOWN #1 - SoCal Smash Ultimate Monthly,tournament/sundown-showdown-1-socal-smash-ultimate-monthly,1795915800,Pico Rivera,CA,1761640,Ultimate Singles - 7PM START,False,58,,2026-11.json,2026-11-29
+977939,Ladder - New Heights 7,tournament/ladder-new-heights-7,1795987800,McLean,VA,1762333,Ultimate Singles,False,40,,2026-11.json,2026-11-29

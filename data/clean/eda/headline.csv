@@ -1,14 +1,14 @@
 ,value
-events,26238
+events,26550
 min_entrants,32
-date_range,2019-01-01 to 2026-10-18
-completed_sets,2783993
-pct_sets_with_chars,17.6
-events_reporting_chars,10300
-clean_games,1389160
-non_mirror_games,1367448
-players_in_games,51829
+date_range,2019-01-01 to 2026-11-29
+completed_sets,2811453
+pct_sets_with_chars,18.1
+events_reporting_chars,10561
+clean_games,1436105
+non_mirror_games,1413540
+players_in_games,52887
 characters,86
 matchups_observed,3655
-matchups_>=100_games,3160
-pct_games_with_stage,9.7
+matchups_>=100_games,3189
+pct_games_with_stage,9.5

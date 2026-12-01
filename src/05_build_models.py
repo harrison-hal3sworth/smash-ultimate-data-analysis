@@ -13,6 +13,7 @@ the dashboard and the auto-seeder need to data/models/:
     matchup_model.json   fitted model: rating coefficient, character strength, matchup terms,
                          familiarity coefficient
     player_char.csv      per player and character: all-time games + player-on-character adjustment
+    matchup_raw.csv      observed games and wins per matchup (unadjusted), for the dashboard
     char_strength.csv    characters ranked by skill-adjusted strength (data-driven tier list)
     matchup_matrix.csv   P(row character beats column character), equal-skill players, per game
     model_report.txt     validation numbers (train before 2026, test on 2026)
@@ -324,6 +325,16 @@ def fit_penalised(X, y, pen):
     return res.x
 
 
+def build_matchup_raw(games: pd.DataFrame) -> pd.DataFrame:
+    """Observed (unadjusted) record per matchup, for the dashboard: one row per unordered pair of
+    different characters, char_lo < char_hi alphabetically, with games played and games won by char_lo."""
+    g = games[~games.is_mirror]
+    lo_won = np.where(g.p1_char == g.char_lo, g.winner_id == g.p1_id, g.winner_id == g.p2_id)
+    out = (pd.DataFrame({"char_lo": g.char_lo.to_numpy(), "char_hi": g.char_hi.to_numpy(), "lo_won": lo_won})
+           .groupby(["char_lo", "char_hi"]).lo_won.agg(games="size", wins_lo="sum").reset_index())
+    return out.astype({"games": int, "wins_lo": int})
+
+
 def char_experience(games: pd.DataFrame) -> pd.DataFrame:
     """Each player's familiarity with the character they used in each game, from games played
     on EARLIER dates only (no leakage): log((1 + games on this character) / (1 + all games)).
@@ -607,6 +618,8 @@ def main():
     usage.to_csv(OUT / "usage.csv", index=False)
     report.append(f"Character usage: {usage.player_id.nunique():,} players with character data "
                   f"({usage.player_id.nunique() / len(players):.0%} of all players)\n")
+
+    build_matchup_raw(games).to_csv(OUT / "matchup_raw.csv", index=False)
 
     log("matchup model (this is the slow part) ...")
     model, adj = fit_matchups(games, rated, report)

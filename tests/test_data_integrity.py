@@ -118,3 +118,16 @@ def test_every_players_first_set_uses_starting_ratings():
     assert first.p1_r.between(lo - 1e-6, hi + 1e-6).all()
     # each newcomer has one starting rating, whichever of their first-week sets you look at
     assert (first.groupby("p1_id").p1_r.nunique() == 1).all()
+
+
+@need_models
+def test_dashboard_expert_tables_cover_every_character():
+    import json
+    m = json.loads((MODELS / "matchup_model.json").read_text())
+    ex_f, raw_f = MODELS / "expert_characters.csv", MODELS / "matchup_raw.csv"
+    if not (ex_f.exists() and raw_f.exists()):
+        pytest.skip("data-vs-experts tables not built (steps 05 and 10)")
+    ex, raw = pd.read_csv(ex_f), pd.read_csv(raw_f)
+    assert set(ex.char) == set(m["characters"])
+    assert ex.expert_rank.between(1, 82).all() and (ex.data_rank_lo <= ex.data_rank).all() and (ex.data_rank <= ex.data_rank_hi).all()
+    assert (raw.char_lo < raw.char_hi).all() and (raw.wins_lo <= raw.games).all() and (raw.games > 0).all()

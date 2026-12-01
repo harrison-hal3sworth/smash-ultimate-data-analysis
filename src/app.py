@@ -175,6 +175,56 @@ def predictor_tab():
         st.caption(f"Per game: {res['game_split']}. The set figure assumes games are independent.")
         for note in res["notes"]:
             st.warning(note)
+        if used_a and used_b:
+            experts_panel(used_a, used_b)
+
+
+def experts_panel(char_a: str, char_b: str):
+    """Pitch spec for the matchup view: games observed, win rate, uncertainty, adjusted estimate,
+    expert expectation, and the difference between the data and expert opinion."""
+    v = m.vs_experts(char_a, char_b)
+    if v is None:
+        return
+    st.divider()
+    st.subheader("Data vs experts")
+    st.caption("Expert view: the UltRank official tier list #4 (May 2026, 73 top players). Data view: skill-adjusted "
+               "results from US tournaments. Characters the tier list ranks together (e.g. Peach and Daisy) share their ranks.")
+
+    cols = st.columns(2, gap="large")
+    for col, c in zip(cols, (char_a, char_b)):
+        e = v["characters"][c]
+        with col:
+            ic, txt = st.columns([1, 5])
+            with ic:
+                icon(c, width=44)
+            with txt:
+                st.markdown(f"**{c}**  \nExperts: **{e['tier_2026']}** tier, #{e['expert_rank']} of 82  \n"
+                            f"Data: #{e['data_rank']} (95% interval {e['data_rank_lo']}-{e['data_rank_hi']})")
+                st.caption(e["verdict"].capitalize() + ".")
+
+    o = v["observed"]
+    k1, k2, k3 = st.columns(3)
+    with k1:
+        st.metric("Games observed", f"{o['games']:,}")
+    with k2:
+        if o["games"]:
+            st.metric(f"{char_a} observed win rate", f"{100 * o['win_pct']:.1f}%",
+                      help="Share of games won, all players. Uncertainty: 95% Wilson interval.")
+            st.caption(f"95% interval {100 * o['ci'][0]:.1f}-{100 * o['ci'][1]:.1f}%")
+        else:
+            st.metric(f"{char_a} observed win rate", "no games")
+    with k3:
+        st.metric(f"{char_a} skill-adjusted", f"{100 * v['adjusted_pct']:.1f}%",
+                  help="Chance of winning a game between two equally rated players (the matchup model).")
+        st.caption("between equally rated players")
+    st.markdown(f"**Expert expectation.** {v['expected']}")
+    box = {True: st.success, False: st.error, None: st.info}[v["agree"]]
+    box(v["difference"])
+    if o["games"] and v["clear"] and o["ci"][0] <= 0.5 <= o["ci"][1]:
+        st.caption("The raw record is close to even but the skill-adjusted figure isn't: the two characters' players "
+                   "differ in rating, and adjusting for that reveals the edge.")
+    if o["games"] and o["games"] < 100:
+        st.caption(f"Only {o['games']} games: the skill-adjusted figure leans on each character's overall strength.")
 
 
 NEW_PLAYER = -1          # dropdown value for "not in the data: seed as a new player"
@@ -340,13 +390,16 @@ with st.expander("How this works"):
     st.markdown(
         "- **Ratings:** Glicko-2 over 2.8M completed sets. Ratings pick the winner of about 76% of 2026 sets.\n"
         "- **Rank:** among players with 10+ sets in the last 12 months and a settled rating (RD ≤ 100).\n"
-        "- **Characters:** a matchup model fitted on 1.37M games with both characters reported, "
+        "- **Characters:** a matchup model fitted on 1.41M games with both characters reported, "
         "after accounting for player ratings. Matchups with few games are pulled toward each "
         "character's overall strength.\n"
         "- **Limits:** characters are reported for about 18% of sets, mostly 2024 to 2026; "
         "character choice adds only a little predictive power once skill is known.\n"
         "- **Auto-seeder:** for every pair of entrants, the chance each wins a set (ratings + each "
         "player's most-used character); players are seeded by their average chance against the field.\n"
+        "- **Data vs experts:** each character's UltRank tier (official tier list #4, May 2026) and its rank in the "
+        "skill-adjusted data with a 95% interval; for the matchup, the games observed, the observed win rate with a 95% "
+        "interval, the skill-adjusted estimate, what the tier list implies, and whether the data clearly agrees.\n"
         "- **Predicted bracket:** a standard double-elimination bracket from that seeding. Each match "
         "goes to the more likely winner; the event odds come from playing the whole bracket out "
         "2,000 times with those set probabilities."

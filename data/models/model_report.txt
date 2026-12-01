@@ -1,36 +1,36 @@
 Newcomer starting rating (learned from first-event results before 2025-07-01, 263,518 sets):
   1139 at a 32-entrant first event, +18 per doubling of the field (1229 at 1,024 entrants), +72 if first seen in the data's first 6 months
-  2026 sets involving a newcomer (<5 prior sets): accuracy 0.607 -> 0.628, log loss 0.6209 -> 0.5971 vs everyone starting at 1500
+  2026 sets involving a newcomer (<5 prior sets): accuracy 0.606 -> 0.628, log loss 0.6219 -> 0.5979 vs everyone starting at 1500
 
-Ratings: 273,067 players rated from 2,783,992 sets
+Ratings: 274,681 players rated from 2,811,395 sets
   predicting sets from 2026-01-01 with ratings from before each week:
-  all sets:                 accuracy 0.762  log loss 0.4658  (194,472 sets)
-  both players 10+ prior sets: accuracy 0.796  log loss 0.4337  (144,391 sets)
+  all sets:                 accuracy 0.763  log loss 0.4658  (221,875 sets)
+  both players 10+ prior sets: accuracy 0.796  log loss 0.4341  (165,090 sets)
   (a coin flip scores accuracy 0.500, log loss 0.6931)
 
-Players: 290,185 total, 6,108 ranked (10+ sets in the last 365 days, RD <= 100)
-  top 10: ドラ右, あcola, Sonix, Hurt, Sparg0, Syrup, Miya, Wrath, MkLeo, Gavin Dempsey
+Players: 292,006 total, 6,105 ranked (10+ sets in the last 365 days, RD <= 100)
+  top 10: ドラ右, あcola, Syrup, Sonix, Hurt, Sparg0, Miya, Wrath, SHADIC, MkLeo
 
-Character usage: 51,829 players with character data (18% of all players)
+Character usage: 52,887 players with character data (18% of all players)
 
-Matchup model: 1,367,297 non-mirror games, 86 characters, 3,655 matchups
-  validation: train 1,057,375 games before 2026-01-01, test 309,922 after
-  ratings only:            log loss 0.5672  accuracy 0.698
-  + characters (penalty 10/30): log loss 0.5658  accuracy 0.699
-  + characters (penalty 10/100): log loss 0.5656  accuracy 0.700
-  + characters (penalty 30/300): log loss 0.5659  accuracy 0.699
-  + characters (penalty 100/1000): log loss 0.5662  accuracy 0.699
-  + familiarity with the character: log loss 0.5631  accuracy 0.699
-  + player-on-character (penalty player 3 / character 10): log loss 0.5623  accuracy 0.700 as used by the dashboard  [0.5593 / 0.705 with the player-level part]
-  + player-on-character (penalty player 10 / character 3): log loss 0.5595  accuracy 0.704 as used by the dashboard  [0.5588 / 0.705 with the player-level part]
-  + player-on-character (penalty player 10 / character 10): log loss 0.5601  accuracy 0.703 as used by the dashboard  [0.5582 / 0.705 with the player-level part]
-  + player-on-character (penalty player 10 / character 30): log loss 0.5617  accuracy 0.701 as used by the dashboard  [0.5586 / 0.704 with the player-level part]
+Matchup model: 1,413,386 non-mirror games, 86 characters, 3,655 matchups
+  validation: train 1,057,375 games before 2026-01-01, test 356,011 after
+  ratings only:            log loss 0.5669  accuracy 0.698
+  + characters (penalty 10/30): log loss 0.5655  accuracy 0.700
+  + characters (penalty 10/100): log loss 0.5653  accuracy 0.700
+  + characters (penalty 30/300): log loss 0.5656  accuracy 0.700
+  + characters (penalty 100/1000): log loss 0.5659  accuracy 0.699
+  + familiarity with the character: log loss 0.5628  accuracy 0.700
+  + player-on-character (penalty player 3 / character 10): log loss 0.5621  accuracy 0.701 as used by the dashboard  [0.5597 / 0.705 with the player-level part]
+  + player-on-character (penalty player 10 / character 3): log loss 0.5597  accuracy 0.704 as used by the dashboard  [0.5591 / 0.705 with the player-level part]
+  + player-on-character (penalty player 10 / character 10): log loss 0.5599  accuracy 0.703 as used by the dashboard  [0.5583 / 0.705 with the player-level part]
+  + player-on-character (penalty player 10 / character 30): log loss 0.5615  accuracy 0.701 as used by the dashboard  [0.5586 / 0.704 with the player-level part]
   chosen: characters 10/100, familiarity, player-on-character penalty 10 (player-level 10); 43,377 player/character pairs with an adjustment
-  log-loss gain over ratings alone: characters 0.0016, + familiarity 0.0041, + player-on-character 0.0071
-  average size of the character part of the log-odds: 0.104 -> 0.280 (rating part 0.996 -> 1.021)
-  games where a player is off their usual character (107,971): accuracy 0.707 ratings only, 0.708 + characters, 0.712 + player-on-character
-Player-on-character table: 120,156 player/character pairs, 52,242 with their own adjustment
+  log-loss gain over ratings alone: characters 0.0016, + familiarity 0.0042, + player-on-character 0.0070
+  average size of the character part of the log-odds: 0.104 -> 0.280 (rating part 0.999 -> 1.024)
+  games where a player is off their usual character (124,244): accuracy 0.707 ratings only, 0.708 + characters, 0.713 + player-on-character
+Player-on-character table: 123,203 player/character pairs, 53,478 with their own adjustment
 
 
 Skill-adjusted character strength, top 5: Steve, Min Min, Kazuya, Snake, Olimar
-  bottom 5: Mii Brawler, Ganondorf, Lucario, Marth, Kirby
+  bottom 5: Mii Brawler, Ganondorf, Lucario, Marth, Kirby

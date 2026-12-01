@@ -8,3 +8,4 @@ logs/
 data/models_backup/
 data/raw/sets_stale/
 data/.update.lock
+.pytest_cache/
